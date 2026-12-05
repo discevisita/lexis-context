@@ -175,6 +175,23 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 }
 .course-grid.level-view .lesson-button .lesson-progress{flex:0 0 4px;margin-top:8px}
 
+/* Dersin altındaki geri dönüş de üstteki ana butonla aynı görsel standardı kullanır. */
+.lesson-return.bottom.lesson-bottom-back{
+ position:relative!important;inset:auto!important;transform:none!important;
+ display:flex!important;align-items:center!important;justify-content:flex-start!important;
+ flex:0 0 58px!important;width:100%!important;min-height:58px!important;max-height:58px!important;
+ box-sizing:border-box!important;margin:20px 0 4px!important;padding:10px 18px 10px 54px!important;
+ border:2px solid #7186A8!important;border-radius:14px!important;
+ background:#17243D!important;color:#FFFFFF!important;
+ font-size:16px!important;font-weight:850!important;line-height:1.2!important;
+ box-shadow:0 4px 12px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.12)!important;
+}
+.lesson-bottom-back .bottom-back-label{position:relative;z-index:1}
+.lesson-bottom-back .return-corner{position:absolute;display:flex;width:22px;height:22px;align-items:center;justify-content:center;pointer-events:none}
+.lesson-bottom-back .return-corner svg{display:block;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:5;stroke-linecap:square;stroke-linejoin:miter}
+.lesson-bottom-back .return-corner-left{top:5px;left:7px}
+.lesson-bottom-back .return-corner-right{right:7px;bottom:5px}
+
 /* Marka alanı her ekrandan ana seviyeler sayfasına döndürür. */
 .home-nav{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:0;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;min-width:0}
 .home-nav strong{font:inherit;font-size:20px;font-weight:800;letter-spacing:.06em;color:#f5f7ff}
@@ -904,7 +921,7 @@ function openLesson(id){
  const lessonQuiz=[...l.quiz,...(quizExtension[l.id]||[])];
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
  $("lessonDetail").classList.add("open");
- $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+lessonCode+' · '+l.minutes+' dk</span></div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div><div class="quiz"><h3>Ders sonu kontrolü</h3><p>Sorular kuralı tanıma, cümle kurma ve bağlama uygun yapı seçme becerilerini ölçer. Dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div><button type="button" class="lesson-return bottom" data-return-level><span>'+l.level+' derslerine dön</span><span class="return-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M21 7H11V1L0 12l11 11v-7h10c8 0 13 5 13 12s-5 12-13 12h-7v8h7c13 0 21-8 21-20S34 7 21 7Z"/></svg></span></button>';
+ $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+lessonCode+' · '+l.minutes+' dk</span></div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div><div class="quiz"><h3>Ders sonu kontrolü</h3><p>Sorular kuralı tanıma, cümle kurma ve bağlama uygun yapı seçme becerilerini ölçer. Dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div><button type="button" class="lesson-return bottom lesson-bottom-back" data-return-level><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span class="bottom-back-label">'+l.level+' derslerine dön</span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>';
  lessonPanel.scrollTop=0;
  function showTopic(index){
   const topic=l.topics[index], detail=topicDetails[l.id]?.[index], coaching=topicCoaching[l.id]?.[index]||[];
