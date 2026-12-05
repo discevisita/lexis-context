@@ -974,7 +974,7 @@ function renderCourses(){
  const grid=$("courseGrid");
  grid.scrollTop=0;
  syncGlobalBack();
- const levelOrder=["A1","A2","B1","B2"];
+ const levelOrder=["A2","B1","A1","B2"];
  const completed=lessons.filter(l=>progress[l.id]?.completed).length;
  if(!selectedLevel){
   $("courseGrid").innerHTML=levelOrder.map(level=>{
