@@ -235,7 +235,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 .foot{display:none!important}
 @media(max-width:700px){body{padding-left:12px;padding-right:12px}.detail{padding:12px}}
 @media(min-width:701px){body{padding:20px}main{max-width:720px;margin:0 auto;width:100%}}
-</style>
+.application-assessment{margin:22px 0;padding:16px;border:1px solid var(--line);border-radius:16px;background:rgba(24,39,63,.22)}.application-assessment>p{color:var(--muted);line-height:1.55}.application-task{padding:14px 0;border-top:1px solid var(--line)}.application-task p{line-height:1.55}.application-task textarea{display:block;width:100%;box-sizing:border-box;min-height:84px;margin:10px 0;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit;resize:vertical}.application-score{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.application-score span{font-size:.9rem;color:var(--muted)}.application-score button{min-width:42px;padding:7px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--text);font-weight:700}.application-score button.selected{background:var(--blue);border-color:var(--blue);color:white}.application-feedback{min-height:18px;margin-top:6px;font-size:.85rem}</style>
 </head>
 <body>
 <main>
@@ -1001,6 +1001,10 @@ function openLesson(id){
  const lessonQuiz=[...l.quiz,...(quizExtension[l.id]||[])];
  const phraseBank=phraseBanks[id]||[];
  const dialogues=modelDialogues[id]||[];
+ const taskCoaching=topicCoaching[id]||[];
+ const applicationPrompts=[0,1,2].map(i=>taskCoaching[i]?.[2]||l.topics[i]||l.goal);
+ applicationPrompts.push("Bu derste öğrendiğin yapıları veya ifadeleri kullanarak kendi hayatından kısa, tutarlı bir İngilizce konuşma ya da paragraf oluştur. En az 3-5 cümle yaz.");
+ const applicationHtml='<section class="application-assessment"><h3>Gerçek kullanım görevleri · 4 bölüm</h3><p>Her göreve İngilizce yanıt yaz. Sonra kendini değerlendir: 0 = yapamadım, 5 = kısmen ve belirgin hatalarla yaptım, 10 = hedefi anlaşılır ve büyük ölçüde doğru gerçekleştirdim. Bu puan öz değerlendirmedir; otomatik dil doğrulaması değildir.</p>'+applicationPrompts.map((prompt,i)=>'<article class="application-task" data-application-task><b>Görev '+(i+1)+'</b><p>'+prompt+'</p><textarea rows="3" placeholder="İngilizce yanıtını buraya yaz..."></textarea><div class="application-score"><span>Kendini değerlendir:</span><button type="button" data-app-score="0">0</button><button type="button" data-app-score="5">5</button><button type="button" data-app-score="10">10</button></div><div class="application-feedback feedback"></div></article>').join("")+'</section>';
  const dialogueHtml=dialogues.length
   ? '<section class="model-dialogues"><h3>Örnek diyaloglar</h3><p class="phrase-intro">Önce rolleri sırayla sesli oku. İkinci turda Türkçe satırları kapatıp konuşmayı kendin tamamla.</p>'+dialogues.map(d=>'<div class="model-dialogue"><h4>'+d.title+'</h4>'+d.turns.map(t=>'<div class="dialogue-turn"><div class="phrase-en">'+t[0]+'</div><div class="phrase-tr">'+t[1]+'</div></div>').join("")+'</div>').join("")+'</section>'
   : "";
@@ -1011,7 +1015,7 @@ function openLesson(id){
 
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
  $("lessonDetail").classList.add("open");
- $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+lessonCode+' · '+l.minutes+' dk</span></div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div>'+phraseBankHtml+dialogueHtml+'<div class="quiz"><h3>Ders sonu kontrolü</h3><p>Sorular kuralı tanıma, cümle kurma ve bağlama uygun yapı seçme becerilerini ölçer. Dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div><button type="button" class="lesson-return bottom lesson-bottom-back" data-return-level><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span class="bottom-back-label">'+l.level+' derslerine dön</span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>';
+ $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+lessonCode+' · '+l.minutes+' dk</span></div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div>'+phraseBankHtml+dialogueHtml+'<div class="quiz"><h3>Ders sonu değerlendirmesi · 10 bölüm</h3><p>Bilgi testi: '+lessonQuiz.length+' çoktan seçmeli soru; her doğru cevap 10 puan. Uygulama: 4 yazılı görev; her biri 0–10 öz değerlendirme puanı. Toplam 100 puan, geçme sınırı 70.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div>'+applicationHtml+'<button type="button" class="btn primary" id="checkQuiz">Değerlendirmeyi tamamla</button><div id="quizResult" class="feedback"></div></div></div><button type="button" class="lesson-return bottom lesson-bottom-back" data-return-level><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span class="bottom-back-label">'+l.level+' derslerine dön</span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>';
  lessonPanel.scrollTop=0;
  function showTopic(index){
   const topic=l.topics[index], detail=topicDetails[l.id]?.[index], coaching=topicCoaching[l.id]?.[index]||[];
@@ -1048,38 +1052,19 @@ function checkQuiz(l){
  const quiz=[...(Array.isArray(l.quiz)?l.quiz:[]),...(Array.isArray(quizExtension[l.id])?quizExtension[l.id]:[])];
  if(!quiz.length){result.textContent="Bu dersin test soruları yüklenemedi. Dersi yeniden açmayı dene.";return;}
  let correct=0,answered=0,missing=false;
- quiz.forEach((q,i)=>{
-  const box=root.querySelector('[data-q="'+i+'"]');
-  const selected=box?.querySelector(".option.selected");
-  const feedback=$("feedback"+i);
-  if(!box||!feedback){missing=true;return;}
-  if(selected){
-   answered++;
-   const isCorrect=Number(selected.dataset.answer)===Number(q.a);
-   if(isCorrect)correct++;
-   feedback.textContent=isCorrect?("Doğru. "+(q.why||"")):("Doğru cevap: "+q.opts[q.a]+". "+(q.why||""));
-   feedback.style.color=isCorrect?"var(--green)":"var(--gold)";
-  }else{
-   feedback.textContent="Bu soruyu henüz yanıtlamadın.";
-   feedback.style.color="var(--gold)";
-  }
- });
- if(missing){result.textContent="Test içeriğinde eksik soru alanı var. Lütfen dersi yeniden aç.";return;}
- if(answered<quiz.length){
-  result.textContent="Test tamamlanmadı: "+answered+"/"+quiz.length+" soru yanıtlandı. Eksik soruları işaretle.";
-  result.style.color="var(--gold)";
-  return;
- }
- const score=Math.round(correct/quiz.length*100),passed=score>=70;
- progress[l.id]={...progress[l.id],started:true,score,completed:passed,skills:[l.category||"grammar"]};
- save();
- result.textContent="Sonuç: "+correct+"/"+quiz.length+" · "+score+"%. "+(passed?"Ders tamamlandı. Tebrikler!":"%70 başarı için konuları tekrar çalışıp testi yeniden çöz.");
- result.style.color=passed?"var(--green)":"var(--gold)";
- renderCourses();
+ quiz.forEach((q,i)=>{const box=root.querySelector('[data-q="'+i+'"]'),selected=box?.querySelector(".option.selected"),feedback=$("feedback"+i);if(!box||!feedback){missing=true;return;}if(selected){answered++;const ok=Number(selected.dataset.answer)===Number(q.a);if(ok)correct++;feedback.textContent=ok?("Doğru. "+(q.why||"")):("Doğru cevap: "+q.opts[q.a]+". "+(q.why||""));feedback.style.color=ok?"var(--green)":"var(--gold)";}else{feedback.textContent="Bu soruyu henüz yanıtlamadın.";feedback.style.color="var(--gold)";}});
+ if(missing){result.textContent="Test içeriğinde eksik soru alanı var. Dersi yeniden aç.";return;}
+ if(answered<quiz.length){result.textContent="Bilgi testi tamamlanmadı: "+answered+"/"+quiz.length+" soru yanıtlandı.";result.style.color="var(--gold)";return;}
+ const tasks=[...root.querySelectorAll("[data-application-task]")];let applicationPoints=0,taskMissing=false;
+ tasks.forEach(task=>{const response=task.querySelector("textarea"),chosen=task.querySelector("[data-app-score].selected"),feedback=task.querySelector(".application-feedback");if(!response?.value.trim()||!chosen){taskMissing=true;if(feedback)feedback.textContent="İngilizce yanıtını yaz ve öz değerlendirme puanını seç.";return;}applicationPoints+=Number(chosen.dataset.appScore);if(feedback)feedback.textContent="Öz değerlendirme kaydedildi.";});
+ if(taskMissing){result.textContent="Uygulama bölümü tamamlanmadı. Dört görevin her birine İngilizce yanıt yaz ve kendini değerlendir.";result.style.color="var(--gold)";return;}
+ const knowledgePoints=correct*10,totalScore=knowledgePoints+applicationPoints,passed=totalScore>=70;
+ progress[l.id]={...progress[l.id],started:true,score:totalScore,knowledgeScore:Math.round(correct/quiz.length*100),applicationScore:Math.round(applicationPoints/40*100),completed:passed,skills:[l.category||"grammar"]};
+ save();result.textContent="Bilgi: "+correct+"/"+quiz.length+" doğru ("+Math.round(correct/quiz.length*100)+"%) · Uygulama: "+applicationPoints+"/40 · Genel başarı: "+totalScore+"/100. "+(passed?"Ders tamamlandı. Tebrikler!":"70 puana ulaşmak için eksik konuları tekrar çalışıp değerlendirmeyi yeniden yap.");result.style.color=passed?"var(--green)":"var(--gold)";renderCourses();
 }
 $("courseGrid").addEventListener("click",e=>{const level=e.target.closest("[data-level]");if(level){selectedLevel=level.dataset.level;const grid=$("courseGrid");grid.scrollTop=0;renderCourses();grid.scrollTop=0;return;}const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
 
-$("lessonDetail").addEventListener("click",e=>{const back=e.target.closest("[data-return-level]");if(back){e.preventDefault();closeLesson();return;}const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
+$("lessonDetail").addEventListener("click",e=>{const back=e.target.closest("[data-return-level]");if(back){e.preventDefault();closeLesson();return;}const app=e.target.closest("[data-app-score]");if(app){const task=app.closest("[data-application-task]");task.querySelectorAll("[data-app-score]").forEach(x=>x.classList.remove("selected"));app.classList.add("selected");return;}const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
 renderCourses();
 </script>
 </body></html>
