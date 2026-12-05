@@ -117,6 +117,18 @@ const placementItems=[
 ];
 const labels={grammar:"Dilbilgisi",vocabulary:"Kelime",reading:"Okuma",listening:"Dinleme",speaking:"Konuşma",writing:"Yazma"};
 const key="pathway_progress_v1";let progress={};try{progress=JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
+ // Önceki test sürümlerinden kalan hatalı tamamlandı işaretini bir kez temizle.
+ const progressFixKey="pathway_progress_fix_a1_01_v1";
+ if(!localStorage.getItem(progressFixKey)){
+  if(progress["a1-01"]){progress["a1-01"].completed=false;delete progress["a1-01"].score;}
+  localStorage.setItem(key,JSON.stringify(progress));
+  localStorage.setItem(progressFixKey,"1");
+ }
+ // Tamamlandı durumu yalnızca geçerli bir başarı puanıyla korunur.
+ Object.keys(progress).forEach(id=>{
+  const p=progress[id];
+  if(p&&p.completed===true&&!(typeof p.score==="number"&&p.score>=70))p.completed=false;
+ });
 
 // Her alt konu için birbirinden bağımsız anlatım, kalıp ve örnekler.
 const topicDetails={
