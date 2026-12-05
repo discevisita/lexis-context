@@ -192,6 +192,12 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .lesson-bottom-back .return-corner-left{top:5px;left:7px}
 .lesson-bottom-back .return-corner-right{right:7px;bottom:5px}
 
+.model-dialogues{margin:18px 0;padding:14px;border:1px solid #52627e;border-radius:16px;background:#1c293e}
+.model-dialogues>h3{margin:0 0 7px;font-size:17px}
+.model-dialogue{margin-top:12px;padding-top:10px;border-top:1px solid #394963}
+.model-dialogue h4{margin:0 0 8px;font-size:14px;color:#cbdaf3}
+.dialogue-turn{padding:8px 0;border-top:1px solid rgba(82,98,126,.35)}
+.dialogue-turn:first-of-type{border-top:0}
 /* Konuşma kalıpları: ezber listesi değil, bağlamı görünen ifade kartları. */
 .phrase-bank{margin:18px 0 20px;padding:14px;border:1px solid #52627e;border-radius:16px;background:linear-gradient(145deg,#202c43,#182235)}
 .phrase-bank h3{margin:0 0 7px;font-size:17px;line-height:1.35}
@@ -888,6 +894,37 @@ const phraseBanks={
  ]
 };
 
+const modelDialogues={
+ "a1-09":[
+  {title:"İlk tanışma",turns:[
+   ["A: Hello, I'm Ece. What's your name?","A: Merhaba, ben Ece. Senin adın ne?"],
+   ["B: Hi, I'm Alex. Nice to meet you.","B: Merhaba, ben Alex. Tanıştığımıza memnun oldum."],
+   ["A: Nice to meet you too. Where are you from?","A: Ben de memnun oldum. Nerelisin?"],
+   ["B: I'm from Spain, but I live in London.","B: İspanya'danım ama Londra'da yaşıyorum."]
+  ]}
+ ],
+ "a2-09":[
+  {title:"Havaalanı – check-in",turns:[
+   ["Staff: Good morning. Where are you flying today?","Görevli: Günaydın. Bugün nereye uçuyorsunuz?"],
+   ["Passenger: I'm flying to London. I'd like to check in.","Yolcu: Londra'ya uçuyorum. Check-in yapmak istiyorum."],
+   ["Staff: May I see your passport, please?","Görevli: Pasaportunuzu görebilir miyim, lütfen?"],
+   ["Passenger: Certainly. Here you are. Could I have an aisle seat?","Yolcu: Elbette. Buyurun. Koridor kenarı koltuk alabilir miyim?"]
+  ]},
+  {title:"Otel – giriş ve sorun bildirme",turns:[
+   ["Guest: Hello. I have a reservation under the name Demir.","Misafir: Merhaba. Demir adına rezervasyonum var."],
+   ["Receptionist: Certainly. Could I see your ID, please?","Resepsiyonist: Elbette. Kimliğinizi görebilir miyim?"],
+   ["Guest: Of course. Is breakfast included?","Misafir: Tabii. Kahvaltı dâhil mi?"],
+   ["Guest: Excuse me, the air conditioning doesn't seem to work. Could you check it?","Misafir: Afedersiniz, klima çalışmıyor gibi. Kontrol edebilir misiniz?"]
+  ]},
+  {title:"Restoran – sipariş ve hesap",turns:[
+   ["Server: Are you ready to order?","Garson: Sipariş vermeye hazır mısınız?"],
+   ["Guest: Yes. I'd like the grilled chicken, please.","Misafir: Evet. Izgara tavuk alabilir miyim, lütfen?"],
+   ["Server: Would you like anything to drink?","Garson: İçmek için bir şey ister misiniz?"],
+   ["Guest: Just water, please. And could we have the bill when we're ready?","Misafir: Sadece su, lütfen. Hazır olduğumuzda hesabı alabilir miyiz?"]
+  ]}
+ ]
+};
+
 let topicFilter="all",activeLesson=null;
 const $=id=>document.getElementById(id);
 function save(){localStorage.setItem(key,JSON.stringify(progress))}
@@ -963,13 +1000,18 @@ function openLesson(id){
  activeLesson=id;syncGlobalBack();progress[id]=progress[id]||{};progress[id].started=true;save();
  const lessonQuiz=[...l.quiz,...(quizExtension[l.id]||[])];
  const phraseBank=phraseBanks[id]||[];
+ const dialogues=modelDialogues[id]||[];
+ const dialogueHtml=dialogues.length
+  ? '<section class="model-dialogues"><h3>Örnek diyaloglar</h3><p class="phrase-intro">Önce rolleri sırayla sesli oku. İkinci turda Türkçe satırları kapatıp konuşmayı kendin tamamla.</p>'+dialogues.map(d=>'<div class="model-dialogue"><h4>'+d.title+'</h4>'+d.turns.map(t=>'<div class="dialogue-turn"><div class="phrase-en">'+t[0]+'</div><div class="phrase-tr">'+t[1]+'</div></div>').join("")+'</div>').join("")+'</section>'
+  : "";
+
  const phraseBankHtml=phraseBank.length
   ? '<section class="phrase-bank"><h3>Gerçek konuşmada kullanacağın kalıplar</h3><p class="phrase-intro">Tek tek kelime ezberlemek yerine bu ifadeleri bir bütün olarak öğren. Önce İngilizcesini sesli söyle, sonra Türkçesini kontrol et.</p>'+phraseBank.map((p,i)=>'<article class="phrase-item"><div class="phrase-en">'+(i+1)+'. '+p[0]+'</div><div class="phrase-tr">'+p[1]+'</div><div class="phrase-context">'+p[2]+'</div></article>').join("")+'</section>'
   : "";
 
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
  $("lessonDetail").classList.add("open");
- $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+lessonCode+' · '+l.minutes+' dk</span></div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div>'+phraseBankHtml+'<div class="quiz"><h3>Ders sonu kontrolü</h3><p>Sorular kuralı tanıma, cümle kurma ve bağlama uygun yapı seçme becerilerini ölçer. Dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div><button type="button" class="lesson-return bottom lesson-bottom-back" data-return-level><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span class="bottom-back-label">'+l.level+' derslerine dön</span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>';
+ $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+lessonCode+' · '+l.minutes+' dk</span></div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div>'+phraseBankHtml+dialogueHtml+'<div class="quiz"><h3>Ders sonu kontrolü</h3><p>Sorular kuralı tanıma, cümle kurma ve bağlama uygun yapı seçme becerilerini ölçer. Dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div><button type="button" class="lesson-return bottom lesson-bottom-back" data-return-level><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span class="bottom-back-label">'+l.level+' derslerine dön</span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>';
  lessonPanel.scrollTop=0;
  function showTopic(index){
   const topic=l.topics[index], detail=topicDetails[l.id]?.[index], coaching=topicCoaching[l.id]?.[index]||[];
