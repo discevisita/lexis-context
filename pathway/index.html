@@ -49,6 +49,18 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .detail .detail-head button{min-width:86px;min-height:42px;cursor:pointer;touch-action:manipulation;position:relative;z-index:2}
 .exam-panel{scroll-margin-top:12px}
 .exam-panel h2{font-size:19px}
+
+/* Daha kompakt ve dengeli kontrol boyutları */
+.lesson-button{min-height:132px;padding:10px!important;border-radius:13px!important}
+.lesson-button h3{font-size:13px;line-height:1.3;margin:7px 0 5px!important}
+.lesson-button p{font-size:10.5px!important;line-height:1.35!important;-webkit-line-clamp:2}
+.lesson-number{width:24px;height:24px;font-size:11px;border-radius:7px}
+.lesson-action{font-size:11px;margin-top:7px}
+.filters button,.topic-button{padding:8px 10px;font-size:11px;border-radius:8px}
+.option{padding:9px 11px;margin:6px 0;font-size:13px;line-height:1.35;border-radius:10px}
+.detail .detail-head button{min-width:70px;min-height:34px;padding:7px 11px;font-size:12px}
+.btn{min-height:34px;padding:8px 12px;font-size:12px;border-radius:9px}
+
 </style>
 </head>
 <body>
@@ -58,7 +70,6 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 
 
 <div class="section-head" id="catalog"><div><div class="eyebrow">PATHWAY COURSES</div><h2>Dersler</h2></div><span class="meta">Bir ders seçerek başla</span></div>
-<section class="path-summary panel" id="pathSummary"><div class="path-summary-top"><div><div class="eyebrow">ÖĞRENME YOLUN</div><h3 id="currentLessonTitle">Sıradaki ders</h3><p class="meta" id="currentLessonMeta">Programına kaldığın yerden devam et.</p></div><div class="path-count"><strong id="currentLessonNumber">1/11</strong><span>ders</span></div></div><div class="path-track"><span id="courseProgressFill"></span></div><div class="path-summary-bottom"><span id="completedLessonCount">0 / 11 tamamlandı</span><span id="courseProgressPercent">0%</span></div></section>
 <div class="course-toolbar"><div><h3>Tüm dersler</h3><p class="meta">Her ders numaralıdır. İlerlemen otomatik kaydedilir.</p></div><span class="pill">11 DERS</span></div>
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
@@ -232,14 +243,6 @@ function renderCourses(){
  const completed=lessons.filter(l=>progress[l.id]?.completed).length;
  const next=lessons.findIndex(l=>!progress[l.id]?.completed);
  const currentIndex=next<0?lessons.length-1:next;
- const current=lessons[currentIndex];
- const pct=Math.round(completed/lessons.length*100);
- $("currentLessonNumber").textContent=(completed===lessons.length?lessons.length:currentIndex+1)+"/"+lessons.length;
- $("currentLessonTitle").textContent=completed===lessons.length?"Tüm dersleri tamamladın!":current.title;
- $("currentLessonMeta").textContent=completed===lessons.length?"Programın tamamlandı. Tekrarlarla bilgini koru.":"Sıradaki ders · "+current.level+" · "+current.minutes+" dakika";
- $("completedLessonCount").textContent=completed+" / "+lessons.length+" ders tamamlandı";
- $("courseProgressPercent").textContent=pct+"%";
- $("courseProgressFill").style.width=pct+"%";
  $("courseGrid").innerHTML=lessons.map((l,i)=>{const p=progress[l.id]||{},isCurrent=completed<lessons.length&&i===currentIndex,pctLesson=p.completed?100:0,status=p.completed?"✓ Tamamlandı":isCurrent?"SIRADAKİ DERS":p.started?"Devam ediyor":"Başlanmadı";return '<button type="button" class="lesson-card lesson-button '+(p.completed?"completed ":"")+(isCurrent?"current":"")+'" data-open="'+l.id+'"><div class="lesson-top"><span class="lesson-number">'+String(i+1).padStart(2,"0")+'</span><span class="pill">'+l.level+'</span></div><h3>'+l.title+'</h3><p>'+l.goal+'</p><div class="lesson-top"><span class="meta">'+l.minutes+' dk · '+l.topics.length+' konu</span><span class="status">'+status+'</span></div><div class="lesson-progress"><span style="width:'+pctLesson+'%"></span></div><span class="lesson-action">'+(p.completed?"Tekrar et →":isCurrent?"Derse başla →":"Dersi aç →")+'</span></button>'}).join("");
 }
 function closeLesson(){
