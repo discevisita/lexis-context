@@ -636,7 +636,7 @@ const extraA2=expandedCourse.filter(x=>x.level==="A2");
 const extraB1=expandedCourse.filter(x=>x.level==="B1");
 const extraB2=expandedCourse.filter(x=>x.level==="B2");
 lessons.splice(4,0,...extraA1);
-lessons.splice(8,0,...extraA2);
+lessons.splice(12,0,...extraA2);
 lessons.push(...extraB1,...extraB2);
 for(const l of expandedCourse){
  topicDetails[l.id]=l.units.map(u=>[u.e,u.f,u.x]);
