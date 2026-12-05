@@ -249,7 +249,7 @@ function closeLesson(){
  panel.classList.remove("open");
  panel.innerHTML="";
  activeLesson=null;
- $("catalog").scrollIntoView({behavior:"smooth",block:"start"});
+ $("courseGrid").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
