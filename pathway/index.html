@@ -50,6 +50,10 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .exam-panel{scroll-margin-top:12px}
 .exam-panel h2{font-size:19px}
 
+.sentence-example{display:block;margin:9px 0;padding:12px 13px;border:1px solid #3d4b65;border-radius:12px;background:#1b2538;line-height:1.55}
+.sentence-example .sentence-en{display:block;font-size:16px;line-height:1.45;font-weight:750;overflow-wrap:anywhere}
+.sentence-example .sentence-tr{display:block;margin-top:6px;padding-top:6px;border-top:1px solid #35445d;color:#c5d1e4;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+
 /* Daha kompakt ve dengeli kontrol boyutları */
 .lesson-button{min-height:132px;padding:10px!important;border-radius:13px!important}
 .lesson-button h3{font-size:13px;line-height:1.3;margin:7px 0 5px!important}
@@ -263,12 +267,20 @@ function openLesson(id){
   const quiz=l.quiz[index];
   $("lessonTopicFilters").querySelectorAll("[data-lesson-topic]").forEach(x=>x.classList.toggle("active",Number(x.dataset.lessonTopic)===index));
   if(!detail){$("lessonTopicContent").innerHTML='<p class="feedback">Bu konu içeriği bulunamadı.</p>';return;}
-  const examples=[...detail[2],...l.examples];
+  // topicDetails içindeki örnekler "English — Türkçe" biçiminde metin;
+  // lessons içindeki örnekler ise [English, Türkçe] dizisidir. İkisini güvenle ayır.
+  const topicExamples=detail[2].map(item=>{
+   if(Array.isArray(item))return item;
+   const split=item.indexOf(" — ");
+   return split>=0?[item.slice(0,split).trim(),item.slice(split+3).trim()]:[item,"Çeviri kontrol edilmeli"];
+  });
+  // Genel ders örneklerini yalnızca ilk alt konuda göster; her konuda tekrar etme.
+  const examples=index===0?[...topicExamples,...l.examples]:topicExamples;
   $("lessonTopicContent").innerHTML=
    '<div class="example"><div class="eyebrow">KONU '+(index+1)+' / '+l.topics.length+' · ÖĞRENME HEDEFİ</div><h3>'+topic+'</h3><p>'+detail[0]+'</p></div>'+
    '<h3>1. Cümle yapısı ve kural</h3><div class="example"><b class="formula">'+detail[1]+'</b><p>Önce özneyi belirle. Ardından olumlu, olumsuz veya soru yapısını seç. Yardımcı fiil kullanılıyorsa ana fiilin yalın hâlde mi, geçmiş biçimde mi, yoksa -ing / V3 biçiminde mi kalacağını kontrol et.</p></div>'+
    '<h3>2. Kullanım alanı ve anlam</h3><div class="example"><p>'+(coaching[0]||"Yapıyı cümlenin anlamına ve konuşma bağlamına göre seç.")+'</p></div>'+
-   '<h3>3. Örnek cümleler ve çevirileri</h3>'+examples.map(e=>'<div class="example"><b>'+e[0]+'</b><span>'+e[1]+'</span></div>').join("")+
+   '<h3>3. Örnek cümleler ve çevirileri</h3>'+examples.map(e=>'<div class="example sentence-example"><b class="sentence-en">'+e[0]+'</b><span class="sentence-tr">'+e[1]+'</span></div>').join("")+
    '<h3>4. Benzer yapıyla farkı</h3><div class="example"><p>'+detail[0]+'</p><p>'+detail[1]+'</p></div>'+
    '<h3>5. Türkçe konuşanların sık yaptığı hata</h3><div class="example"><p>'+(coaching[1]||"İngilizce yardımcı fiil düzenini koru; Türkçedeki cümle yapısını doğrudan aktarma.")+'</p></div>'+
    '<h3>6. Üretim çalışması</h3><div class="example"><p>'+(coaching[2]||"Bu yapıyla kendi hayatından üç cümle kur.")+'</p><p class="meta">Önce kendi cümleni kur, sonra özne, yardımcı fiil, ana fiil ve zaman ifadesini kontrol et. Cümlelerini sesli oku.</p></div>'+
