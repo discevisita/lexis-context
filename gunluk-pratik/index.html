@@ -3,7 +3,7 @@
 <style>
 :root{color-scheme:dark;--bg:#10131b;--panel:#1c2638;--line:#394965;--muted:#aab6cb;--accent:#8799ff;--good:#55c99a;--bad:#ff8992}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#263653,var(--bg) 55%);color:#f5f7ff;font:16px system-ui;padding:16px}main{max-width:760px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.sub,.muted{color:var(--muted);font-size:13px}.level{border:1px solid var(--line);padding:7px 11px;border-radius:99px;color:#cbd4ff}.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:20px 0}.tabs button,button,select,input{font:inherit}.tabs button,button,select{background:#202c42;color:white;border:1px solid var(--line);border-radius:12px;padding:11px;cursor:pointer}.tabs button{font-size:13px}.tabs button.active{background:#43558b;border-color:#7185dc}.panel{background:#1a2435;border:1px solid var(--line);border-radius:20px;padding:20px;margin:12px 0}.eyebrow{color:#aebaff;font-size:12px;text-transform:uppercase;letter-spacing:.09em}.title{font-size:24px;font-weight:800;margin:7px 0}.lead{color:#c3cee0;line-height:1.6}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.primary{background:#5267b2;border-color:#7589db}.secondary{background:#25344d}.reading{font-size:19px;line-height:1.8;white-space:pre-line}.translation{display:none;color:#b9c8df;line-height:1.6;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9px;margin-top:14px}.word{background:#222f46;border:1px solid var(--line);padding:11px;border-radius:12px}.vocab-word{width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer}.vocab-word:active{border-color:var(--accent);background:#2c3d5c}.vocab-word:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.word b{display:block}.word span{font-size:13px;color:var(--muted)}.option{display:block;width:100%;text-align:left;margin:9px 0;background:#222f46}.option.correct{border-color:var(--good);background:#183c35}.option.wrong{border-color:var(--bad);background:#462832}.feedback{min-height:26px;margin:12px 0;color:#cbd5e8}.progress{height:9px;background:#303b50;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--accent);width:0}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#222f46;padding:14px;border-radius:14px}.stat strong{font-size:24px;display:block}.stat small{color:var(--muted)}input{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;background:#111a29;color:white}.pattern-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px;margin:14px 0}.pattern-choice{min-height:76px;text-align:left;background:#222f46}.pattern-choice.active{background:#43558b;border-color:#8799ff}.pattern-choice b{display:block;font-size:17px}.pattern-choice small{display:block;color:#c0cbe0;margin-top:5px}.pattern-tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.pattern-tools select{width:100%;min-width:0}.sentence-target{background:#222f46;padding:14px;border-radius:12px;font-size:18px;font-weight:700}.pattern-feedback{min-height:48px;line-height:1.5;margin:12px 0}.pattern-feedback.good{color:var(--good)}.pattern-feedback.bad{color:#ffb0b6}@media(max-width:540px){.pattern-tools{grid-template-columns:1fr}}.hidden{display:none}.foot{text-align:center;color:#8794aa;font-size:12px;margin:24px 0}@media(max-width:540px){body{padding:12px}.tabs{grid-template-columns:repeat(3,1fr)}.panel{padding:16px}.title{font-size:21px}.reading{font-size:18px}}.reading,.translation{box-sizing:border-box;width:100%;background:#222f46;border:1px solid #394965;border-radius:14px;padding:13px;margin:10px 0;font-family:inherit;font-size:19px;font-weight:600;line-height:1.8;color:#c3cee0;white-space:pre-line;text-align:left}</style></head><body><main>
 <header class="top"><div><strong>CONTEXT</strong><div class="sub">English Learning Platform · Lexis + Context</div></div><span class="level" id="level">A2 Başlangıç</span></header>
-<nav class="tabs" id="tabs"><button class="active" data-page="reading">Okuma</button><button data-page="patterns">Kalıp pratiği</button><button data-page="progress">İlerleme</button></nav>
+<div class="eyebrow" style="margin:12px 0">100 ÖYKÜ · OKUMA VE ANLAMA TESTLERİ</div>
 <script>
 (function(){
   function activatePage(id){
@@ -21,9 +21,9 @@
   });
 })();
 </script>
-<section id="reading" class="page"><div class="panel"><div class="row" style="justify-content:space-between;gap:10px;margin:0 0 14px"><button type="button" id="prevReadTop" aria-label="Önceki hikâye" title="Önceki hikâye" style="flex:1;min-height:44px;padding:9px 12px;font-size:14px;font-weight:700;background:#5267b2;border:2px solid #9aabff;color:#fff;border-radius:12px;box-shadow:0 2px 8px #0006">↑ Önceki hikâye</button><button type="button" id="nextReadTop" aria-label="Sonraki hikâye" title="Sonraki hikâye" style="flex:1;min-height:44px;padding:9px 12px;font-size:14px;font-weight:700;background:#5267b2;border:2px solid #9aabff;color:#fff;border-radius:12px;box-shadow:0 2px 8px #0006">↓ Sonraki hikâye</button></div><div class="eyebrow" id="readLevel">A2 · Okuma</div><div class="title" id="readTitle"></div><p class="muted" id="readMeta">Öykü 1 / 100</p><label class="muted" for="storyPicker">100 öyküden birini seç</label><select id="storyPicker" aria-label="100 öykü arasından seç" style="width:100%;margin:6px 0 14px"></select><p class="muted" id="storyFocus"></p><div class="reading" id="readText" aria-label="İngilizce öykü metni"></div><section class="vocab-section"><h3>Metindeki önemli kelimeler</h3><p class="muted">Bunlar metinde geçen, anlamayı kolaylaştıran kelime ve ifadelerdir. İngilizce kelimeye dokunarak telaffuzunu dinleyebilirsin.</p><div class="vocab" id="vocab"></div></section><div class="row"><button id="showTranslation" class="secondary">Türkçe çeviriyi göster</button><button id="listenStory" class="primary">🔊 Öyküyü dinle</button><button id="stopStory">Durdur</button></div><div id="readTranslation" class="translation"></div><div class="panel" id="storyQuiz"><div class="eyebrow">Okuduğunu anlama</div><p id="storyQuestionCount" class="muted"></p><h3 id="storyQuestion"></h3><div id="storyOptions"></div><p id="storyFeedback" class="feedback"></p><button id="storyNext" class="primary" disabled>Sonraki soru</button></div><div class="row" style="margin-top:16px"><button id="prevRead">Önceki metin</button><button class="primary" id="nextRead">Sonraki metin →</button></div></div></section>
-<section id="patterns" class="page hidden"><div class="panel"><div class="eyebrow">Konuşma pratiği · A2–B1</div><div class="title">Kalıplarla kendi cümleni kur</div><p class="lead">Her kalıpta geniş bir eylem havuzundan seçilen 5 cümle kur. Önce anlamı kavra, sonra İngilizceyi kendin yaz. Cevabından sonra doğru örneği ve yapının neden öyle kurulduğunu gör; bölüm sonunda puanını değerlendir.</p><div class="pattern-grid" id="patternChoices"></div><p class="muted" id="patternScore"></p><div class="progress"><span id="patternBar"></span></div><div class="pattern-tools"><div><label class="muted" for="patternVerb">Fiil / eylem</label><select id="patternVerb"></select></div><div><label class="muted" for="patternSubject">Soru kalıbı</label><select id="patternSubject"><option value="Can I">Can I — Ben yapabilir miyim?</option><option value="Can you">Can you — Sen yapabilir misin?</option></select></div></div><p class="muted" id="patternRule"></p><div class="eyebrow">Durum · İngilizce cümle kur</div><div class="sentence-target" id="patternPrompt"></div><p class="muted" id="patternStep">Önce özneyi, sonra kalıbı, en son fiilin yalın hâlini düşün.</p><input id="patternAnswer" autocomplete="off" placeholder="İngilizce cümleni buraya yaz" style="margin-top:12px"><div class="row" style="margin-top:10px"><button class="primary" id="patternCheck">Cevabı kontrol et</button><button id="patternHint">Doğru cevabı göster</button><button id="patternNext" disabled>Sonraki soru</button></div><p class="pattern-feedback" id="patternFeedback" aria-live="polite"></p><button id="patternListen" class="secondary">🔊 İngilizce örneği dinle</button><button id="patternNextSection" class="primary" style="display:none;margin-top:12px">Sonraki kalıp →</button></div><div class="panel"><div class="eyebrow">Bölüm sonunda</div><p class="lead">5 sorunun sonunda doğru sayını, toplam puanını ve başarı yüzdesini göreceksin. Sonraki kalıba geçmek için düğmeye sen basacaksın.</p></div></section>
-<section id="progress" class="page hidden"><div class="panel"><div class="eyebrow">Öğrenme geçmişin</div><div class="title">İstikrarlı ilerleme</div><div class="statgrid"><div class="stat"><strong id="readCount">0</strong><small>Okunan metin</small></div><div class="stat"><strong id="quizScore">0%</strong><small>Test başarısı</small></div><div class="stat"><strong id="studyDays">0</strong><small>Çalışılan gün</small></div></div><h3 style="margin-top:22px">Seviye yolculuğu</h3><div class="progress"><span id="levelbar"></span></div><p class="muted" id="leveltext">A2 başlangıç</p><h3>Tekrar zamanı gelen kelimeler</h3><p id="reviewSummary" class="lead">Dersleri tamamladıkça kelimelerin tekrar listene eklenecek.</p><button id="reviewNow" class="secondary">Kelime tekrarını başlat</button><p class="lead">A2 tamamlanmadan B1 aşaması açılmaz. İlerleme; okuma, anlama, kelime ve yazma görevleriyle değerlendirilir.</p><button id="reset" class="secondary">İlerlemeyi sıfırla</button></div></section>
+<section id="reading" class="page"><div class="panel"><div class="row" style="justify-content:space-between;gap:10px;margin:0 0 14px"><button type="button" id="prevReadTop" aria-label="Önceki hikâye" title="Önceki hikâye" style="flex:1;min-height:44px;padding:9px 12px;font-size:14px;font-weight:700;background:#5267b2;border:2px solid #9aabff;color:#fff;border-radius:12px;box-shadow:0 2px 8px #0006">↑ Önceki hikâye</button><button type="button" id="nextReadTop" aria-label="Sonraki hikâye" title="Sonraki hikâye" style="flex:1;min-height:44px;padding:9px 12px;font-size:14px;font-weight:700;background:#5267b2;border:2px solid #9aabff;color:#fff;border-radius:12px;box-shadow:0 2px 8px #0006">↓ Sonraki hikâye</button></div><div class="eyebrow" id="readLevel">A2 · Okuma</div><div class="title" id="readTitle"></div><p class="muted" id="readMeta">Öykü 1 / 100</p><label class="muted" for="storyPicker">100 öyküden birini seç</label><select id="storyPicker" aria-label="100 öykü arasından seç" style="width:100%;margin:6px 0 14px"></select><p class="muted" id="storyFocus"></p><div class="reading" id="readText" aria-label="İngilizce öykü metni"></div><section class="vocab-section"><h3>Metindeki önemli kelimeler</h3><p class="muted">Bunlar metinde geçen, anlamayı kolaylaştıran kelime ve ifadelerdir. İngilizce kelimeye dokunarak telaffuzunu dinleyebilirsin.</p><div class="vocab" id="vocab"></div></section><div class="row"><button id="showTranslation" class="secondary">Türkçe çeviriyi göster</button><button id="listenStory" class="primary">🔊 Öyküyü dinle</button><button id="stopStory">Durdur</button></div><div id="readTranslation" class="translation"></div><section class="quiz" id="storyQuiz"><div class="eyebrow">Hikâyeyi anlama testi</div><h3>Okuduğunu anlama</h3><p id="storyQuestionCount" class="muted"></p><div id="storyQuestions"></div><button type="button" id="storyCheck" class="primary">Testi değerlendir</button><p id="storyFeedback" class="feedback" aria-live="polite"></p></section><div class="row" style="margin-top:16px"><button id="prevRead">Önceki öykü</button><button class="primary" id="nextRead">Sonraki öykü →</button></div></div></section>
+
+
 <div class="foot">İngilizce Öğrenme Koçu · Kişisel çalışma alanın</div></main>
 <script src="../shared-language-data.js?v=1"></script>
 <script src="./stories.js?v=16"></script>
@@ -61,12 +61,7 @@ function speakVocabWord(word){if(!("speechSynthesis" in window))return;storySpee
 function renderRead(){const l=lessons[state.read%lessons.length];$("readMeta").textContent="Öykü "+(state.read+1)+" / "+lessons.length+" · "+l.level+" · "+l.text.split(" ").length+" kelime";$("readLevel").textContent=l.level+" · Okuma";$("readTitle").textContent=l.title;
  $("readText").textContent=l.text;
  $("storyFocus").textContent="Bu öyküde: "+l.focus;$("storyFocus").textContent="Bu derste: "+l.focus;$("readMeta").textContent="Metin "+(state.read+1)+" · "+l.text.split(" ").length+" kelime";$("readText").textContent=l.text;$("readTranslation").textContent=l.tr;$("readTranslation").style.display="none";$("showTranslation").textContent="Türkçe çeviriyi göster";const vocab=$("vocab");vocab.innerHTML="";l.words.forEach(w=>{const word=window.getSharedStoryTerm(w);const button=document.createElement("button");button.type="button";button.className="word vocab-word";button.setAttribute("aria-label",word+" kelimesini İngilizce dinle");const term=document.createElement("b");term.textContent=word;const meaning=document.createElement("span");meaning.textContent=window.getSharedStoryMeaning(w);button.append(term,meaning);button.addEventListener("click",()=>speakVocabWord(word));vocab.appendChild(button)})}
-function renderProgress(){const pct=state.answered?Math.round(state.correct/state.answered*100):0;const lp=levelProgress();$("readCount").textContent=state.readDone.length;$("quizScore").textContent=pct+"%";$("studyDays").textContent=state.days.length;$("levelbar").style.width=lp.pct+"%";$("leveltext").textContent=level()+" · "+lp.detail}
-$("patternVerb").onchange=()=>{patternActionIndex=Number($("patternVerb").value);$("patternPrompt").textContent=patternActions[patternActionIndex].tr[patternType==="can"?($("patternSubject").value==="Can I"?"canI":"canYou"):patternType];$("patternAnswer").value="";$("patternFeedback").textContent=""};
- $("patternSubject").onchange=patternRender;$("patternNext").onclick=patternAdvance;$("patternNextSection").onclick=patternNextSection;$("patternCheck").onclick=patternCheckAnswer;
- $("patternHint").onclick=()=>{$("patternFeedback").className="pattern-feedback";$("patternFeedback").textContent="Doğru örnek: "+patternExpected()};
- $("patternListen").onclick=()=>{if("speechSynthesis" in window){const u=new SpeechSynthesisUtterance(patternExpected());u.lang="en-US";u.rate=0.89;const voice=chooseEnglishVoice();if(voice)u.voice=voice;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}};
-$("tabs").onclick=e=>{const b=e.target.closest("[data-page]");if(b)page(b.dataset.page)};document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{if(b.dataset.go==="grammar")markTask("grammar");page(b.dataset.go)});
+function renderProgress(){}
 function chooseEnglishVoice(){
  const voices=window.speechSynthesis.getVoices();
  const english=voices.filter(v=>/^en(-|$)/i.test(v.lang));
@@ -99,11 +94,11 @@ $("nextReadTop").onclick=()=>{$("nextRead").click()};
 
 
 $("reset").onclick=()=>{if(confirm("Tüm ilerlemen silinsin mi?")){localStorage.removeItem("coach-state");location.reload()}};
-renderRead();renderProgress();patternRender();page("reading");
+renderRead();
 </script>
 <script>
 (function(){
-let qi=0,correct=0,answered=false;
+
 const $=id=>document.getElementById(id);
 function renderStory(){
  const picker=$("storyPicker");
@@ -123,24 +118,42 @@ function renderStory(){
  const storyText=l.text.toLocaleLowerCase("en");
  const orderedWords=l.words.map((w,i)=>{const term=window.getSharedStoryTerm(w);return {w,term,i,pos:storyText.indexOf(term.toLocaleLowerCase("en"))}}).sort((a,b)=>{const ap=a.pos<0?Number.MAX_SAFE_INTEGER:a.pos;const bp=b.pos<0?Number.MAX_SAFE_INTEGER:b.pos;return ap-bp||a.i-b.i;});
  orderedWords.forEach(({w,term})=>{const b=document.createElement("button");b.type="button";b.className="word vocab-word";b.setAttribute("aria-label",term+" kelimesini İngilizce dinle");const a=document.createElement("b");a.textContent=term;const m=document.createElement("span");m.textContent=window.getSharedStoryMeaning(w);b.append(a,m);b.onclick=()=>speakVocabWord(term);vocab.append(b)});
- qi=0;correct=0;renderQuestion();
- $("nextRead").textContent=state.read===lessons.length-1?"İlk derse dön":"Sonraki ders →";
+ renderQuestion();
+ $("nextRead").textContent=state.read===lessons.length-1?"İlk öyküye dön":"Sonraki öykü →";
 }
 function renderQuestion(){
- const q=lessons[state.read].questions[qi];$("storyQuestion").textContent=q.q;
- $("storyQuestionCount").textContent="Soru "+(qi+1)+" / 3 · Doğru: "+correct;
- $("storyOptions").innerHTML="";$("storyFeedback").textContent="";$("storyNext").disabled=true;answered=false;
- q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="option";b.textContent=a;b.onclick=()=>{if(answered)return;answered=true;const ok=i===q.c;if(ok)correct++;state.answered++;state.correct+=ok?1:0;state.levelTrack.answered++;state.levelTrack.correct+=ok?1:0;[...$("storyOptions").children].forEach((x,j)=>{x.disabled=true;if(j===q.c)x.classList.add("correct")});if(!ok)b.classList.add("wrong");$("storyFeedback").textContent=(ok?"Doğru. ":"Tekrar incele. ")+q.why;$("storyNext").disabled=false;$("storyNext").textContent=qi===2?"Anlama bölümünü bitir":"Sonraki soru";save()};$("storyOptions").append(b)});
+ const questions=lessons[state.read].questions||[];
+ $("storyQuestionCount").textContent=questions.length+" çoktan seçmeli soru. Tüm soruları yanıtladıktan sonra testi değerlendir.";
+ const root=$("storyQuestions");root.innerHTML="";
+ questions.forEach((q,i)=>{
+  const box=document.createElement("article");box.className="q";box.dataset.q=String(i);
+  const title=document.createElement("p");title.textContent=(i+1)+". "+q.q;box.append(title);
+  q.a.forEach((option,j)=>{const b=document.createElement("button");b.type="button";b.className="option";b.dataset.answer=String(j);b.textContent=option;b.addEventListener("click",()=>{box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");});box.append(b)});
+  const feedback=document.createElement("div");feedback.className="feedback";feedback.id="storyFeedback"+i;box.append(feedback);root.append(box);
+ });
+ $("storyFeedback").textContent="";$("storyCheck").disabled=false;$("storyCheck").textContent="Testi değerlendir";
 }
-$("storyNext").onclick=()=>{if(!answered)return;if(qi<2){qi++;renderQuestion()}else{if(!state.storyResults)state.storyResults={};state.storyResults[state.read]={complete:true,score:correct,total:3};if(!Array.isArray(state.readDone))state.readDone=[];if(!state.readDone.includes(state.read))state.readDone.push(state.read);if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];if(!state.levelTrack.reads.includes(state.read))state.levelTrack.reads.push(state.read);markTask("read");touch();save();$("storyQuestion").textContent="Anlama bölümü tamamlandı · "+correct+"/3";$("storyOptions").innerHTML="";$("storyFeedback").textContent="Şimdi öyküdeki kelimeleri gözden geçir.";$("storyNext").disabled=true;$("storyNext").textContent="Tamamlandı";renderProgress()}};
+$("storyCheck").onclick=()=>{
+ const questions=lessons[state.read].questions||[];let correct=0,answeredCount=0;
+ questions.forEach((q,i)=>{const box=$("storyQuestions").querySelector('[data-q="'+i+'"]');const selected=box.querySelector(".option.selected");const feedback=$("storyFeedback"+i);
+ if(selected){answeredCount++;const ok=Number(selected.dataset.answer)===Number(q.c);if(ok)correct++;feedback.textContent=ok?"Doğru. "+q.why:"Doğru cevap: "+q.a[q.c]+". "+q.why;feedback.style.color=ok?"var(--good)":"var(--bad)";}
+ else{feedback.textContent="Bu soruyu henüz yanıtlamadın.";feedback.style.color="var(--gold)";}
+ });
+ if(answeredCount<questions.length){$("storyFeedback").textContent="Test tamamlanmadı: "+answeredCount+"/"+questions.length+" soru yanıtlandı. Eksik soruları cevapla.";return;}
+ const score=Math.round(correct/questions.length*100);
+ if(!state.storyResults)state.storyResults={};state.storyResults[state.read]={complete:true,score,total:questions.length};
+ if(!Array.isArray(state.readDone))state.readDone=[];if(!state.readDone.includes(state.read))state.readDone.push(state.read);
+ if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];if(!state.levelTrack.reads.includes(state.read))state.levelTrack.reads.push(state.read);
+ state.answered=(state.answered||0)+questions.length;state.correct=(state.correct||0)+correct;
+ markTask("read");touch();save();
+ $("storyFeedback").textContent="Sonuç: "+correct+"/"+questions.length+" doğru · Başarı: "+score+"/100. "+(score>=70?"Çok iyi!":"Yanlış cevaplarını ve açıklamaları tekrar incele.");
+ $("storyFeedback").style.color=score>=70?"var(--good)":"var(--gold)";
+ $("storyCheck").disabled=true;$("storyCheck").textContent="Test tamamlandı";
+ $("storyQuestions").querySelectorAll(".option").forEach(b=>b.disabled=true);
+};
 $("nextRead").onclick=()=>{state.read=(state.read+1)%lessons.length;save();renderRead()};
 $("reviewNow").onclick=()=>{const due=(state.reviewCards||[]).filter(c=>c.due<=Date.now());if(!due.length){$("reviewSummary").textContent="Bugün tekrar zamanı gelen kelime yok.";return;}const c=due[0];const yes=confirm(c.word+"\nAnlamı: "+c.meaning+"\nHatırladın mı?");c.interval=yes?Math.min(c.interval*2,30):1;c.due=Date.now()+c.interval*86400000;save();renderProgress()};
-const oldProgress=renderProgress;
-renderProgress=function(){oldProgress();const due=(state.reviewCards||[]).filter(c=>c.due<=Date.now());$("reviewSummary").textContent=due.length+" kelime tekrar zamanı geldi.";};
-const oldLevel=level;
-level=function(){return "A2 · Temel program"};
-const oldLevelProgress=levelProgress;
-levelProgress=function(){const n=Object.keys(state.storyResults||{}).filter(k=>state.storyResults[k].complete).length;return {pct:Math.round(n/lessons.length*100),detail:n+"/"+lessons.length+" A2 dersi tamamlandı. B1 için ayrıca beceri değerlendirmesi gerekir."};};
+
 renderRead=renderStory;
 function navigateStory(delta){
  const total=lessons.length;
@@ -159,7 +172,6 @@ function navigateStory(delta){
  if("speechSynthesis" in window)window.speechSynthesis.cancel();
  save();
  renderStory();
- renderProgress();
  const picker=$("storyPicker");
  if(picker)picker.value=String(state.read);
 }
