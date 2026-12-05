@@ -247,6 +247,7 @@ function renderCourses(){
 }
 function closeLesson(){
  const panel=$("lessonDetail");
+ $("placementPanel").style.display="";
  panel.classList.remove("open");
  panel.innerHTML="";
  activeLesson=null;
@@ -254,6 +255,7 @@ function closeLesson(){
 }
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
+ $("placementPanel").style.display="none";
  activeLesson=id;progress[id]=progress[id]||{};progress[id].started=true;save();
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
  $("lessonDetail").classList.add("open");
