@@ -141,6 +141,32 @@ const oldLevel=level;
 level=function(){return "A2 · Temel program"};
 const oldLevelProgress=levelProgress;
 levelProgress=function(){const n=Object.keys(state.storyResults||{}).filter(k=>state.storyResults[k].complete).length;return {pct:Math.round(n/lessons.length*100),detail:n+"/"+lessons.length+" A2 dersi tamamlandı. B1 için ayrıca beceri değerlendirmesi gerekir."};};
-renderRead=renderStory;renderRead();renderProgress();
+renderRead=renderStory;
+function navigateStory(delta){
+ const total=lessons.length;
+ if(!total)return;
+ const current=((Number(state.read)||0)%total+total)%total;
+ if(delta>0){
+  if(!Array.isArray(state.readDone))state.readDone=[];
+  if(!state.readDone.includes(current))state.readDone.push(current);
+  if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];
+  if(!state.levelTrack.reads.includes(current))state.levelTrack.reads.push(current);
+  markTask("read");touch();
+ }
+ state.read=(current+delta+total)%total;
+ if(storyAudio){storyAudio.pause();storyAudio.currentTime=0;storyAudio=null;}
+ storySpeechRun++;
+ if("speechSynthesis" in window)window.speechSynthesis.cancel();
+ save();
+ renderStory();
+ renderProgress();
+ const picker=$("storyPicker");
+ if(picker)picker.value=String(state.read);
+}
+$("prevRead").onclick=()=>navigateStory(-1);
+$("nextRead").onclick=()=>navigateStory(1);
+$("prevReadTop").onclick=()=>navigateStory(-1);
+$("nextReadTop").onclick=()=>navigateStory(1);
+renderRead();renderProgress();
 })();
 </script></body></html>
