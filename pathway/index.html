@@ -1122,7 +1122,7 @@ function openLesson(id){
 function checkQuiz(l){
  const root=$("lessonDetail"),result=$("quizResult");
  if(!l||!root||!result)return;
- const baseQuiz=[...(Array.isArray(l.quiz)?l.quiz:[]),...(Array.isArray(quizExtension[l.id])?quizExtension[l.id]:[])];
+ const baseQuiz=getLessonQuiz(l);
  const quiz=[...baseQuiz,...buildSupplementalQuiz(l,baseQuiz.length)];
  if(!quiz.length){result.textContent="Bu dersin test soruları yüklenemedi. Dersi yeniden açmayı dene.";return;}
  let correct=0,answered=0,missing=false;
