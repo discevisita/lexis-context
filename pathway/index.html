@@ -113,8 +113,32 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 }
 .global-back{position:relative!important;padding:10px 18px 10px 34px!important;justify-content:flex-start!important}.global-back #globalBackLabel{position:relative;z-index:1;margin-left:2px}.global-back .return-corner{position:absolute;display:flex;width:22px;height:22px;align-items:center;justify-content:center;pointer-events:none}.global-back .return-corner svg{display:block;width:100%;height:100%;fill:#fff}.global-back .return-corner-left{top:5px;left:7px}.global-back .return-corner-right{right:7px;bottom:5px}
 .global-back:active{filter:brightness(1.08)}
-.course-grid.level-view{padding-top:2px!important}
-.detail.open{padding-top:14px!important}
+/* Seviye listesi geri butonunun altında ayrı bir kaydırma alanında kalır. */
+.course-grid.level-view{
+ padding:8px 3px 24px!important;
+ margin:0!important;
+ min-height:0!important;
+ flex:1 1 0!important;
+ overflow-y:auto!important;
+ overflow-x:hidden!important;
+ scroll-padding-top:8px;
+ overscroll-behavior:contain;
+ contain:layout paint;
+}
+.course-grid.level-view .course-level-heading{
+ position:relative!important;
+ top:auto!important;
+ margin:0 0 12px!important;
+ padding:8px 2px 12px!important;
+}
+.course-grid.level-view .lesson-card{
+ position:relative;
+ scroll-margin-block:10px;
+ min-width:0;
+ max-width:100%;
+ box-sizing:border-box;
+}
+.detail.open{padding:14px!important;min-height:0!important;flex:1 1 0!important;overflow-y:auto!important}
 
 
 /* Sabit uygulama kabuğu: yalnızca içerik alanı kendi içinde kayar. */
@@ -778,6 +802,8 @@ $("globalBackButton").addEventListener("click",()=>{
  if(selectedLevel){selectedLevel=null;renderCourses();}
 });
 function renderCourses(){
+ const grid=$("courseGrid");
+ grid.scrollTop=0;
  $("activeLessonBadge").textContent=selectedLevel?selectedLevel+" Dersleri":"Seviyeler";
  syncGlobalBack();
  const levelOrder=["A1","A2","B1","B2"];
@@ -884,7 +910,7 @@ function checkQuiz(l){
  result.style.color=passed?"var(--green)":"var(--gold)";
  renderCourses();
 }
-$("courseGrid").addEventListener("click",e=>{const level=e.target.closest("[data-level]");if(level){selectedLevel=level.dataset.level;renderCourses();return;}const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
+$("courseGrid").addEventListener("click",e=>{const level=e.target.closest("[data-level]");if(level){selectedLevel=level.dataset.level;const grid=$("courseGrid");grid.scrollTop=0;renderCourses();grid.scrollTop=0;return;}const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
 
 $("lessonDetail").addEventListener("click",e=>{const back=e.target.closest("[data-return-level]");if(back){e.preventDefault();closeLesson();return;}const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
 renderCourses();
