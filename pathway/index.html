@@ -81,7 +81,7 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .lesson-return.bottom{display:flex!important;visibility:visible!important;opacity:1!important;margin:20px 0 4px;position:relative;z-index:20;pointer-events:auto}
 .course-level-heading{display:flex;flex-direction:column;align-items:stretch!important;gap:10px!important;position:relative;z-index:1;align-self:start;background:#101827;padding:8px 0 12px!important;margin:0 0 4px!important}
 .course-level-heading>div{text-align:left!important}
-.return-symbol{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:38px;height:38px;margin-left:12px}.return-symbol svg{display:block;width:100%;height:100%;fill:#22A447;filter:drop-shadow(0 1px 1px rgba(0,0,0,.22))}
+.return-symbol{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:36px;height:36px;margin-left:12px}.return-symbol svg{display:block;width:100%;height:100%;fill:#27B45A;filter:drop-shadow(0 1px 1px rgba(0,0,0,.22))}
 .global-back[hidden]{display:none!important}
 /* Tek ve belirgin geri dönüş çubuğu: ekranın üst bölümünde sabit. */
 .global-back{
@@ -145,7 +145,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 
 <footer class="foot">PATHWAY · Özgün ders içeriği · CEFR hedefleriyle uyumlu tasarım</footer>
 </main>
-<button type="button" id="globalBackButton" class="lesson-return global-back" hidden><span id="globalBackLabel"></span><span class="return-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M21 7H11V1L0 12l11 11v-7h10c8 0 13 5 13 12s-5 12-13 12h-7v8h7c13 0 21-8 21-20S34 7 21 7Z"/></svg></span></button>
+<button type="button" id="globalBackButton" class="lesson-return global-back" hidden><span id="globalBackLabel"></span><span class="return-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M18 8H9V2L0 13l9 11v-7h10c9 0 15 5 15 13 0 7-5 11-13 11h-8v7h8c17 0 22-10 22-19C43 17 33 8 18 8Z"/></svg></span></button>
 <script>
 const lessons=[
 {id:"a1-01",level:"A1",title:"Present Simple: günlük rutinler",category:"grammar",minutes:25,goal:"Günlük alışkanlıklarını, rutinlerini ve genel gerçekleri doğru özne-fiil uyumuyla anlatabilmek.",topics:["I / you / we / they ve he / she / it","Olumlu cümlede -s / -es","Olumsuz ve soru cümlelerinde do / does"],explain:"Present Simple; alışkanlıkları, tekrar eden işleri ve genel gerçekleri anlatır. I, you, we, they ile fiilin yalın hâli kullanılır. He, she, it ile olumlu cümlede fiile genellikle -s veya -es eklenir. Olumsuz ve soru cümlelerinde does kullanıldığında ana fiil yalın hâle döner.",examples:[["I usually have breakfast at seven.","Genellikle saat yedide kahvaltı yaparım."],["My brother works in a hotel.","Erkek kardeşim bir otelde çalışıyor."],["She doesn't drive to work.","İşe arabayla gitmez."],["What time do you start work?","İşe saat kaçta başlarsın?"]],formula:"I / You / We / They + V1  ·  He / She / It + V-s  ·  Do / Does + subject + V1?",quiz:[{q:"My sister ___ English every evening.",opts:["study","studies","studying"],a:1,why:"My sister = she. Olumlu Present Simple cümlesinde fiile -ies gelir: studies."},{q:"___ your parents live in Ankara?",opts:["Do","Does","Are"],a:0,why:"Your parents çoğul özne olduğu için soru yardımcı fiili do kullanılır."},{q:"He doesn't ___ coffee.",opts:["drinks","drink","drinking"],a:1,why:"Doesn't sonrasında ana fiil yalın hâlde kullanılır: drink."}]},
