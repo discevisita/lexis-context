@@ -175,6 +175,21 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 }
 .course-grid.level-view .lesson-button .lesson-progress{flex:0 0 4px;margin-top:8px}
 
+/* Marka alanı her ekrandan ana seviyeler sayfasına döndürür. */
+.home-nav{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:0;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;min-width:0}
+.home-nav strong{font:inherit;font-size:20px;font-weight:800;letter-spacing:.06em;color:#f5f7ff}
+.home-nav .muted{display:block}
+.location-badge{
+ display:inline-flex!important;align-items:center;justify-content:center;
+ min-width:58px;min-height:38px;padding:7px 13px!important;box-sizing:border-box;
+ border:1px solid #8FA9D3!important;border-radius:13px!important;
+ background:linear-gradient(145deg,#344C70,#243752)!important;
+ color:#F5F8FF!important;font-size:14px!important;font-weight:900!important;
+ letter-spacing:.35px;box-shadow:0 0 0 2px rgba(143,169,211,.18),0 3px 10px rgba(0,0,0,.22);
+ text-shadow:0 1px 1px rgba(0,0,0,.25);flex:0 0 auto
+}
+.home-nav:focus-visible{outline:2px solid #9bbaff;outline-offset:5px;border-radius:4px}
+
 /* Sabit uygulama kabuğu: yalnızca içerik alanı kendi içinde kayar. */
 html{height:100%;overflow:hidden;overscroll-behavior:none}
 body{height:100%;height:100dvh;min-height:0;box-sizing:border-box;margin:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));overflow:hidden;overscroll-behavior:none;position:fixed;inset:0;width:100%;display:flex;flex-direction:column}
@@ -192,7 +207,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 </head>
 <body>
 <main>
-<div class="head"><div><strong>PATHWAY</strong><div class="muted">English Learning Platform</div></div><span class="pill" id="activeLessonBadge">Seviyeler</span></div>
+<div class="head"><button type="button" id="homeNav" class="home-nav" aria-label="Seviyeler ana ekranına dön"><strong>PATHWAY</strong><span class="muted">English Learning Platform</span></button><span class="pill location-badge" id="activeLessonBadge">Seviyeler</span></div>
 <button type="button" id="globalBackButton" class="lesson-return global-back" hidden><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span id="globalBackLabel"></span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
@@ -833,6 +848,17 @@ function syncGlobalBack(){
  }else button.hidden=true;
  $("courseGrid").classList.toggle("level-view",!!selectedLevel&&!activeLesson);
 }
+$("homeNav").addEventListener("click",()=>{
+ selectedLevel=null;
+ activeLesson=null;
+ const panel=$("lessonDetail");
+ panel.classList.remove("open");
+ panel.style.display="none";
+ panel.innerHTML="";
+ $("courseGrid").style.display="";
+ renderCourses();
+ $("courseGrid").scrollTop=0;
+});
 $("globalBackButton").addEventListener("click",()=>{
  if(activeLesson){closeLesson();return;}
  if(selectedLevel){selectedLevel=null;renderCourses();}
