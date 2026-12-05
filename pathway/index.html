@@ -85,7 +85,10 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 .course-grid::-webkit-scrollbar,.detail::-webkit-scrollbar{display:none}
 .detail{flex:1 1 auto;min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0;padding:14px;scroll-margin:0;scrollbar-width:none}
 .detail.open{display:block}
-.detail .lesson-return.top{position:sticky;top:0;z-index:30}
+/* Ders geri dönüşü kaydırma alanından bağımsız, ekranın üstünde sabit kalır. */
+.detail.open{padding-top:68px}
+.detail .lesson-return.top{position:fixed!important;top:calc(env(safe-area-inset-top) + 72px);left:50%;transform:translateX(-50%);width:min(calc(100vw - 48px),696px);margin:0!important;z-index:1000;box-shadow:0 4px 16px rgba(0,0,0,.32)}
+.detail .lesson-return.top:active{transform:translate(-50%,1px)}
 .foot{display:none!important}
 @media(max-width:700px){body{padding-left:12px;padding-right:12px}.detail{padding:12px}}
 @media(min-width:701px){body{padding:20px}main{max-width:720px;margin:0 auto;width:100%}}
