@@ -2207,8 +2207,8 @@ window.A2_STORIES = [
           "Gate 18",
           "Gate 28"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Gate 28. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Uçuşun kapısı 18 olarak değiştirilmiş."
       },
       {
         "q": "When does boarding start?",
@@ -2217,8 +2217,8 @@ window.A2_STORIES = [
           "In one hour",
           "Immediately"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Immediately. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Görevli, binişin yaklaşık on beş dakika içinde başlayacağını söylüyor."
       },
       {
         "q": "What should the passenger have ready?",
@@ -2227,8 +2227,8 @@ window.A2_STORIES = [
           "A passport and boarding pass",
           "A train ticket"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: A train ticket. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Yolcunun pasaportunu ve biniş kartını hazır bulundurması gerekiyor."
       }
     ],
     "prompt": "Uçağa biniş kapısının değişip değişmediğini ve nerede olduğunu sor."
@@ -2261,8 +2261,8 @@ window.A2_STORIES = [
           "Chicken and fish",
           "Beef and salad"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Beef and salad. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Garson sebzeli makarna ve mantarlı risotto seçeneklerini sayıyor."
       },
       {
         "q": "What allergy does the guest have?",
@@ -2271,8 +2271,8 @@ window.A2_STORIES = [
           "Nut allergy",
           "Fish allergy"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Fish allergy. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Misafir kuruyemiş alerjisi olduğunu açıkça belirtiyor."
       },
       {
         "q": "What does the guest order?",
@@ -2281,8 +2281,8 @@ window.A2_STORIES = [
           "Mushroom risotto",
           "Fish"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Fish. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Misafir sonunda mantarlı risotto sipariş ediyor."
       }
     ],
     "prompt": "Yemek tercihlerini ve alerjini garsona açıkça anlat."
@@ -2315,8 +2315,8 @@ window.A2_STORIES = [
           "The room isn't ready",
           "The hotel is closed"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: The hotel is closed. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Resepsiyon görevlisi odanın henüz hazır olmadığını söylüyor."
       },
       {
         "q": "How long will the guest wait?",
@@ -2325,8 +2325,8 @@ window.A2_STORIES = [
           "Two hours",
           "Until tomorrow"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Until tomorrow. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Odanın yaklaşık otuz dakika içinde hazır olacağı söyleniyor."
       },
       {
         "q": "Where can the guest sit?",
@@ -2335,8 +2335,8 @@ window.A2_STORIES = [
           "In the kitchen",
           "Outside the hotel"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Outside the hotel. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Misafir beklerken salonda oturabilir."
       }
     ],
     "prompt": "Odan hazır değilse resepsiyondan çantalarını bırakmayı ve seni aramalarını iste."
@@ -2371,8 +2371,8 @@ window.A2_STORIES = [
           "On the door",
           "On the receipt"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: On the receipt. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Wi-Fi şifresi oda kartının üzerinde yazıyor."
       },
       {
         "q": "Where can the guest use the Wi-Fi?",
@@ -2381,8 +2381,8 @@ window.A2_STORIES = [
           "In the room and lobby",
           "Only downstairs"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Only downstairs. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Wi-Fi hem odada hem lobide kullanılabiliyor."
       },
       {
         "q": "What does the guest need to print?",
@@ -2391,8 +2391,8 @@ window.A2_STORIES = [
           "A boarding pass",
           "A restaurant menu"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: A restaurant menu. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Misafir biniş kartını yazdırmak istiyor."
       }
     ],
     "prompt": "Otelde Wi-Fi şifresini ve yazıcıyı nasıl kullanabileceğini sor."
@@ -2424,8 +2424,8 @@ window.A2_STORIES = [
           "A bus",
           "A restaurant"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: A restaurant. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Turist fotoğrafa saat kulesinin dâhil edilmesini istiyor."
       },
       {
         "q": "Which direction does the tourist ask the visitor to move?",
@@ -2434,8 +2434,8 @@ window.A2_STORIES = [
           "A little to the left",
           "Further back"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Further back. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Turist, fotoğrafı çeken kişiden biraz sola geçmesini istiyor."
       },
       {
         "q": "What does the tourist offer at the end?",
@@ -2444,8 +2444,8 @@ window.A2_STORIES = [
           "To take a photo of the visitor",
           "To give directions"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: To give directions. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Turist, karşılığında ziyaretçinin de fotoğrafını çekmeyi teklif ediyor."
       }
     ],
     "prompt": "Birinden senin fotoğrafını çekmesini kibarca rica et."
@@ -2478,8 +2478,8 @@ window.A2_STORIES = [
           "A large van",
           "A sports car"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: A sports car. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Rezervasyonda dört günlük küçük otomatik araç bulunuyor."
       },
       {
         "q": "What is included in the price?",
@@ -2488,8 +2488,8 @@ window.A2_STORIES = [
           "Basic insurance",
           "Full extra cover"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Full extra cover. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Temel sigorta fiyata dâhil; ek teminat ayrıca ücretli."
       },
       {
         "q": "Where can the customer collect the car?",
@@ -2498,8 +2498,8 @@ window.A2_STORIES = [
           "In the car park outside",
           "At the train station"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: At the train station. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Araç dışarıdaki otoparktan teslim alınacak."
       }
     ],
     "prompt": "Araç kiralama masasındaki görevliye rezervasyonunu ve sigorta kapsamını sor."
@@ -2533,8 +2533,8 @@ window.A2_STORIES = [
           "Number 24",
           "Number 42"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Number 42. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Şoför şehir merkezine gitmek için 24 numaralı otobüsü öneriyor."
       },
       {
         "q": "How many stops away is the market?",
@@ -2543,8 +2543,8 @@ window.A2_STORIES = [
           "About two",
           "About ten"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: About ten. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Merkezî pazarın yaklaşık altı durak uzakta olduğu belirtiliyor."
       },
       {
         "q": "When should the passenger press the stop button?",
@@ -2553,8 +2553,8 @@ window.A2_STORIES = [
           "When the stop is coming",
           "At the beginning of the journey"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: At the beginning of the journey. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Durak yaklaşırken durdurma düğmesine basması gerekiyor."
       }
     ],
     "prompt": "Otobüs şoförüne doğru otobüste olup olmadığını ve nerede ineceğini sor."
@@ -2587,8 +2587,8 @@ window.A2_STORIES = [
           "In the guest's room",
           "Outside the hotel"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Outside the hotel. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Kahvaltı zemin kattaki otel restoranında servis ediliyor."
       },
       {
         "q": "When does breakfast finish on weekdays?",
@@ -2597,8 +2597,8 @@ window.A2_STORIES = [
           "At 10:30",
           "At 11:30"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: At 11:30. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Hafta içi kahvaltı saat 10.30'da bitiyor."
       },
       {
         "q": "Which toast does the guest choose?",
@@ -2607,8 +2607,8 @@ window.A2_STORIES = [
           "Brown",
           "No toast"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: No toast. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Misafir kahverengi tost istiyor."
       }
     ],
     "prompt": "Otelde kahvaltının saatlerini, içeriğini ve vejetaryen seçenekleri sor."
@@ -2643,8 +2643,8 @@ window.A2_STORIES = [
           "A room near the lift",
           "A room on the ground floor"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: A room on the ground floor. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Misafir deniz manzaralı oda istiyor."
       },
       {
         "q": "When is the sea-view room available?",
@@ -2653,8 +2653,8 @@ window.A2_STORIES = [
           "Tomorrow",
           "Next week"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Next week. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Deniz manzaralı oda ertesi günden itibaren müsait."
       },
       {
         "q": "When can the guest move the luggage?",
@@ -2663,8 +2663,8 @@ window.A2_STORIES = [
           "Tomorrow morning",
           "At check-out"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: At check-out. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Bagajını sabah taşıyabileceği söyleniyor."
       }
     ],
     "prompt": "Otel odanı deniz manzaralı bir odayla değiştirmek istediğini kibarca anlat."
@@ -2696,8 +2696,8 @@ window.A2_STORIES = [
           "In ten minutes",
           "In twenty minutes"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: In twenty minutes. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Bir sonraki gezi otobüsü on dakika içinde geliyor."
       },
       {
         "q": "What is included in the ticket?",
@@ -2706,8 +2706,8 @@ window.A2_STORIES = [
           "An audio guide",
           "Lunch"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Lunch. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Bilete sesli rehber dâhil; yürüyüş turu ekstra ücretli."
       },
       {
         "q": "Where does the bus tour start?",
@@ -2716,8 +2716,8 @@ window.A2_STORIES = [
           "At the British Museum",
           "At the airport"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: At the airport. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Otobüs turu Londra Kulesi'nden başlıyor."
       }
     ],
     "prompt": "Gezi otobüsü için bilet al ve biletin neleri kapsadığını öğren."
@@ -2752,8 +2752,8 @@ window.A2_STORIES = [
           "A hotel booking and ticket",
           "A bank statement"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: A bank statement. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Araç kiralama görevlisi ehliyet ve pasaport istiyor."
       },
       {
         "q": "How much is the extra insurance per day?",
@@ -2762,8 +2762,8 @@ window.A2_STORIES = [
           "£12",
           "£20"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: £20. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Ek teminat günlük on iki pound."
       },
       {
         "q": "When must the car be returned?",
@@ -2772,8 +2772,8 @@ window.A2_STORIES = [
           "Saturday morning",
           "Friday at noon"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Friday at noon. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Aracın cuma günü saat altıya kadar iade edilmesi gerekiyor."
       }
     ],
     "prompt": "Araba kiralarken sigorta, navigasyon ve iade saati hakkında soru sor."
@@ -2805,8 +2805,8 @@ window.A2_STORIES = [
           "Black",
           "Brown"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Brown. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Valiz orta boy, mavi ve kırmızı etiketli."
       },
       {
         "q": "What does the staff member make?",
@@ -2815,8 +2815,8 @@ window.A2_STORIES = [
           "A report",
           "A new suitcase"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: A new suitcase. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Görevli kayıp bagaj için bir rapor oluşturacağını söylüyor."
       },
       {
         "q": "Where does the traveller want the suitcase delivered?",
@@ -2825,8 +2825,8 @@ window.A2_STORIES = [
           "To the hotel",
           "To the station"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: To the station. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Valiz bulunursa yolcunun oteline teslim edilebilecek."
       }
     ],
     "prompt": "Kayıp bagajını tarif et ve otele teslim edilmesini rica et."
@@ -2859,8 +2859,8 @@ window.A2_STORIES = [
           "Chicken and fish",
           "Beef and rice"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Beef and rice. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Menüde sebzeli makarna ve mantarlı risotto var."
       },
       {
         "q": "Why doesn't the guest choose the pasta?",
@@ -2869,8 +2869,8 @@ window.A2_STORIES = [
           "It contains nuts",
           "It has meat"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: It has meat. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Misafir peynir yemediği için Parmesan içeren makarnayı seçmiyor."
       },
       {
         "q": "What does the guest ask to leave off the salad?",
@@ -2879,8 +2879,8 @@ window.A2_STORIES = [
           "Dressing",
           "Olives"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Olives. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Salatada sos istemiyor."
       }
     ],
     "prompt": "Restoranda yemediğin bir malzemeyi ve alerjini açıkça belirt."
@@ -2915,8 +2915,8 @@ window.A2_STORIES = [
           "The hotel is closed",
           "The guest has no booking"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: The guest has no booking. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Kat hizmetlerinin odayı hazırlamak için yirmi dakikaya daha ihtiyacı var."
       },
       {
         "q": "Where can the guest wait?",
@@ -2925,8 +2925,8 @@ window.A2_STORIES = [
           "In the lounge",
           "Outside the hotel"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Outside the hotel. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Misafir salonda bekleyebilir."
       },
       {
         "q": "What does the guest ask the receptionist to do?",
@@ -2935,8 +2935,8 @@ window.A2_STORIES = [
           "Call when the room is ready",
           "Bring breakfast now"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Bring breakfast now. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Oda hazır olduğunda resepsiyonun kendisini aramasını istiyor."
       }
     ],
     "prompt": "Odan henüz hazır değilse resepsiyondan bekleme ve bagaj konusunda yardım iste."
@@ -2971,8 +2971,8 @@ window.A2_STORIES = [
           "On the lift",
           "On the menu"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: On the menu. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Şifre oda kartında yazıyor."
       },
       {
         "q": "What is the hotel network called?",
@@ -2981,8 +2981,8 @@ window.A2_STORIES = [
           "Riverside Hotel",
           "Guest Wi-Fi 2"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Guest Wi-Fi 2. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Misafir ağın adının Riverside Guest olduğunu söylüyor."
       },
       {
         "q": "When does the gym open?",
@@ -2991,8 +2991,8 @@ window.A2_STORIES = [
           "At six",
           "At seven"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: At seven. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Spor salonu sabah saat altıda açılıyor."
       }
     ],
     "prompt": "Otelde Wi-Fi'ye bağlanamadığını ve spor salonunun saatini sor."
@@ -3027,8 +3027,8 @@ window.A2_STORIES = [
           "At the bus stop",
           "In the museum"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: In the museum. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Tuvalet alışveriş merkezinin içinde."
       },
       {
         "q": "Is it free?",
@@ -3037,8 +3037,8 @@ window.A2_STORIES = [
           "No, it costs one pound",
           "Only for customers"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Only for customers. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Zemin kattaki tuvaletin ücretsiz olduğu söyleniyor."
       },
       {
         "q": "Where are the toilets inside?",
@@ -3047,8 +3047,8 @@ window.A2_STORIES = [
           "Near the café",
           "Upstairs"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Upstairs. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Tuvaletler danışma masasının yanında."
       }
     ],
     "prompt": "Şehirde umumi tuvaletin yerini ve ücretsiz olup olmadığını sor."
@@ -3081,8 +3081,8 @@ window.A2_STORIES = [
           "214",
           "241"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: 241. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Misafir oda numarasının 214 olduğunu söylüyor."
       },
       {
         "q": "Which food can the guest take from the buffet?",
@@ -3091,8 +3091,8 @@ window.A2_STORIES = [
           "Only soup",
           "Fish and chips"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Fish and chips. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Açık büfede ekmek, meyve ve yumurta bulunuyor."
       },
       {
         "q": "What does the guest want in the tea?",
@@ -3102,7 +3102,7 @@ window.A2_STORIES = [
           "A little milk"
         ],
         "c": 2,
-        "why": "Metindeki bilgi: A little milk. Bu ayrıntı doğru seçeneği destekliyor."
+        "why": "Misafir çayına biraz süt istiyor."
       }
     ],
     "prompt": "Otel kahvaltısında kahvaltının dâhil olup olmadığını ve yiyecek seçeneklerini sor."
@@ -3135,8 +3135,8 @@ window.A2_STORIES = [
           "Only the fountain",
           "The street sign"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: The street sign. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 0,
+        "why": "Turist binanın tamamının ve çeşmenin fotoğrafta olmasını istiyor."
       },
       {
         "q": "What does the visitor ask them to do?",
@@ -3145,8 +3145,8 @@ window.A2_STORIES = [
           "Stand closer together",
           "Move away"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Move away. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Fotoğrafı çeken kişi daha yakın durmalarını söylüyor."
       },
       {
         "q": "How many photos does the tourist ask for?",
@@ -3155,8 +3155,8 @@ window.A2_STORIES = [
           "Two",
           "Three"
         ],
-        "c": 2,
-        "why": "Metindeki bilgi: Three. Bu ayrıntı doğru seçeneği destekliyor."
+        "c": 1,
+        "why": "Önce bir fotoğraf çekiliyor, ardından bir tane daha isteniyor; toplam iki fotoğraf."
       }
     ],
     "prompt": "Bir turistten fotoğrafını çekmesini nazikçe iste ve fotoğrafa bir yeri de eklet."
