@@ -1017,7 +1017,7 @@ function buildSupplementalQuiz(lesson,currentCount){
  details.forEach((d,i)=>{
   const topic=topics[i]||('Konu '+(i+1)),formula=String(d[1]||'').trim(),description=String(d[0]||'').trim();
   if(formula)formulaItems.push({topic,formula,description});
-  (d[2]||[]).map(cleanExample).filter(x=>x[0]&&x[1]).forEach(pair=>exampleItems.push({topic,en:pair[0],tr:pair[1]}));
+  (d[2]||[]).map(cleanExample).filter(x=>x[0]&&x[1]&&!/\.\.\.|…/.test(x[0])).forEach(pair=>exampleItems.push({topic,en:pair[0],tr:pair[1]}));
  });
  const addQuestion=(q,opts,a,why)=>{if(result.length>=needed||opts.length!==3||new Set(opts).size!==3)return;result.push({q,opts,a,why});};
  formulaItems.forEach((target,i)=>{
