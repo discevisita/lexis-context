@@ -83,8 +83,38 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .course-level-heading>div{text-align:left!important}
 .return-symbol{font-size:22px;line-height:1;font-weight:800;margin-left:10px}
 .global-back[hidden]{display:none!important}
-.global-back{position:fixed!important;top:calc(env(safe-area-inset-top) + 72px);left:50%;transform:translateX(-50%);width:min(calc(100vw - 48px),696px);z-index:2147483000;margin:0!important;box-sizing:border-box;box-shadow:0 4px 16px rgba(0,0,0,.34)}
-.global-back:active{transform:translate(-50%,1px)}
+/* Tek ve belirgin geri dönüş çubuğu: ekranın üst bölümünde sabit. */
+.global-back{
+ position:fixed!important;
+ top:112px!important;
+ bottom:auto!important;
+ inset-block-end:auto!important;
+ left:50%!important;
+ right:auto!important;
+ transform:translateX(-50%)!important;
+ width:min(calc(100vw - 48px),696px)!important;
+ min-height:58px!important;
+ padding:14px 18px!important;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:14px;
+ z-index:2147483000!important;
+ margin:0!important;
+ box-sizing:border-box;
+ border:2px solid #F09AAA!important;
+ border-radius:14px!important;
+ background:#7F1D32!important;
+ color:#FFFFFF!important;
+ font-size:17px!important;
+ font-weight:850!important;
+ line-height:1.2;
+ letter-spacing:.1px;
+ text-align:left;
+ box-shadow:0 6px 18px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.12)!important;
+}
+.global-back .return-symbol{font-size:30px!important;font-weight:900!important;line-height:1;margin:0 2px 0 12px;flex:0 0 auto}
+.global-back:active{transform:translate(-50%,1px)!important}
 .course-grid.level-view{padding-top:68px!important}
 .detail.open{padding-top:68px!important}
 
