@@ -1012,24 +1012,26 @@ function closeLesson(){
 }
 function buildSupplementalQuiz(lesson,currentCount){
  const needed=Math.max(0,10-currentCount);if(!needed)return [];
- const details=topicDetails[lesson.id]||[],topics=lesson.topics||[],result=[];
+ const details=topicDetails[lesson.id]||[],topics=lesson.topics||[],result=[],formulaItems=[],exampleItems=[];
  const cleanExample=item=>{if(Array.isArray(item))return item;const value=String(item);const split=value.indexOf(' — ');return split>=0?[value.slice(0,split).trim(),value.slice(split+3).trim()]:[value,''];};
- const formulas=details.map((d,i)=>({topic:topics[i]||('Konu '+(i+1)),formula:String(d[1]||'').trim(),description:String(d[0]||'').trim(),examples:(d[2]||[]).map(cleanExample).filter(x=>x[0]&&x[1])}));
- for(let i=0;i<Math.min(3,needed,formulas.length);i++){
-  const target=formulas[i],wrong=formulas.filter((x,j)=>j!==i&&x.formula&&x.formula!==target.formula);
-  if(!target.formula||wrong.length<2)continue;
-  const answer=i%3,opts=[],distractors=[wrong[0].formula,wrong[1].formula];
-  for(let j=0;j<3;j++)opts.push(j===answer?target.formula:distractors.shift());
-  result.push({q:'“'+target.topic+'” konusunda doğru yapı veya kural hangisidir?',opts,a:answer,why:target.description||('Bu dersin ilgili kuralı: '+target.formula)});
+ details.forEach((d,i)=>{
+  const topic=topics[i]||('Konu '+(i+1)),formula=String(d[1]||'').trim(),description=String(d[0]||'').trim();
+  if(formula)formulaItems.push({topic,formula,description});
+  (d[2]||[]).map(cleanExample).filter(x=>x[0]&&x[1]).forEach(pair=>exampleItems.push({topic,en:pair[0],tr:pair[1]}));
+ });
+ const addQuestion=(q,opts,a,why)=>{if(result.length>=needed||opts.length!==3||new Set(opts).size!==3)return;result.push({q,opts,a,why});};
+ formulaItems.forEach((target,i)=>{
+  if(result.length>=needed)return;
+  const wrong=formulaItems.filter((x,j)=>j!==i&&x.formula!==target.formula);if(wrong.length<2)return;
+  const answer=i%3,distractors=[wrong[0].formula,wrong[1].formula],opts=[];for(let j=0;j<3;j++)opts.push(j===answer?target.formula:distractors.shift());
+  addQuestion('“'+target.topic+'” konusunda doğru yapı veya kural hangisidir?',opts,answer,target.description||('Bu konunun temel kuralı: '+target.formula));
+ });
+ for(let i=0;i<exampleItems.length&&result.length<needed;i++){
+  const target=exampleItems[i],wrong=exampleItems.filter((x,j)=>j!==i&&x.en!==target.en);if(wrong.length<2)continue;
+  const answer=(i+1)%3,distractors=[wrong[(i*2)%wrong.length].en,wrong[(i*2+1)%wrong.length].en],opts=[];for(let j=0;j<3;j++)opts.push(j===answer?target.en:distractors.shift());
+  addQuestion('“'+target.tr+'” anlamını veren ve “'+target.topic+'” konusunu örnekleyen cümle hangisidir?',opts,answer,target.en+' — '+target.tr);
  }
- if(result.length<needed&&formulas.length>=3){
-  const target=formulas[0],correct=target.examples[0],alternatives=formulas.slice(1).map(x=>x.examples[0]).filter(Boolean);
-  if(correct&&correct[0]&&alternatives.length>=2){
-   const answer=1,opts=[alternatives[0][0],correct[0],alternatives[1][0]];
-   result.push({q:'Aşağıdaki cümlelerden hangisi “'+target.topic+'” konusunu doğru örnekler?',opts,a:answer,why:correct[0]+' — '+correct[1]});
-  }
- }
- return result.slice(0,needed);
+ return result;
 }
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
