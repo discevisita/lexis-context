@@ -85,6 +85,8 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .global-back[hidden]{display:none!important}
 /* Geri dönüş butonu ana dikey akışta kendi alanını kaplar; içerikle çakışmaz. */
 .global-back{
+ background:#17243D!important;
+ border-color:#7186A8!important;
  position:relative!important;
  inset:auto!important;
  transform:none!important;
@@ -111,11 +113,11 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
  text-align:left;
  box-shadow:0 4px 12px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.12)!important;
 }
-.global-back{position:relative!important;padding:10px 18px 10px 34px!important;justify-content:flex-start!important}.global-back #globalBackLabel{position:relative;z-index:1;margin-left:2px}.global-back .return-corner{position:absolute;display:flex;width:22px;height:22px;align-items:center;justify-content:center;pointer-events:none}.global-back .return-corner svg{display:block;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:5;stroke-linecap:square;stroke-linejoin:miter}.global-back .return-corner-left{top:5px;left:7px}.global-back .return-corner-right{right:7px;bottom:5px}
+.global-back{background:#17243D!important;border-color:#7186A8!important;position:relative!important;padding:10px 18px 10px 34px!important;justify-content:flex-start!important}.global-back #globalBackLabel{position:relative;z-index:1;margin-left:2px}.global-back .return-corner{position:absolute;display:flex;width:22px;height:22px;align-items:center;justify-content:center;pointer-events:none}.global-back .return-corner svg{display:block;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:5;stroke-linecap:square;stroke-linejoin:miter}.global-back .return-corner-left{top:5px;left:7px}.global-back .return-corner-right{right:7px;bottom:5px}
 .global-back:active{filter:brightness(1.08)}
 /* Seviye listesi geri butonunun altında ayrı bir kaydırma alanında kalır. */
 .course-grid.level-view{
- border:1px solid #465574!important;
+ border:1px solid #52627e!important;
  border-radius:20px!important;
  background:linear-gradient(145deg,#202b41,#171e2c)!important;
  box-sizing:border-box!important;
@@ -127,7 +129,7 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
  overflow-x:hidden!important;
  scroll-padding-top:8px;
  overscroll-behavior:contain;
- contain:layout paint;
+ contain:layout;
 }
 .course-grid.level-view .course-level-heading{
  position:relative!important;
@@ -144,6 +146,34 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 }
 .detail.open{padding:14px!important;min-height:0!important;flex:1 1 0!important;overflow-y:auto!important}
 
+
+/* Ders kartları: içerik kendi kutusuna sığar, başlık ve açıklama kesilmeden dengeli akar. */
+.course-grid.level-view{align-items:stretch;align-content:start;grid-auto-rows:max-content;gap:12px!important;padding:14px 12px 24px!important}
+.course-grid.level-view .lesson-button{
+ display:flex!important;flex-direction:column!important;align-items:stretch!important;
+ height:auto!important;min-height:184px!important;max-height:none!important;
+ padding:13px!important;box-sizing:border-box!important;min-width:0!important;
+ overflow:hidden!important;border-radius:16px!important;
+}
+.course-grid.level-view .lesson-button h3{
+ display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+ overflow:hidden;min-height:0;line-height:1.32!important;
+ overflow-wrap:anywhere;margin:9px 0 5px!important;
+}
+.course-grid.level-view .lesson-button p{
+ display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+ overflow:hidden;min-width:0;overflow-wrap:anywhere;margin:0!important;
+}
+.course-grid.level-view .lesson-button>.lesson-top:last-of-type{
+ display:flex!important;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
+ gap:4px 8px;margin-top:auto!important;padding-top:10px!important;min-width:0;
+}
+.course-grid.level-view .lesson-button .meta,
+.course-grid.level-view .lesson-button .status{
+ min-width:0;max-width:100%;white-space:normal!important;overflow-wrap:anywhere;
+ line-height:1.3!important;text-align:left!important;
+}
+.course-grid.level-view .lesson-button .lesson-progress{flex:0 0 4px;margin-top:8px}
 
 /* Sabit uygulama kabuğu: yalnızca içerik alanı kendi içinde kayar. */
 html{height:100%;overflow:hidden;overscroll-behavior:none}
@@ -826,6 +856,7 @@ function renderCourses(){
  const currentIndex=next<0?group.length-1:next;
  $("courseGrid").innerHTML=
  group.map(({l},i)=>{const p=progress[l.id]||{},isCurrent=next>=0&&i===currentIndex,pctLesson=p.completed?100:0,status=p.completed?"✓ Tamamlandı":isCurrent?"SIRADAKİ DERS":p.started?"Devam ediyor":"Başlanmadı";return '<button type="button" class="lesson-card lesson-button '+(p.completed?"completed ":"")+(isCurrent?"current":"")+'" data-open="'+l.id+'"><div class="lesson-top"><span class="lesson-number">'+String(i+1).padStart(2,"0")+'</span><span class="pill">'+l.level+'</span></div><h3>'+l.title+'</h3><p>'+l.goal+'</p><div class="lesson-top"><span class="meta">'+l.minutes+' dk · '+l.topics.length+' konu</span><span class="status">'+status+'</span></div><div class="lesson-progress"><span style="width:'+pctLesson+'%"></span></div></button>'}).join("");
+ grid.scrollTop=0;
 }
 function closeLesson(){
  const panel=$("lessonDetail");
