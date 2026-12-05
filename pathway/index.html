@@ -725,7 +725,6 @@ function renderCourses(){
 function closeLesson(){
  const panel=$("lessonDetail");
  $("courseGrid").style.display="";
- $("placementPanel").style.display="none";
  panel.classList.remove("open");
  panel.style.display="none";
  panel.innerHTML="";
@@ -735,7 +734,6 @@ function closeLesson(){
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
  $("courseGrid").style.display="none";
- $("placementPanel").style.display="none";
  const lessonPanel=$("lessonDetail");
  lessonPanel.style.display="block";
  activeLesson=id;progress[id]=progress[id]||{};progress[id].started=true;save();
