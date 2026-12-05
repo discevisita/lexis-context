@@ -42,6 +42,13 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .lesson-topic-filters{display:flex;flex-direction:column;align-items:stretch}
 .topic-button{width:100%;text-align:left;border:1px solid #465574;background:#202a40;color:#d5dfef;border-radius:10px;padding:11px 12px;font-size:13px}
 .topic-button.active{background:#43558b;border-color:#8fb4ff;color:#fff}
+
+.detail{display:none;margin:14px 0 22px;scroll-margin-top:12px}
+.detail.open{display:block}
+.detail .detail-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.detail .detail-head button{min-width:86px;min-height:42px;cursor:pointer;touch-action:manipulation;position:relative;z-index:2}
+.exam-panel{scroll-margin-top:12px}
+.exam-panel h2{font-size:19px}
 </style>
 </head>
 <body>
@@ -50,17 +57,18 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 
 
 
-<section class="panel" id="placementPanel" style="margin:16px 0">
- <div class="eyebrow">Placement assessment</div><h2 style="font-size:20px;margin:5px 0 8px">Seviye tespit sınavı</h2>
- <p style="color:#d2dced;font-size:13px">Bu ilk değerlendirme dilbilgisi, kelime ve okuduğunu anlama becerilerini ölçer. Yaklaşık 15–20 dakika sürer. Soruları sözlük veya yardım kullanmadan yanıtla.</p>
- <div id="placementIntro"><p class="meta">15 soru · Her soru 1 puan · Yanıtlarını bitirdiğinde seviyene ilişkin ön değerlendirme alacaksın.</p><button class="btn primary" id="startPlacement">Sınava başla</button></div>
- <div id="placementQuestions" style="display:none"></div>
- <div id="placementResult" aria-live="polite"></div>
-</section><div class="section-head" id="catalog"><div><div class="eyebrow">PATHWAY COURSES</div><h2>Dersler</h2></div><span class="meta">Bir ders seçerek başla</span></div>
+<div class="section-head" id="catalog"><div><div class="eyebrow">PATHWAY COURSES</div><h2>Dersler</h2></div><span class="meta">Bir ders seçerek başla</span></div>
 <section class="path-summary panel" id="pathSummary"><div class="path-summary-top"><div><div class="eyebrow">ÖĞRENME YOLUN</div><h3 id="currentLessonTitle">Sıradaki ders</h3><p class="meta" id="currentLessonMeta">Programına kaldığın yerden devam et.</p></div><div class="path-count"><strong id="currentLessonNumber">1/11</strong><span>ders</span></div></div><div class="path-track"><span id="courseProgressFill"></span></div><div class="path-summary-bottom"><span id="completedLessonCount">0 / 11 tamamlandı</span><span id="courseProgressPercent">0%</span></div></section>
 <div class="course-toolbar"><div><h3>Tüm dersler</h3><p class="meta">Her ders numaralıdır. İlerlemen otomatik kaydedilir.</p></div><span class="pill">11 DERS</span></div>
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
+<section class="panel" id="placementPanel" class="panel exam-panel" style="margin:28px 0 12px">
+ <div class="eyebrow">PROGRAM SONU DEĞERLENDİRMESİ</div><h2 style="font-size:20px;margin:5px 0 8px">Seviye değerlendirme sınavı</h2>
+ <p style="color:#d2dced;font-size:13px">Ders programını tamamladıktan sonra bilgini değerlendirmek için bu sınavı çöz. 15 soru · Dilbilgisi, kelime ve okuduğunu anlama.</p>
+ <div id="placementIntro"><p class="meta">15 soru · Her soru 1 puan · Yanıtlarını bitirdiğinde seviyene ilişkin ön değerlendirme alacaksın.</p><button class="btn primary" id="startPlacement">Sınava başla</button></div>
+ <div id="placementQuestions" style="display:none"></div>
+ <div id="placementResult" aria-live="polite"></div>
+</section>
 <footer class="foot">PATHWAY · Özgün ders içeriği · CEFR hedefleriyle uyumlu tasarım</footer>
 </main>
 <script>
@@ -234,6 +242,13 @@ function renderCourses(){
  $("courseProgressFill").style.width=pct+"%";
  $("courseGrid").innerHTML=lessons.map((l,i)=>{const p=progress[l.id]||{},isCurrent=completed<lessons.length&&i===currentIndex,pctLesson=p.completed?100:0,status=p.completed?"✓ Tamamlandı":isCurrent?"SIRADAKİ DERS":p.started?"Devam ediyor":"Başlanmadı";return '<button type="button" class="lesson-card lesson-button '+(p.completed?"completed ":"")+(isCurrent?"current":"")+'" data-open="'+l.id+'"><div class="lesson-top"><span class="lesson-number">'+String(i+1).padStart(2,"0")+'</span><span class="pill">'+l.level+'</span></div><h3>'+l.title+'</h3><p>'+l.goal+'</p><div class="lesson-top"><span class="meta">'+l.minutes+' dk · '+l.topics.length+' konu</span><span class="status">'+status+'</span></div><div class="lesson-progress"><span style="width:'+pctLesson+'%"></span></div><span class="lesson-action">'+(p.completed?"Tekrar et →":isCurrent?"Derse başla →":"Dersi aç →")+'</span></button>'}).join("");
 }
+function closeLesson(){
+ const panel=$("lessonDetail");
+ panel.classList.remove("open");
+ panel.innerHTML="";
+ activeLesson=null;
+ $("catalog").scrollIntoView({behavior:"smooth",block:"start"});
+}
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
  activeLesson=id;progress[id]=progress[id]||{};progress[id].started=true;save();
@@ -259,7 +274,7 @@ function openLesson(id){
   $("lessonTopicContent").querySelector(".topic-check").onclick=e=>{const btn=e.target.closest("[data-topic-choice]");if(!btn)return;$("lessonTopicContent").querySelectorAll("[data-topic-choice]").forEach(x=>x.classList.remove("selected"));btn.classList.add("selected");};
  } showTopic(0);
  $("lessonDetail").scrollIntoView({behavior:"smooth",block:"start"});
- $("closeLesson").onclick=()=>{$("lessonDetail").classList.remove("open");activeLesson=null};
+ $("closeLesson").onclick=()=>closeLesson();
  $("lessonTopicFilters").onclick=e=>{const btn=e.target.closest("[data-lesson-topic]");if(btn)showTopic(Number(btn.dataset.lessonTopic));};
  $("checkQuiz").onclick=()=>checkQuiz(l);
 }
