@@ -264,7 +264,6 @@ function openLesson(id){
  $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+l.level+' · '+l.minutes+' dk</span><button type="button" class="btn ghost" id="closeLesson">Kapat</button></div><div class="eyebrow">'+labels[l.category]+' · LESSON</div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla tamamla. Önce kuralı ve kullanım amacını öğren; örnekleri İngilizce sesli oku; benzer yapıyla farkı incele; üretim görevini yazılı yap; konu kontrolünü çöz. Ardından ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div><div class="quiz"><h3>Ders sonu kontrolü</h3><p>Her soruda doğru seçeneği işaretle. Sonuç kaydedilir; dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+l.quiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div>';
  function showTopic(index){
   const topic=l.topics[index], detail=topicDetails[l.id]?.[index], coaching=topicCoaching[l.id]?.[index]||[];
-  const quiz=l.quiz[index];
   $("lessonTopicFilters").querySelectorAll("[data-lesson-topic]").forEach(x=>x.classList.toggle("active",Number(x.dataset.lessonTopic)===index));
   if(!detail){$("lessonTopicContent").innerHTML='<p class="feedback">Bu konu içeriği bulunamadı.</p>';return;}
   // topicDetails içindeki örnekler "English — Türkçe" biçiminde metin;
@@ -284,9 +283,7 @@ function openLesson(id){
    '<h3>4. Cümleyi kurarken kontrol et</h3><div class="example"><ul><li>Özneye uygun fiil veya yardımcı fiili seç.</li><li>Ana fiilin doğru biçimde olduğundan emin ol.</li><li>Zaman ifadesinin cümlenin anlattığı durumla uyuştuğunu kontrol et.</li><li>Türkçe çeviriyi kelime kelime değil, doğal anlamıyla kur.</li></ul></div>'+
    '<h3>5. Türkçe konuşanların sık yaptığı hata</h3><div class="example"><p>'+(coaching[1]||"İngilizce yardımcı fiil düzenini koru; Türkçedeki cümle yapısını doğrudan aktarma.")+'</p></div>'+
    '<h3>6. Üretim çalışması</h3><div class="example"><p>'+(coaching[2]||"Bu yapıyla kendi hayatından üç cümle kur.")+'</p><p class="meta">Önce kendi cümleni kur, sonra özne, yardımcı fiil, ana fiil ve zaman ifadesini kontrol et. Cümlelerini sesli oku.</p></div>'+
-   '<h3>7. Konu kontrolü</h3><div class="q topic-check"><p>'+quiz.q+'</p>'+quiz.opts.map((o,i)=>'<button type="button" class="option" data-topic-choice="'+i+'">'+o+'</button>').join("")+'<div class="feedback" id="topicCheckFeedback"></div><button type="button" class="btn ghost" id="checkTopicAnswer">Cevabı kontrol et</button></div>';
-  $("checkTopicAnswer").onclick=()=>{const selected=$("lessonTopicContent").querySelector(".topic-check .option.selected"),fb=$("topicCheckFeedback");if(!selected){fb.textContent="Önce bir seçenek işaretle.";return;}const ok=Number(selected.dataset.topicChoice)===quiz.a;fb.textContent=(ok?"Doğru. ":"Tekrar incele. ")+quiz.why;fb.style.color=ok?"var(--green)":"var(--gold)";};
-  $("lessonTopicContent").querySelector(".topic-check").onclick=e=>{const btn=e.target.closest("[data-topic-choice]");if(!btn)return;$("lessonTopicContent").querySelectorAll("[data-topic-choice]").forEach(x=>x.classList.remove("selected"));btn.classList.add("selected");};
+   ';
  } showTopic(0);
  $("lessonDetail").scrollIntoView({behavior:"smooth",block:"start"});
  $("closeLesson").onclick=()=>closeLesson();
