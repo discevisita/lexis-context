@@ -1054,6 +1054,10 @@ function closeLesson(){
  activeLesson=null;
  renderCourses();
 }
+function getLessonQuiz(lesson){
+ const reviewQuestions=lesson?.level==="A2"&&Array.isArray(lesson.review)?lesson.review:[];
+ return [...(Array.isArray(lesson?.quiz)?lesson.quiz:[]),...(Array.isArray(quizExtension[lesson?.id])?quizExtension[lesson.id]:[]),...reviewQuestions];
+}
 function buildSupplementalQuiz(lesson,currentCount){
  // Otomatik formül/cümle eşleştirmeleri konu dışı veya birden fazla doğruya açık
  // seçenek üretebildiğinden kullanılmaz. Her dersin 10 sorusu editoryal soru bankasından gelir.
@@ -1068,7 +1072,7 @@ function openLesson(id){
  const lessonPanel=$("lessonDetail");
  lessonPanel.style.display="block";
  activeLesson=id;syncGlobalBack();progress[id]=progress[id]||{};progress[id].started=true;save();
- const baseQuiz=[...(Array.isArray(l.quiz)?l.quiz:[]),...(Array.isArray(quizExtension[l.id])?quizExtension[l.id]:[])];
+ const baseQuiz=getLessonQuiz(l);
   const lessonQuiz=[...baseQuiz,...buildSupplementalQuiz(l,baseQuiz.length)];
  const phraseBank=phraseBanks[id]||[];
  const dialogues=modelDialogues[id]||[];
