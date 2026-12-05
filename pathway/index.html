@@ -857,6 +857,13 @@ const extraA1=expandedCourse.filter(x=>x.level==="A1");
 const extraA2=expandedCourse.filter(x=>x.level==="A2");
 const extraB1=expandedCourse.filter(x=>x.level==="B1");
 const extraB2=expandedCourse.filter(x=>x.level==="B2");
+// Normalize expanded lessons before rendering: some modules define their
+// topics in units and their quiz questions inside each unit.
+for(const l of expandedCourse){
+ if(!Array.isArray(l.topics)) l.topics=(Array.isArray(l.units)?l.units.map((u,i)=>u.topic||("Konu "+(i+1))):[]);
+ if(!Array.isArray(l.examples)) l.examples=[];
+ if(!Array.isArray(l.quiz)) l.quiz=[];
+}
 lessons.splice(4,0,...extraA1);
 lessons.splice(12,0,...extraA2);
 lessons.push(...extraB1,...extraB2);
@@ -864,7 +871,9 @@ for(const l of expandedCourse){
  topicDetails[l.id]=l.units.map(u=>[u.e,u.f,u.x]);
  topicClarity[l.id]=l.units.map(u=>u.c);
  topicCoaching[l.id]=l.units.map(u=>[u.c,u.m,u.t]);
- quizExtension[l.id]=l.review;
+ quizExtension[l.id]=Array.isArray(l.review)&&l.review.length
+  ? l.review
+  : (Array.isArray(l.units)?l.units.filter(u=>u.q&&Array.isArray(u.opts)).map(u=>({q:u.q,opts:u.opts,a:u.a,why:u.why||""})):[]);
 }
 
 const cefrOutcomes={"a2-int-01":"Günlük ve seyahat konuşmalarının ana bilgisini ve önemli ayrıntılarını anlayabilir; kısa e-posta ve hikâyelerde olay sırasını takip edebilir.","b1-int-01":"Tanıdık konulardaki standart konuşma ve metinlerde ana noktaları, gerekçeleri ve temel tutumu anlayabilir."};
@@ -1042,7 +1051,7 @@ function openLesson(id){
    return split>=0?[item.slice(0,split).trim(),item.slice(split+3).trim()]:[item,"Çeviri kontrol edilmeli"];
   });
   // Genel ders örneklerini yalnızca ilk alt konuda göster; her konuda tekrar etme.
-  const sharedExamples=l.examples.filter((_,exampleIndex)=>exampleIndex%l.topics.length===index);
+  const sharedExamples=(Array.isArray(l.examples)?l.examples:[]).filter((_,exampleIndex)=>exampleIndex%Math.max(1,l.topics.length)===index);
   const examples=[...topicExamples,...sharedExamples];
   const clarity=topicClarity[l.id]?.[index]||"Önce cümlenin ne anlatmak istediğini belirle; sonra bu anlamı veren yapıyı seç.";
   $("lessonTopicContent").innerHTML=
