@@ -1010,6 +1010,27 @@ function closeLesson(){
  activeLesson=null;
  renderCourses();
 }
+function buildSupplementalQuiz(lesson,currentCount){
+ const needed=Math.max(0,10-currentCount); if(!needed)return [];
+ const details=topicDetails[lesson.id]||[],examples=[];
+ details.forEach(detail=>(detail[2]||[]).forEach(item=>{
+  let pair;
+  if(Array.isArray(item))pair=item;else{const split=String(item).indexOf(' — ');pair=split>=0?[String(item).slice(0,split).trim(),String(item).slice(split+3).trim()]:[String(item),''];}
+  if(pair[0]&&pair[1]&&!examples.some(x=>x[0]===pair[0]))examples.push(pair);
+ }));
+ const result=[],exampleCount=Math.min(examples.length,Math.max(0,needed-1));
+ for(let i=0;i<exampleCount;i++){
+  const correct=examples[i],others=examples.filter((_,j)=>j!==i);if(others.length<2)break;
+  const distractors=[others[(i*2)%others.length][0],others[(i*2+1)%others.length][0]],answer=i%3,opts=[];
+  for(let j=0;j<3;j++)opts.push(j===answer?correct[0]:distractors.shift());
+  result.push({q:'Türkçe anlamı “'+correct[1]+'” olan İngilizce cümle hangisidir?',opts,a:answer,why:'Doğru eşleştirme: '+correct[0]+' = '+correct[1]});
+ }
+ if(result.length<needed){
+  const formulas=details.map((d,i)=>({topic:lesson.topics?.[i]||('Konu '+(i+1)),formula:d[1]})).filter(x=>x.formula);
+  if(formulas.length>=3){const index=result.length%formulas.length,correct=formulas[index],wrong=formulas.filter((_,i)=>i!==index).map(x=>x.formula),answer=result.length%3,opts=[];for(let j=0;j<3;j++)opts.push(j===answer?correct.formula:wrong.shift());result.push({q:'“'+correct.topic+'” için doğru yapı hangisidir?',opts,a:answer,why:'Temel yapı: '+correct.formula});}
+ }
+ return result.slice(0,needed);
+}
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
  const cefrOutcomeHtml=cefrOutcomes[id]?'<div class="cefr-outcome"><b>CEFR iletişim kazanımı</b><p>'+cefrOutcomes[id]+'</p></div>':"";
@@ -1019,7 +1040,8 @@ function openLesson(id){
  const lessonPanel=$("lessonDetail");
  lessonPanel.style.display="block";
  activeLesson=id;syncGlobalBack();progress[id]=progress[id]||{};progress[id].started=true;save();
- const lessonQuiz=[...(Array.isArray(l.quiz)?l.quiz:[]),...(Array.isArray(quizExtension[l.id])?quizExtension[l.id]:[])];
+ const baseQuiz=[...(Array.isArray(l.quiz)?l.quiz:[]),...(Array.isArray(quizExtension[l.id])?quizExtension[l.id]:[])];
+  const lessonQuiz=[...baseQuiz,...buildSupplementalQuiz(l,baseQuiz.length)];
  const phraseBank=phraseBanks[id]||[];
  const dialogues=modelDialogues[id]||[];
  const listeningItems=listeningPractice[id]||[];
@@ -1068,7 +1090,8 @@ function openLesson(id){
 function checkQuiz(l){
  const root=$("lessonDetail"),result=$("quizResult");
  if(!l||!root||!result)return;
- const quiz=[...(Array.isArray(l.quiz)?l.quiz:[]),...(Array.isArray(quizExtension[l.id])?quizExtension[l.id]:[])];
+ const baseQuiz=[...(Array.isArray(l.quiz)?l.quiz:[]),...(Array.isArray(quizExtension[l.id])?quizExtension[l.id]:[])];
+ const quiz=[...baseQuiz,...buildSupplementalQuiz(l,baseQuiz.length)];
  if(!quiz.length){result.textContent="Bu dersin test soruları yüklenemedi. Dersi yeniden açmayı dene.";return;}
  let correct=0,answered=0,missing=false;
  quiz.forEach((q,i)=>{const box=root.querySelector('[data-q="'+i+'"]'),selected=box?.querySelector(".option.selected"),feedback=$("feedback"+i);if(!box||!feedback){missing=true;return;}if(selected){answered++;const ok=Number(selected.dataset.answer)===Number(q.a);if(ok)correct++;feedback.textContent=ok?("Doğru. "+(q.why||"")):("Doğru cevap: "+q.opts[q.a]+". "+(q.why||""));feedback.style.color=ok?"var(--green)":"var(--gold)";}else{feedback.textContent="Bu soruyu henüz yanıtlamadın.";feedback.style.color="var(--gold)";}});
