@@ -13,6 +13,11 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .lesson-button{position:relative;min-height:158px;padding:13px!important;border-radius:16px!important;background:linear-gradient(145deg,#252f46,#171e2c)!important;border:1px solid #465574!important;box-shadow:0 8px 22px #0002}
 .lesson-button h3{font-size:14px;line-height:1.35;margin:10px 0 7px!important}
 .lesson-button p{font-size:11px!important;line-height:1.45!important;color:#b9c5da!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lesson-button{display:flex!important;flex-direction:column;align-items:stretch;min-width:0;box-sizing:border-box;min-height:176px}
+.lesson-button h3,.lesson-button p{min-width:0;overflow-wrap:anywhere}
+.lesson-button>.lesson-top:last-of-type{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;align-items:start;margin-top:auto;padding-top:7px;min-width:0}
+.lesson-button>.lesson-top:last-of-type .meta{font-size:12px;line-height:1.3;white-space:normal;overflow-wrap:anywhere}
+.lesson-button>.lesson-top:last-of-type .status{font-size:10px;line-height:1.25;text-align:left;white-space:normal;overflow-wrap:anywhere}
 .lesson-number{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:9px;background:#354665;color:#dce7ff;font-weight:850;font-size:12px}
 .lesson-button.current{border:1.5px solid #9bbaff!important;box-shadow:0 0 0 2px #8fb4ff20,0 10px 24px #0003}
 .lesson-button.completed{border-color:#3f806c!important}
@@ -67,10 +72,10 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 
 
 /* Uygulama genelinde standart geri dönüş butonu */
-/* Geri dönüş rengi: buz mavisi / çelik lacivert; yalnızca geri dönüş kontrollerinde. */
-.lesson-return{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:9px 13px;border:1px solid #91AFCB;border-radius:12px;background:#34465F;color:#F4F8FC;font-size:13px;font-weight:750;cursor:pointer;touch-action:manipulation;box-shadow:0 3px 12px rgba(0,0,0,.22)}
-.lesson-return:active{background:#405875;transform:translateY(1px)}
-.lesson-return small{display:block;color:#DCE9F5;font-size:10px;font-weight:500;margin-top:2px}
+/* Geri dönüş rengi: koyu bordo-kırmızı; yalnızca geri dönüş kontrollerinde. */
+.lesson-return{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:9px 13px;border:1px solid #E58A9B;border-radius:12px;background:#7F1D32;color:#FFF7F8;font-size:13px;font-weight:750;cursor:pointer;touch-action:manipulation;box-shadow:0 3px 12px rgba(0,0,0,.22)}
+.lesson-return:active{background:#9E2942;transform:translateY(1px)}
+.lesson-return small{display:block;color:#F9DCE2;font-size:10px;font-weight:500;margin-top:2px}
 .lesson-return.bottom{margin-top:20px}
 .lesson-return.top{display:flex!important;visibility:visible!important;opacity:1!important;margin:0 0 10px;position:sticky;top:0;z-index:30;pointer-events:auto}
 .lesson-return.bottom{display:flex!important;visibility:visible!important;opacity:1!important;margin:20px 0 4px;position:relative;z-index:20;pointer-events:auto}
