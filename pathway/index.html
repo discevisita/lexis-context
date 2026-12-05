@@ -615,6 +615,22 @@ review:[
 {q:"Not only ___ late, but he also forgot the tickets.",opts:["he arrived","did he arrive","he did arrive"],a:1,why:"Not only başta olduğunda inversion ve did + subject + V1 kullanılır."}]}
 ];
 
+
+const b2Foundation={id:"b2-01",level:"B2",title:"Wish, if only & would rather",category:"grammar",minutes:40,goal:"Gerçek olmayan istekleri, pişmanlıkları ve tercihleri uygun yapılarla ifade etmek.",topics:["wish / if only + Past Simple","wish / if only + Past Perfect","would rather & it's time"],units:[
+{e:"Wish/if only + Past Simple, şu anki gerçek durumdan farklı bir dileği veya değişmesini istediğin özelliği anlatır. Geçmiş biçim kullanılsa da anlam şimdiki zamana yöneliktir.",f:"wish / if only + subject + Past Simple",x:["I wish I had more free time. — Keşke daha fazla boş vaktim olsa.","If only I lived near the sea. — Keşke denize yakın yaşasam."],c:"Dileğin hangi zamana ait olduğunu belirle. Şimdiki gerçeklikten memnun değilsen Past Simple biçimini kullan.",m:"I wish I have more time standart dilek yapısı değildir; I wish I had more time denir.",t:"Şu an değiştirmek istediğin üç durumu wish veya if only ile anlat."},
+{e:"Wish/if only + Past Perfect, geçmişte olmuş ve artık değiştirilemeyecek bir durum için pişmanlık veya farklı olmasını istediğin geçmişi anlatır.",f:"wish / if only + had + V3",x:["I wish I'd booked an earlier flight. — Keşke daha erken bir uçuş ayırtmış olsaydım.","If only we had checked the address. — Keşke adresi kontrol etmiş olsaydık."],c:"Geçmiş pişmanlıkta had + V3 kullanılır; şimdiki dilekteki Past Simple ile karıştırma.",m:"I wish I booked yesterday biçimi hedeflenen geçmiş pişmanlığı açıkça vermez; I wish I had booked denir.",t:"Geçmişte farklı yapmayı dilediğin iki kararı anlat."},
+{e:"Would rather + subject + Past Simple, başka bir kişinin farklı bir şey yapmasını tercih ettiğini anlatır. It's time + subject + Past Simple, artık yapılması gereken şeyi ifade edebilir.",f:"I'd rather you + Past Simple · It's time + subject + Past Simple",x:["I'd rather you didn't tell anyone. — Kimseye söylememeni tercih ederim.","It's time we left. — Artık gitme zamanımız geldi."],c:"Bu yapılardaki Past Simple her zaman geçmiş zamanı anlatmaz; tercih veya zamanı gelmiş beklenti bildirir.",m:"I'd rather you don't tell me bazı bağlamlarda duyulsa da bu hedef yapıda I'd rather you didn't tell me kullanılır.",t:"Bir arkadaşına tercihlerini ve artık yapılması gerektiğini düşündüğün şeyleri anlat."}],
+quiz:[
+{q:"I wish I ___ closer to my office.",opts:["live","lived","will live"],a:1,why:"Şimdiki durumla ilgili dilekte wish + Past Simple kullanılır."},
+{q:"She wishes she ___ the tickets earlier.",opts:["had bought","buys","would buy"],a:0,why:"Geçmiş pişmanlık wish + Past Perfect ile kurulur."},
+{q:"I'd rather you ___ late tonight.",opts:["don't arrive","didn't arrive","not arriving"],a:1,why:"I'd rather you + Past Simple başka kişinin davranışına ilişkin tercih bildirir."}],
+review:[
+{q:"If only I ___ the answer!",opts:["knew","know","will know"],a:0,why:"Şimdiki bilgi eksikliği için if only + Past Simple kullanılır."},
+{q:"I wish we ___ that hotel; it was terrible.",opts:["hadn't booked","don't book","haven't booked"],a:0,why:"Geçmişteki karar için wish + Past Perfect gerekir."},
+{q:"It's time we ___.",opts:["go","went","will go"],a:1,why:"It's time + subject + Past Simple kalıbı kullanılır."}]}
+;
+expandedCourse.splice(expandedCourse.findIndex(x=>x.id==="b2-02"),0,b2Foundation);
+
 const extraA1=expandedCourse.filter(x=>x.level==="A1");
 const extraA2=expandedCourse.filter(x=>x.level==="A2");
 const extraB1=expandedCourse.filter(x=>x.level==="B1");
