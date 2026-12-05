@@ -1317,6 +1317,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Yönetici, yaşlı kadının kızını aradı."
+      },
+      {
+        "q": "What first made Daniel curious about the apartment?",
+        "a": [
+          "A light was on every night",
+          "Music came from it",
+          "The door was always open"
+        ],
+        "c": 0,
+        "why": "Daniel her gece boş dairede ışık gördüğü için meraklandı."
+      },
+      {
+        "q": "What did the building manager say about the apartment?",
+        "a": [
+          "Nobody had lived there for months",
+          "A family had just moved in",
+          "It was being renovated"
+        ],
+        "c": 0,
+        "why": "Yönetici dairede aylardır kimsenin yaşamadığını söyledi."
+      },
+      {
+        "q": "What did Daniel notice one evening?",
+        "a": [
+          "A shadow moving behind the curtains",
+          "A broken window",
+          "A person leaving the building"
+        ],
+        "c": 0,
+        "why": "Bir akşam perdelerin arkasında hareket eden bir gölge gördü."
+      },
+      {
+        "q": "Who went into the apartment with Daniel?",
+        "a": [
+          "The building manager",
+          "A police officer",
+          "A neighbour"
+        ],
+        "c": 0,
+        "why": "Daniel daireye bina yöneticisiyle birlikte girdi."
+      },
+      {
+        "q": "Why was the old woman too tired to leave?",
+        "a": [
+          "She had become too tired to walk downstairs",
+          "She had lost her shoes",
+          "She was waiting for a taxi"
+        ],
+        "c": 0,
+        "why": "Mektup kutusunu almaya dönmüş ve merdivenlerden inmeye gücü kalmamıştı."
+      },
+      {
+        "q": "What did Daniel do for the woman?",
+        "a": [
+          "He made her tea",
+          "He repaired the lamp",
+          "He carried her furniture"
+        ],
+        "c": 0,
+        "why": "Daniel yaşlı kadına çay hazırladı."
+      },
+      {
+        "q": "What did the letters mean to the woman?",
+        "a": [
+          "They were from her late husband",
+          "They were from her daughter",
+          "They were old bills"
+        ],
+        "c": 0,
+        "why": "Mektuplar vefat eden eşinden gelmişti; onun için değerli anılardı."
       }
     ],
     "prompt": "Bir komşunla ilgili ilk izleniminin zamanla değiştiği bir olayı anlat."
@@ -1372,6 +1442,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Adam, cüzdanı geri getirdiği için Mei'ye çok değerli bir şeyi dönmüş gibi teşekkür etti."
+      },
+      {
+        "q": "When did Mei find the wallet?",
+        "a": [
+          "On her way home",
+          "Before going to work",
+          "During her lunch break"
+        ],
+        "c": 0,
+        "why": "Mei cüzdanı eve dönerken parkta buldu."
+      },
+      {
+        "q": "What colour was the wallet?",
+        "a": [
+          "Brown",
+          "Black",
+          "Blue"
+        ],
+        "c": 0,
+        "why": "Metin cüzdanı kahverengi olarak tanımlıyor."
+      },
+      {
+        "q": "Why did Mei open the wallet?",
+        "a": [
+          "To look for a name",
+          "To take the money",
+          "To find a bank card"
+        ],
+        "c": 0,
+        "why": "Sahibini bulabilmek için yalnızca isim aradı."
+      },
+      {
+        "q": "What was on the school card?",
+        "a": [
+          "A little girl's school information",
+          "Mei's address",
+          "A bus route"
+        ],
+        "c": 0,
+        "why": "Cüzdanda küçük bir kızın fotoğrafı ve okul kartı vardı."
+      },
+      {
+        "q": "Where was the address written?",
+        "a": [
+          "On the back of the photograph",
+          "Inside the wallet cover",
+          "On a bank card"
+        ],
+        "c": 0,
+        "why": "Adres fotoğrafın arkasındaydı."
+      },
+      {
+        "q": "How did the man look when he opened the door?",
+        "a": [
+          "Frightened",
+          "Angry",
+          "Amused"
+        ],
+        "c": 0,
+        "why": "Cüzdanı görünce adam korkmuş görünüyordu."
+      },
+      {
+        "q": "Why was the wallet important even without money?",
+        "a": [
+          "It contained cards and a family photograph",
+          "It was very expensive",
+          "It contained a large amount of cash"
+        ],
+        "c": 0,
+        "why": "Para olmasa da kartlar ve kızının fotoğrafı adam için çok değerliydi."
       }
     ],
     "prompt": "Bulduğun bir eşyayı sahibine ulaştırdığın veya ulaştırmak istediğin bir olayı anlat."
@@ -1426,6 +1566,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Nora, adamın kızıyla görüntülü konuşmasına yardım etmeyi öneriyor."
+      },
+      {
+        "q": "Which seat did the old man usually choose?",
+        "a": [
+          "The seat by the window",
+          "The seat near the door",
+          "The front seat"
+        ],
+        "c": 0,
+        "why": "Yaşlı adam her sabah pencere kenarında oturuyordu."
+      },
+      {
+        "q": "What did Nora notice about the letter?",
+        "a": [
+          "He held it but did not read it",
+          "It was addressed to Nora",
+          "It was wet from the rain"
+        ],
+        "c": 0,
+        "why": "Adam mektubu tutuyor ama hiç okumuyordu."
+      },
+      {
+        "q": "What happened when the bus stopped?",
+        "a": [
+          "The letter fell to the floor",
+          "The man left the bus",
+          "Nora dropped her bag"
+        ],
+        "c": 0,
+        "why": "Otobüs durunca mektup yere düştü."
+      },
+      {
+        "q": "Who had sent the letter?",
+        "a": [
+          "The man's daughter",
+          "The man's neighbour",
+          "Nora's friend"
+        ],
+        "c": 0,
+        "why": "Mektup uzakta yaşayan kızından gelmişti."
+      },
+      {
+        "q": "How long had the man not seen his daughter?",
+        "a": [
+          "Three years",
+          "One year",
+          "Five years"
+        ],
+        "c": 0,
+        "why": "Adam kızını üç yıldır görmemişti."
+      },
+      {
+        "q": "What did Nora suggest?",
+        "a": [
+          "Making a video call",
+          "Taking another bus",
+          "Writing to the library"
+        ],
+        "c": 0,
+        "why": "Nora, kızıyla görüntülü görüşmesine yardım etmeyi önerdi."
+      },
+      {
+        "q": "How did the man react to Nora's suggestion?",
+        "a": [
+          "His face brightened",
+          "He became angry",
+          "He left immediately"
+        ],
+        "c": 0,
+        "why": "Görüntülü arama önerisiyle yüzü birden aydınlandı."
       }
     ],
     "prompt": "Bir yabancıya yardım ettiğin veya yardım teklif ettiğin bir anı İngilizce anlat.",
@@ -1484,6 +1694,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Son cümlede mutfağın ev gibi koktuğu anlatılıyor."
+      },
+      {
+        "q": "What did Ella discover after moving into her flat?",
+        "a": [
+          "Cooking was harder than she expected",
+          "Living alone was too expensive",
+          "The kitchen was too small"
+        ],
+        "c": 0,
+        "why": "Ella tek başına yaşamanın yanında yemek yapmanın da beklediğinden zor olduğunu gördü."
+      },
+      {
+        "q": "Which dish did Ella try to prepare?",
+        "a": [
+          "Her grandmother's vegetable soup",
+          "A chocolate cake",
+          "A pasta dish"
+        ],
+        "c": 0,
+        "why": "Büyükannesinin yaptığı sebze çorbasını hazırlamaya çalıştı."
+      },
+      {
+        "q": "How did Ella follow the recipe?",
+        "a": [
+          "Carefully",
+          "Without reading it",
+          "With help from a friend"
+        ],
+        "c": 0,
+        "why": "Tarifi dikkatlice takip etti."
+      },
+      {
+        "q": "What did Ella do when the soup tasted different?",
+        "a": [
+          "She called her grandmother",
+          "She threw it away",
+          "She ordered dinner"
+        ],
+        "c": 0,
+        "why": "Hayal kırıklığı yaşayınca büyükannesini aradı."
+      },
+      {
+        "q": "What did her grandmother ask her to do?",
+        "a": [
+          "Describe every step",
+          "Buy a new saucepan",
+          "Send a photograph"
+        ],
+        "c": 0,
+        "why": "Yeni tarif vermek yerine her adımı anlatmasını istedi."
+      },
+      {
+        "q": "Which ingredient had Ella forgotten?",
+        "a": [
+          "Garlic",
+          "Carrots",
+          "Salt"
+        ],
+        "c": 0,
+        "why": "Büyükannesi sarımsağı unuttuğunu söyledi."
+      },
+      {
+        "q": "What had Ella added too much of?",
+        "a": [
+          "Water",
+          "Oil",
+          "Pepper"
+        ],
+        "c": 0,
+        "why": "Çorbaya fazla su eklemişti."
       }
     ],
     "prompt": "Ailenden öğrendiğin bir yemek, alışkanlık veya beceriyi anlat.",
@@ -1539,6 +1819,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Sapta okulun adı yazdığı için şemsiyeyi o okula götürüyor."
+      },
+      {
+        "q": "Why was Daniel in a hurry?",
+        "a": [
+          "He was already late",
+          "He was meeting a friend",
+          "He was carrying heavy bags"
+        ],
+        "c": 0,
+        "why": "Trene koştuğuna göre zaten geç kalmıştı."
+      },
+      {
+        "q": "Where did the woman put her umbrella?",
+        "a": [
+          "Beside the door",
+          "Under her seat",
+          "On the luggage rack"
+        ],
+        "c": 0,
+        "why": "Kadın mavi şemsiyeyi kapının yanına bıraktı."
+      },
+      {
+        "q": "When did the woman leave the train?",
+        "a": [
+          "At the next station",
+          "At the final station",
+          "Before the train moved"
+        ],
+        "c": 0,
+        "why": "Bir sonraki istasyonda aceleyle indi."
+      },
+      {
+        "q": "Why couldn't Daniel return the umbrella immediately?",
+        "a": [
+          "The train had begun to move",
+          "He did not see it",
+          "The woman was still on the train"
+        ],
+        "c": 0,
+        "why": "Şemsiyeyi fark ettiğinde tren hareket etmeye başlamıştı."
+      },
+      {
+        "q": "What detail helped Daniel find the owner?",
+        "a": [
+          "A name on the handle",
+          "A phone number on the seat",
+          "A ticket inside the umbrella"
+        ],
+        "c": 0,
+        "why": "Şemsiyenin sapında bir isim yazıyordu."
+      },
+      {
+        "q": "Where was the school?",
+        "a": [
+          "Near Daniel's office",
+          "Near the train station",
+          "Beside his home"
+        ],
+        "c": 0,
+        "why": "Sapta yazan okul, Daniel'in ofisinin yakınındaydı."
+      },
+      {
+        "q": "Who recognised the umbrella?",
+        "a": [
+          "A teacher",
+          "A train driver",
+          "A shop assistant"
+        ],
+        "c": 0,
+        "why": "Şemsiyeyi okulda bir öğretmen hemen tanıdı."
       }
     ],
     "prompt": "Bulduğun bir eşyayı sahibine ulaştırmak için neler yapacağını anlat.",
@@ -1598,6 +1948,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Resepsiyon görevlisi ona üst katta başka bir oda buldu."
+      },
+      {
+        "q": "What had Maya dreamed of for years?",
+        "a": [
+          "Seeing the sea from her bedroom window",
+          "Living in a large city",
+          "Working in a hotel"
+        ],
+        "c": 0,
+        "why": "Maya yıllardır yatak odasının penceresinden denizi görmeyi hayal ediyordu."
+      },
+      {
+        "q": "What did she request when booking?",
+        "a": [
+          "A room with a view",
+          "A room near reception",
+          "A room with a balcony"
+        ],
+        "c": 0,
+        "why": "Rezervasyon sırasında manzaralı bir oda istedi."
+      },
+      {
+        "q": "Why couldn't the receptionist promise the room immediately?",
+        "a": [
+          "The hotel was almost full",
+          "The receptionist was new",
+          "The sea was too far away"
+        ],
+        "c": 0,
+        "why": "Otel neredeyse tamamen doluydu."
+      },
+      {
+        "q": "What was outside Maya's first room?",
+        "a": [
+          "A brick wall",
+          "A garden",
+          "A swimming pool"
+        ],
+        "c": 0,
+        "why": "İlk odanın penceresinden birkaç metre ötede tuğla duvar görünüyordu."
+      },
+      {
+        "q": "How did Maya respond to the problem?",
+        "a": [
+          "She went downstairs and spoke to reception",
+          "She left the hotel",
+          "She opened another guest's room"
+        ],
+        "c": 0,
+        "why": "Hayal kırıklığı yaşayınca aşağı inip resepsiyonla konuştu."
+      },
+      {
+        "q": "What caused the problem?",
+        "a": [
+          "Her room had been changed that morning by mistake",
+          "The hotel had no sea-view rooms",
+          "Maya had booked the wrong hotel"
+        ],
+        "c": 0,
+        "why": "Rezervasyonda hata yapılmış ve odası o sabah değiştirilmişti."
+      },
+      {
+        "q": "What was special about the second room?",
+        "a": [
+          "It was on the top floor and had a sea view",
+          "It was beside the restaurant",
+          "It had two balconies"
+        ],
+        "c": 0,
+        "why": "Resepsiyon görevlisi üst katta denizi gören başka bir oda buldu."
       }
     ],
     "prompt": "Bir otelde yaşadığın güzel veya sorunlu bir deneyimi anlat.",
@@ -1652,6 +2072,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Son cümle, kusursuz konuşmanın şart olmadığını vurguluyor."
+      },
+      {
+        "q": "What made Leo nervous?",
+        "a": [
+          "Having to speak English",
+          "Reading a long book",
+          "Travelling by train"
+        ],
+        "c": 0,
+        "why": "İki yıldır İngilizce çalışsa da konuşması gerektiğinde heyecanlanıyordu."
+      },
+      {
+        "q": "Where did Leo want to buy a book?",
+        "a": [
+          "In a bookshop in London",
+          "At an airport shop",
+          "In a library"
+        ],
+        "c": 0,
+        "why": "Londra'daki bir kitapçıdaydı."
+      },
+      {
+        "q": "What information could Leo not find?",
+        "a": [
+          "The price of the book",
+          "The author's name",
+          "The book's title"
+        ],
+        "c": 0,
+        "why": "Kitabın fiyatını göremediği için asistana sordu."
+      },
+      {
+        "q": "What happened when Leo prepared his sentence?",
+        "a": [
+          "He forgot every word",
+          "He spoke too quickly",
+          "He walked out of the shop"
+        ],
+        "c": 0,
+        "why": "Asistana yaklaşınca hazırladığı cümledeki kelimeleri unuttu."
+      },
+      {
+        "q": "How did the assistant behave?",
+        "a": [
+          "She smiled and waited",
+          "She became impatient",
+          "She left the counter"
+        ],
+        "c": 0,
+        "why": "Asistan gülümsedi ve Leo'nun konuşmasını bekledi."
+      },
+      {
+        "q": "How long did the conversation last?",
+        "a": [
+          "Less than a minute",
+          "About ten minutes",
+          "Half an hour"
+        ],
+        "c": 0,
+        "why": "Konuşma bir dakikadan kısa sürdü."
+      },
+      {
+        "q": "What is the main lesson of the story?",
+        "a": [
+          "You can communicate usefully without speaking perfectly",
+          "You should avoid speaking until you are fluent",
+          "You must memorise every sentence"
+        ],
+        "c": 0,
+        "why": "Leo, konuşmanın işe yaraması için kusursuz olmasının gerekmediğini öğrendi."
       }
     ],
     "prompt": "İngilizce konuşurken çekindiğin bir durumu ve bunu nasıl aşabileceğini yaz.",
@@ -1707,6 +2197,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Yazın alan ortak bir bahçeye dönüşüyor."
+      },
+      {
+        "q": "What was behind the high wall?",
+        "a": [
+          "An empty piece of land",
+          "A school playground",
+          "A car park"
+        ],
+        "c": 0,
+        "why": "Green Street'in sonunda duvarın arkasında boş bir arazi vardı."
+      },
+      {
+        "q": "Why did people know little about the land?",
+        "a": [
+          "Nobody knew who owned it",
+          "It was always locked",
+          "It was far from the street"
+        ],
+        "c": 0,
+        "why": "İnsanlar arazinin sahibini bilmiyordu."
+      },
+      {
+        "q": "What was Mrs Green's former job?",
+        "a": [
+          "Teacher",
+          "Shop assistant",
+          "Doctor"
+        ],
+        "c": 0,
+        "why": "Mrs Green emekli bir öğretmendi."
+      },
+      {
+        "q": "How many neighbours came at first?",
+        "a": [
+          "Two",
+          "Five",
+          "Ten"
+        ],
+        "c": 0,
+        "why": "İlk başta yalnızca iki kişi yardıma geldi."
+      },
+      {
+        "q": "What did the children collect?",
+        "a": [
+          "Small stones",
+          "Old books",
+          "Wooden chairs"
+        ],
+        "c": 0,
+        "why": "Çocuklar küçük taşları bir yığına taşıdı."
+      },
+      {
+        "q": "What did the local shop contribute?",
+        "a": [
+          "Tools",
+          "Seeds",
+          "Food"
+        ],
+        "c": 0,
+        "why": "Mahalledeki dükkân onlara alet verdi."
+      },
+      {
+        "q": "What happened to the land by summer?",
+        "a": [
+          "It became a shared garden",
+          "It became a private car park",
+          "It was sold"
+        ],
+        "c": 0,
+        "why": "Yaz geldiğinde unutulmuş alan ortak bahçeye dönüşmüştü."
       }
     ],
     "prompt": "Mahallende insanların birlikte yapabileceği faydalı bir işi anlat.",
@@ -1762,6 +2322,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Aile iki pastayı da yiyor ve hataya gülüyor."
+      },
+      {
+        "q": "What kind of cake did Oliver order?",
+        "a": [
+          "His sister's favourite chocolate cake",
+          "A vanilla wedding cake",
+          "A fruit cake"
+        ],
+        "c": 0,
+        "why": "Oliver kız kardeşinin en sevdiği çikolatalı pastayı sipariş etti."
+      },
+      {
+        "q": "Why didn't Oliver notice the mistake earlier?",
+        "a": [
+          "He was busy and did not check the message carefully",
+          "The bakery was closed",
+          "His sister changed her name"
+        ],
+        "c": 0,
+        "why": "O hafta meşguldü ve mesajı dikkatlice kontrol etmedi."
+      },
+      {
+        "q": "When did Oliver collect the cake?",
+        "a": [
+          "On Saturday",
+          "On Friday",
+          "On Sunday"
+        ],
+        "c": 0,
+        "why": "Pastayı cumartesi günü aldı."
+      },
+      {
+        "q": "What name was written on the cake?",
+        "a": [
+          "Olivia",
+          "Sophie",
+          "Oliver"
+        ],
+        "c": 0,
+        "why": "Pastada Happy Birthday, Olivia yazıyordu."
+      },
+      {
+        "q": "What was his sister's real name?",
+        "a": [
+          "Sophie",
+          "Olivia",
+          "Anna"
+        ],
+        "c": 0,
+        "why": "Oliver'ın kız kardeşinin adı Sophie'ydi."
+      },
+      {
+        "q": "Why had the baker written the wrong name?",
+        "a": [
+          "The baker copied it from an old order",
+          "Oliver gave the wrong address",
+          "The box belonged to someone else"
+        ],
+        "c": 0,
+        "why": "Fırıncı ismi eski bir siparişten kopyalamıştı."
+      },
+      {
+        "q": "What did the bakery offer?",
+        "a": [
+          "A new cake for the evening",
+          "A full refund only",
+          "A free dinner"
+        ],
+        "c": 0,
+        "why": "Dükkân akşam için yeni bir pasta teklif etti."
       }
     ],
     "prompt": "Yanlışlıkla yaptığın bir hatayı ve sonrasında neler olduğunu anlat.",
@@ -1819,6 +2449,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Güvenli biçimde köye dönüp dereyi başka güne bırakıyorlar."
+      },
+      {
+        "q": "Where did Ben and Ruby go for a walk?",
+        "a": [
+          "In the hills",
+          "Along the beach",
+          "Through the city"
+        ],
+        "c": 0,
+        "why": "Baba ve kızı tepelerde yürüyüşe çıktı."
+      },
+      {
+        "q": "What was the weather like when they left the village?",
+        "a": [
+          "Clear",
+          "Rainy",
+          "Snowy"
+        ],
+        "c": 0,
+        "why": "Köyden ayrıldıklarında hava açıktı."
+      },
+      {
+        "q": "When did the fog appear?",
+        "a": [
+          "When they reached the forest",
+          "Before they left home",
+          "After they returned"
+        ],
+        "c": 0,
+        "why": "Ormana ulaştıklarında yoğun sis çıktı."
+      },
+      {
+        "q": "Why did Ruby want to continue?",
+        "a": [
+          "She could hear a nearby stream",
+          "She wanted to find a shop",
+          "She was looking for a friend"
+        ],
+        "c": 0,
+        "why": "Yakındaki derenin sesini duyduğu için yürümeye devam etmek istedi."
+      },
+      {
+        "q": "What did Ben discover on his phone?",
+        "a": [
+          "They had taken the wrong turn",
+          "The weather would improve",
+          "The stream was closed"
+        ],
+        "c": 0,
+        "why": "Telefondaki patikayı kontrol edince yanlış yola saptıklarını fark etti."
+      },
+      {
+        "q": "Where did Ben ask Ruby to wait?",
+        "a": [
+          "Beside a large tree",
+          "Near the stream",
+          "At the village entrance"
+        ],
+        "c": 0,
+        "why": "İşaretli yolu ararken Ruby'den büyük bir ağacın yanında beklemesini istedi."
+      },
+      {
+        "q": "Why did they return to the village?",
+        "a": [
+          "To stay safe rather than continue in the fog",
+          "Because the stream had dried up",
+          "Because it was getting dark"
+        ],
+        "c": 0,
+        "why": "İşaretli patikayı bulduktan sonra güvenli biçimde köye dönüp dere ziyaretini ertelediler."
       }
     ],
     "prompt": "Bir gezi sırasında planını değiştirmek zorunda kaldığın bir durumu anlat.",
