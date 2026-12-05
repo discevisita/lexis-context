@@ -70,6 +70,9 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .lesson-return:active{background:#344b76}
 .lesson-return small{display:block;color:#aab5cc;font-size:10px;font-weight:500;margin-top:2px}
 .lesson-return.bottom{margin-top:20px}
+
+.lesson-return.top{display:flex!important;visibility:visible!important;opacity:1!important;margin:0 0 12px;position:relative;z-index:20;pointer-events:auto}
+.lesson-return.bottom{display:flex!important;visibility:visible!important;opacity:1!important;margin:20px 0 4px;position:relative;z-index:20;pointer-events:auto}
 </style>
 </head>
 <body>
@@ -745,7 +748,7 @@ function openLesson(id){
  const lessonQuiz=[...l.quiz,...(quizExtension[l.id]||[])];
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
  $("lessonDetail").classList.add("open");
- $("lessonDetail").innerHTML='<div class="detail-head"><span class="pill">'+l.level+' · '+l.minutes+' dk</span></div><button type="button" class="lesson-return" data-return-level><span>← '+l.level+' derslerine dön<small>Seviye ders listesi</small></span><span aria-hidden="true">›</span></button><div class="eyebrow">'+labels[l.category]+' · LESSON</div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div><div class="quiz"><h3>Ders sonu kontrolü</h3><p>Sorular kuralı tanıma, cümle kurma ve bağlama uygun yapı seçme becerilerini ölçer. Dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div><button type="button" class="lesson-return bottom" data-return-level><span>← '+l.level+' derslerine dön<small>Seviye ders listesi</small></span><span aria-hidden="true">↑</span></button>';
+ $("lessonDetail").innerHTML='<button type="button" class="lesson-return top" data-return-level><span>← '+l.level+' derslerine dön<small>Seviye ders listesi</small></span><span aria-hidden="true">‹</span></button><div class="detail-head"><span class="pill">'+l.level+' · '+l.minutes+' dk</span></div><div class="eyebrow">'+labels[l.category]+' · LESSON</div><h2>'+l.title+'</h2><p><b>Ders hedefi:</b> '+l.goal+'</p><div class="example"><b>Nasıl çalışmalısın?</b><p>Alt konuları sırayla çalış. Önce yapının hangi anlamı verdiğini öğren; sonra olumlu, olumsuz ve soru biçimlerini karşılaştır. İngilizce örnekleri sesli oku, Türkçe karşılığını kapatıp anlamaya çalış. Ardından konuşma görevini kendi hayatından örneklerle tamamla. Takıldığın cümleyi yalnızca ezberleme: özneyi, yardımcı fiili ve ana fiilin biçimini ayrı ayrı kontrol et. Üç konuyu bitirince ders sonu testine geç.</p></div><h3>Konular</h3><div class="filters lesson-topic-filters" id="lessonTopicFilters">'+topicButtons+'</div><div id="lessonTopicContent"></div><div class="quiz"><h3>Ders sonu kontrolü</h3><p>Sorular kuralı tanıma, cümle kurma ve bağlama uygun yapı seçme becerilerini ölçer. Dersi tamamlamak için en az %70 başarı gerekir.</p><div id="quizQuestions">'+lessonQuiz.map((q,i)=>'<div class="q" data-q="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.opts.map((o,j)=>'<button type="button" class="option" data-answer="'+j+'">'+o+'</button>').join("")+'<div class="feedback" id="feedback'+i+'"></div></div>').join("")+'</div><button type="button" class="btn primary" id="checkQuiz">Yanıtları değerlendir</button><div id="quizResult" class="feedback"></div></div><button type="button" class="lesson-return bottom" data-return-level><span>← '+l.level+' derslerine dön<small>Seviye ders listesi</small></span><span aria-hidden="true">↑</span></button>';
  function showTopic(index){
   const topic=l.topics[index], detail=topicDetails[l.id]?.[index], coaching=topicCoaching[l.id]?.[index]||[];
   $("lessonTopicFilters").querySelectorAll("[data-lesson-topic]").forEach(x=>x.classList.toggle("active",Number(x.dataset.lessonTopic)===index));
@@ -772,7 +775,6 @@ function openLesson(id){
    '<h3>7. Konuşma ve yazma görevi</h3><div class="example"><p>'+(coaching[2]||"Bu yapıyla kendi hayatından üç cümle kur.")+'</p><p class="meta">Önce yaz, sonra sesli oku. Her cümlede özne, yardımcı fiil, ana fiil ve anlam ilişkisini kontrol et.</p></div>'+
    "";
  } showTopic(0);
- $("lessonDetail").querySelectorAll("[data-return-level]").forEach(button=>button.onclick=()=>closeLesson());
  $("lessonTopicFilters").onclick=e=>{const btn=e.target.closest("[data-lesson-topic]");if(btn)showTopic(Number(btn.dataset.lessonTopic));};
  $("checkQuiz").onclick=()=>checkQuiz(l);
 }
@@ -810,7 +812,7 @@ $("placementQuestions").addEventListener("click",function(ev){const b=ev.target.
 $("startPlacement").onclick=startPlacement;
 $("courseGrid").addEventListener("click",e=>{const back=e.target.closest("[data-level-back]");if(back){selectedLevel=null;renderCourses();return;}const level=e.target.closest("[data-level]");if(level){selectedLevel=level.dataset.level;renderCourses();return;}const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
 
-$("lessonDetail").addEventListener("click",e=>{const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
+$("lessonDetail").addEventListener("click",e=>{const back=e.target.closest("[data-return-level]");if(back){e.preventDefault();closeLesson();return;}const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
 renderCourses();
 </script>
 </body></html>
