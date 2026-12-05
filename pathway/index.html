@@ -83,13 +83,7 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
-<section class="panel" id="placementPanel" class="panel exam-panel" style="margin:28px 0 12px">
- <div class="eyebrow">PROGRAM SONU DEĞERLENDİRMESİ</div><h2 style="font-size:20px;margin:5px 0 8px">Seviye değerlendirme sınavı</h2>
- <p style="color:#d2dced;font-size:13px">Ders programını tamamladıktan sonra bilgini değerlendirmek için bu sınavı çöz. 15 soru · Dilbilgisi, kelime ve okuduğunu anlama.</p>
- <div id="placementIntro"><p class="meta">15 soru · Her soru 1 puan · Yanıtlarını bitirdiğinde seviyene ilişkin ön değerlendirme alacaksın.</p><button class="btn primary" id="startPlacement">Sınava başla</button></div>
- <div id="placementQuestions" style="display:none"></div>
- <div id="placementResult" aria-live="polite"></div>
-</section>
+
 <footer class="foot">PATHWAY · Özgün ders içeriği · CEFR hedefleriyle uyumlu tasarım</footer>
 </main>
 <script>
@@ -779,37 +773,6 @@ function openLesson(id){
  $("checkQuiz").onclick=()=>checkQuiz(l);
 }
 function checkQuiz(l){const quiz=[...l.quiz,...(quizExtension[l.id]||[])];let correct=0,answered=0;quiz.forEach((q,i)=>{const box=document.querySelector('[data-q="'+i+'"]'),sel=box.querySelector(".option.selected"),fb=$("feedback"+i);if(sel){answered++;const ok=Number(sel.dataset.answer)===q.a;if(ok)correct++;fb.textContent=ok?("Doğru. "+q.why):("Doğru cevap: "+q.opts[q.a]+". "+q.why);fb.style.color=ok?"var(--green)":"var(--gold)"}else fb.textContent="Bu soruyu henüz yanıtlamadın.";});if(answered<quiz.length){$("quizResult").textContent="Lütfen tüm soruları yanıtla.";return}const score=Math.round(correct/quiz.length*100);progress[l.id]={...progress[l.id],started:true,score,completed:score>=70,skills:["grammar"]};save();renderCourses();$("quizResult").textContent="Sonuç: "+correct+"/"+quiz.length+" · "+score+"%. "+(score>=70?"Ders tamamlandı. Tebrikler!":"%70 için konuyu tekrar çalışıp yeniden dene.");$("quizResult").style.color=score>=70?"var(--green)":"var(--gold)"}
-function startPlacement(){
- $("placementIntro").style.display="none";$("placementResult").innerHTML="";
- $("placementQuestions").style.display="block";
- const passages=[...new Set(placementItems.filter(q=>q.text).map(q=>q.text))];
- const readingBlock=passages.map((passage,i)=>'<div class="example" style="margin:12px 0 16px"><div class="eyebrow">READING TEXT '+(i+1)+'</div><p>'+passage+'</p></div>').join("");
- $("placementQuestions").innerHTML=readingBlock+placementItems.map((q,i)=>'<div class="q" data-pq="'+i+'"><p>'+(i+1)+'. '+q.q+'</p>'+q.o.map((o,j)=>'<button type="button" class="option" aria-pressed="false" data-panswer="'+j+'">'+o+'</button>').join("")+'</div>').join("")+'<button class="btn primary" id="submitPlacement">Sınavı bitir ve değerlendir</button>';
- $("submitPlacement").onclick=finishPlacement;
-}
-function finishPlacement(){
- let answered=0,correct=0;const areas={Dilbilgisi:{right:0,total:0},Kelime:{right:0,total:0},Okuma:{right:0,total:0}};
- const answers=[];
- placementItems.forEach((q,i)=>{
-  const box=document.querySelector('[data-pq="'+i+'"]'),sel=box.querySelector(".option.selected");
-  areas[q.area].total++;
-  const selectedIndex=sel?Number(sel.dataset.panswer):null;
-  if(sel){answered++;if(selectedIndex===q.a){correct++;areas[q.area].right++;}}
-  answers.push({number:i+1,area:q.area,question:q.q,options:q.o,selectedIndex,correctIndex:q.a,explanation:q.why});
- });
- if(answered!==placementItems.length){$("placementResult").innerHTML='<p class="feedback">Lütfen tüm soruları yanıtla. Boş bırakılan soru: '+(placementItems.length-answered)+'</p>';return;}
- const pct=Math.round(correct/placementItems.length*100);
- const level=pct<40?"A1 tekrar ve pekiştirme":pct<67?"A1+ / A2 başlangıcı":pct<87?"A2 gelişim aşaması":"A2+ başlangıç";
- const report={date:new Date().toISOString(),score:pct,correct,total:placementItems.length,areas,indicativeLevel:level,answers};
- localStorage.setItem("pathway_placement_v1",JSON.stringify(report));
- $("placementQuestions").style.display="none";
- const wrong=answers.filter(x=>x.selectedIndex!==x.correctIndex);
- const wrongHtml=wrong.length?wrong.map(x=>'<div class="example" style="margin:10px 0"><div class="meta">SORU '+x.number+' · '+x.area+'</div><b>'+x.question+'</b><p style="color:var(--gold);margin:8px 0">Senin yanıtın: '+x.options[x.selectedIndex]+'</p><p style="color:var(--green);margin:8px 0">Doğru yanıt: '+x.options[x.correctIndex]+'</p><p class="meta">Açıklama: '+x.explanation+'</p></div>').join(""):'<p class="feedback">Tebrikler! Yanlış yanıtın yok.</p>';
- $("placementResult").innerHTML='<div class="example"><b>Sonuç: '+correct+' / '+placementItems.length+' · '+pct+'%</b><span>Ön değerlendirme: '+level+'</span></div><h3>Alan bazında sonuçlar</h3>'+Object.keys(areas).map(k=>'<div class="barline" style="margin:10px 0"><span>'+k+'</span><div class="track"><i style="width:'+(areas[k].total?areas[k].right/areas[k].total*100:0)+'%"></i></div><b>'+areas[k].right+'/'+areas[k].total+'</b></div>').join("")+'<h3>Yanlışlarını incele ('+wrong.length+')</h3>'+wrongHtml+'<p class="feedback">Bu sonuç yazma, konuşma ve dinleme becerilerini henüz ölçmez; bu nedenle resmî CEFR seviyesi değildir.</p><button class="btn ghost" id="retryPlacement">Sınavı yeniden çöz</button>';
- $("retryPlacement").onclick=()=>{$("placementIntro").style.display="block";$("placementQuestions").style.display="none";$("placementResult").innerHTML="";};
-}
-$("placementQuestions").addEventListener("click",function(ev){const b=ev.target.closest("button[data-panswer]");if(!b)return;ev.preventDefault();const box=b.closest(".q");if(!box)return;box.querySelectorAll("button[data-panswer]").forEach(x=>{x.classList.remove("selected");x.setAttribute("aria-pressed","false");});b.classList.add("selected");b.setAttribute("aria-pressed","true");});
-$("startPlacement").onclick=startPlacement;
 $("courseGrid").addEventListener("click",e=>{const back=e.target.closest("[data-level-back]");if(back){selectedLevel=null;renderCourses();return;}const level=e.target.closest("[data-level]");if(level){selectedLevel=level.dataset.level;renderCourses();return;}const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
 
 $("lessonDetail").addEventListener("click",e=>{const back=e.target.closest("[data-return-level]");if(back){e.preventDefault();closeLesson();return;}const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
