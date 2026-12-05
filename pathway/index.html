@@ -162,7 +162,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 </head>
 <body>
 <main>
-<div class="head"><div><strong>PATHWAY</strong><div class="muted">English Learning Platform</div></div></div>
+<div class="head"><div><strong>PATHWAY</strong><div class="muted">English Learning Platform</div></div><span class="pill" id="activeLessonBadge">Seviyeler</span></div>
 <button type="button" id="globalBackButton" class="lesson-return global-back" hidden><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span id="globalBackLabel"></span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
@@ -790,6 +790,8 @@ function renderBars(){const skills=["grammar","vocabulary","reading","listening"
 let selectedLevel=null;
 function syncGlobalBack(){
  const button=$("globalBackButton"),label=$("globalBackLabel");
+ const badge=$("activeLessonBadge");
+ if(badge) badge.textContent=activeLesson ? (lessons.find(x=>x.id===activeLesson)?.level+"-"+(lessons.filter(x=>x.level===lessons.find(y=>y.id===activeLesson)?.level).findIndex(x=>x.id===activeLesson)+1)) : (selectedLevel||"Seviyeler");
  if(!button||!label)return;
  if(activeLesson){
   const lesson=lessons.find(x=>x.id===activeLesson);
