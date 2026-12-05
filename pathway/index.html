@@ -722,15 +722,19 @@ function renderCourses(){
 }
 function closeLesson(){
  const panel=$("lessonDetail");
+ $("courseGrid").style.display="";
  $("placementPanel").style.display="";
  panel.classList.remove("open");
+ panel.style.display="none";
  panel.innerHTML="";
  activeLesson=null;
- $("courseGrid").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
+ $("courseGrid").style.display="none";
  $("placementPanel").style.display="none";
+ const lessonPanel=$("lessonDetail");
+ lessonPanel.style.display="block";
  activeLesson=id;progress[id]=progress[id]||{};progress[id].started=true;save();
  const lessonQuiz=[...l.quiz,...(quizExtension[l.id]||[])];
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
@@ -762,7 +766,6 @@ function openLesson(id){
    '<h3>7. Konuşma ve yazma görevi</h3><div class="example"><p>'+(coaching[2]||"Bu yapıyla kendi hayatından üç cümle kur.")+'</p><p class="meta">Önce yaz, sonra sesli oku. Her cümlede özne, yardımcı fiil, ana fiil ve anlam ilişkisini kontrol et.</p></div>'+
    "";
  } showTopic(0);
- $("lessonDetail").scrollIntoView({behavior:"smooth",block:"start"});
  $("closeLesson").onclick=()=>closeLesson();
  $("lessonTopicFilters").onclick=e=>{const btn=e.target.closest("[data-lesson-topic]");if(btn)showTopic(Number(btn.dataset.lessonTopic));};
  $("checkQuiz").onclick=()=>checkQuiz(l);
