@@ -1011,23 +1011,23 @@ function closeLesson(){
  renderCourses();
 }
 function buildSupplementalQuiz(lesson,currentCount){
- const needed=Math.max(0,10-currentCount); if(!needed)return [];
- const details=topicDetails[lesson.id]||[],examples=[];
- details.forEach(detail=>(detail[2]||[]).forEach(item=>{
-  let pair;
-  if(Array.isArray(item))pair=item;else{const split=String(item).indexOf(' — ');pair=split>=0?[String(item).slice(0,split).trim(),String(item).slice(split+3).trim()]:[String(item),''];}
-  if(pair[0]&&pair[1]&&!examples.some(x=>x[0]===pair[0]))examples.push(pair);
- }));
- const result=[],exampleCount=Math.min(examples.length,Math.max(0,needed-1));
- for(let i=0;i<exampleCount;i++){
-  const correct=examples[i],others=examples.filter((_,j)=>j!==i);if(others.length<2)break;
-  const distractors=[others[(i*2)%others.length][0],others[(i*2+1)%others.length][0]],answer=i%3,opts=[];
-  for(let j=0;j<3;j++)opts.push(j===answer?correct[0]:distractors.shift());
-  result.push({q:'Türkçe anlamı “'+correct[1]+'” olan İngilizce cümle hangisidir?',opts,a:answer,why:'Doğru eşleştirme: '+correct[0]+' = '+correct[1]});
+ const needed=Math.max(0,10-currentCount);if(!needed)return [];
+ const details=topicDetails[lesson.id]||[],topics=lesson.topics||[],result=[];
+ const cleanExample=item=>{if(Array.isArray(item))return item;const value=String(item);const split=value.indexOf(' — ');return split>=0?[value.slice(0,split).trim(),value.slice(split+3).trim()]:[value,''];};
+ const formulas=details.map((d,i)=>({topic:topics[i]||('Konu '+(i+1)),formula:String(d[1]||'').trim(),description:String(d[0]||'').trim(),examples:(d[2]||[]).map(cleanExample).filter(x=>x[0]&&x[1])}));
+ for(let i=0;i<Math.min(3,needed,formulas.length);i++){
+  const target=formulas[i],wrong=formulas.filter((x,j)=>j!==i&&x.formula&&x.formula!==target.formula);
+  if(!target.formula||wrong.length<2)continue;
+  const answer=i%3,opts=[],distractors=[wrong[0].formula,wrong[1].formula];
+  for(let j=0;j<3;j++)opts.push(j===answer?target.formula:distractors.shift());
+  result.push({q:'“'+target.topic+'” konusunda doğru yapı veya kural hangisidir?',opts,a:answer,why:target.description||('Bu dersin ilgili kuralı: '+target.formula)});
  }
- if(result.length<needed){
-  const formulas=details.map((d,i)=>({topic:lesson.topics?.[i]||('Konu '+(i+1)),formula:d[1]})).filter(x=>x.formula);
-  if(formulas.length>=3){const index=result.length%formulas.length,correct=formulas[index],wrong=formulas.filter((_,i)=>i!==index).map(x=>x.formula),answer=result.length%3,opts=[];for(let j=0;j<3;j++)opts.push(j===answer?correct.formula:wrong.shift());result.push({q:'“'+correct.topic+'” için doğru yapı hangisidir?',opts,a:answer,why:'Temel yapı: '+correct.formula});}
+ if(result.length<needed&&formulas.length>=3){
+  const target=formulas[0],correct=target.examples[0],alternatives=formulas.slice(1).map(x=>x.examples[0]).filter(Boolean);
+  if(correct&&correct[0]&&alternatives.length>=2){
+   const answer=1,opts=[alternatives[0][0],correct[0],alternatives[1][0]];
+   result.push({q:'Aşağıdaki cümlelerden hangisi “'+target.topic+'” konusunu doğru örnekler?',opts,a:answer,why:correct[0]+' — '+correct[1]});
+  }
  }
  return result.slice(0,needed);
 }
