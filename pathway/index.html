@@ -8,6 +8,29 @@
 <title>PATHWAY | English Learning Platform</title>
 <style>
 body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);color:#f5f7ff}main{max-width:620px;margin:auto}.top,.brand,.mark,.hero{display:none!important}.head{display:flex;justify-content:space-between;align-items:center}.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:16px 0}.tabs button{width:100%;min-height:48px;background:#202a40;color:#fff;border:1px solid #465574;border-radius:12px;padding:10px 7px;font-size:12px}.tabs button.active{background:#43558b}.course-grid{grid-template-columns:1fr}.lesson-card{background:linear-gradient(145deg,#252f46,#171e2c);border:1px solid #465574;border-radius:18px;padding:15px}.stats .stat{background:none;border:0;padding:0}.panel{background:linear-gradient(145deg,#252f46,#171e2c);border:1px solid #465574;border-radius:16px;padding:14px}.head{display:flex;justify-content:space-between;align-items:center;gap:10px}.head strong{font-size:20px;letter-spacing:.06em}.muted{color:#aab5cc;font-size:13px}.pill{font-size:11px;padding:5px 9px;border-radius:99px;background:#293c58;color:#c7d9fa;font-weight:800}.stats{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#aab5cc;font-size:13px;margin:16px 0 8px}.stats .stat{background:none;border:0;padding:0;min-width:0}.stat small{display:block;color:#aab5cc;font-size:11px}.stat strong{font-size:18px;display:block;margin-top:2px}.course-grid{display:grid;grid-template-columns:1fr;gap:10px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.filters button{border:1px solid #465574;background:#202a40;color:#d5dfef;border-radius:10px;padding:8px 11px;font-size:12px}.filters button.active{background:#43558b;color:#fff}.filter-title{font-size:12px;color:#aab5cc;margin:14px 0 5px}.section-head h2{font-size:18px}.panel{background:linear-gradient(145deg,#252f46,#171e2c);border:1px solid #465574;border-radius:16px;padding:14px}.grid2{grid-template-columns:1fr}@media(min-width:700px){main{max-width:620px}.grid2{grid-template-columns:1fr 1fr}}
+
+.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 20px}
+.lesson-button{position:relative;min-height:158px;padding:13px!important;border-radius:16px!important;background:linear-gradient(145deg,#252f46,#171e2c)!important;border:1px solid #465574!important;box-shadow:0 8px 22px #0002}
+.lesson-button h3{font-size:14px;line-height:1.35;margin:10px 0 7px!important}
+.lesson-button p{font-size:11px!important;line-height:1.45!important;color:#b9c5da!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lesson-number{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:9px;background:#354665;color:#dce7ff;font-weight:850;font-size:12px}
+.lesson-button.current{border:1.5px solid #9bbaff!important;box-shadow:0 0 0 2px #8fb4ff20,0 10px 24px #0003}
+.lesson-button.completed{border-color:#3f806c!important}
+.lesson-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.lesson-top .status{font-size:10px;color:#b8c7dc;text-align:right}
+.lesson-progress{height:4px;border-radius:9px;background:#354158;overflow:hidden;margin-top:9px}
+.lesson-progress span{display:block;height:100%;background:#8ca9ff}
+.path-summary{margin:14px 0 18px!important;padding:16px!important}
+.path-summary-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.path-summary h3{font-size:17px;margin:5px 0}
+.path-count{min-width:64px;text-align:center;padding:10px 8px;border-radius:14px;background:#202a40;border:1px solid #465574}
+.path-count strong{display:block;font-size:22px}.path-count span{font-size:11px;color:#aab5cc}
+.path-track{height:8px;background:#354158;border-radius:10px;overflow:hidden;margin:15px 0 8px}
+.path-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#718bdf,#a6c0ff);transition:width .25s}
+.path-summary-bottom{display:flex;justify-content:space-between;color:#aab5cc;font-size:12px}
+.course-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:20px 0 8px}.course-toolbar h3{font-size:17px;margin:0 0 4px}
+@media(max-width:370px){.course-grid{grid-template-columns:1fr}.lesson-button{min-height:0}}
+
 .option{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 14px;border:1px solid #52627e;border-radius:12px;background:#202a40;color:#f5f7ff;font-size:14px;line-height:1.45;cursor:pointer;touch-action:manipulation;-webkit-appearance:none;appearance:none}
 .option:active{transform:scale(.99)}
 .option.selected{border:2px solid #8fb4ff;background:#344b76;color:#fff;box-shadow:0 0 0 2px rgba(143,180,255,.18)}
@@ -34,7 +57,8 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
  <div id="placementQuestions" style="display:none"></div>
  <div id="placementResult" aria-live="polite"></div>
 </section><div class="section-head" id="catalog"><div><div class="eyebrow">PATHWAY COURSES</div><h2>Dersler</h2></div><span class="meta">Bir ders seçerek başla</span></div>
-<p class="meta">11 ders · Her dersin içinde ayrı konu butonları bulunur.</p>
+<section class="path-summary panel" id="pathSummary"><div class="path-summary-top"><div><div class="eyebrow">ÖĞRENME YOLUN</div><h3 id="currentLessonTitle">Sıradaki ders</h3><p class="meta" id="currentLessonMeta">Programına kaldığın yerden devam et.</p></div><div class="path-count"><strong id="currentLessonNumber">1/11</strong><span>ders</span></div></div><div class="path-track"><span id="courseProgressFill"></span></div><div class="path-summary-bottom"><span id="completedLessonCount">0 / 11 tamamlandı</span><span id="courseProgressPercent">0%</span></div></section>
+<div class="course-toolbar"><div><h3>Tüm dersler</h3><p class="meta">Her ders numaralıdır. İlerlemen otomatik kaydedilir.</p></div><span class="pill">11 DERS</span></div>
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
 <footer class="foot">PATHWAY · Özgün ders içeriği · CEFR hedefleriyle uyumlu tasarım</footer>
@@ -197,7 +221,18 @@ const $=id=>document.getElementById(id);
 function save(){localStorage.setItem(key,JSON.stringify(progress))}
 function renderBars(){const skills=["grammar","vocabulary","reading","listening","speaking","writing"];const vals=skills.map(s=>{const done=Object.values(progress).filter(p=>p.completed&&p.skills&&p.skills.includes(s)).length;return Math.min(100,done*25)});$("skillBars").innerHTML=skills.map((s,i)=>'<div class="barline"><span>'+labels[s]+'</span><div class="track"><i style="width:'+vals[i]+'%"></i></div><b>'+vals[i]+'%</b></div>').join("");const levels=["A1+","A2","A2+","B1"];$("levelBars").innerHTML=levels.map(l=>{const total=lessons.filter(x=>x.level===l).length,done=lessons.filter(x=>x.level===l&&progress[x.id]?.completed).length;return '<div class="barline"><span>'+l+'</span><div class="track"><i style="width:'+(total?done/total*100:0)+'%"></i></div><b>'+done+'/'+total+'</b></div>'}).join("");const completed=lessons.filter(x=>progress[x.id]?.completed).length,pct=Math.round(completed/lessons.length*100),scores=Object.values(progress).filter(p=>typeof p.score==="number").map(p=>p.score);$("doneCount").textContent=completed;$("totalCount").textContent=lessons.length;$("overallScore").textContent=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length)+"%":"—";$("statusText").textContent=completed===0?"Başlangıç":completed===lessons.length?"Tamamlandı":"Devam ediyor";$("progressPct").textContent=pct+"%";$("progressRing").style.background="conic-gradient(var(--green) "+pct*3.6+"deg,#33445d 0deg)";$("progressCaption").textContent=completed+" / "+lessons.length+" ders tamamlandı. Küçük ama düzenli adımlarla ilerle."}
 function renderCourses(){
- $("courseGrid").innerHTML=lessons.map((l,i)=>{const p=progress[l.id]||{};return '<button type="button" class="lesson-card lesson-button" data-open="'+l.id+'"><div class="lesson-top"><span class="pill">'+l.level+'</span><span class="status">'+(p.completed?"✓ Tamamlandı":p.started?"Devam ediyor":"Başlanmadı")+'</span></div><h3>'+(i+1)+'. '+l.title+'</h3><p>'+l.goal+'</p><div class="meta">'+l.minutes+' dk · '+l.topics.length+' alt konu</div><span class="lesson-action">Dersi aç →</span></button>'}).join("");
+ const completed=lessons.filter(l=>progress[l.id]?.completed).length;
+ const next=lessons.findIndex(l=>!progress[l.id]?.completed);
+ const currentIndex=next<0?lessons.length-1:next;
+ const current=lessons[currentIndex];
+ const pct=Math.round(completed/lessons.length*100);
+ $("currentLessonNumber").textContent=(completed===lessons.length?lessons.length:currentIndex+1)+"/"+lessons.length;
+ $("currentLessonTitle").textContent=completed===lessons.length?"Tüm dersleri tamamladın!":current.title;
+ $("currentLessonMeta").textContent=completed===lessons.length?"Programın tamamlandı. Tekrarlarla bilgini koru.":"Sıradaki ders · "+current.level+" · "+current.minutes+" dakika";
+ $("completedLessonCount").textContent=completed+" / "+lessons.length+" ders tamamlandı";
+ $("courseProgressPercent").textContent=pct+"%";
+ $("courseProgressFill").style.width=pct+"%";
+ $("courseGrid").innerHTML=lessons.map((l,i)=>{const p=progress[l.id]||{},isCurrent=completed<lessons.length&&i===currentIndex,pctLesson=p.completed?100:0,status=p.completed?"✓ Tamamlandı":isCurrent?"SIRADAKİ DERS":p.started?"Devam ediyor":"Başlanmadı";return '<button type="button" class="lesson-card lesson-button '+(p.completed?"completed ":"")+(isCurrent?"current":"")+'" data-open="'+l.id+'"><div class="lesson-top"><span class="lesson-number">'+String(i+1).padStart(2,"0")+'</span><span class="pill">'+l.level+'</span></div><h3>'+l.title+'</h3><p>'+l.goal+'</p><div class="lesson-top"><span class="meta">'+l.minutes+' dk · '+l.topics.length+' konu</span><span class="status">'+status+'</span></div><div class="lesson-progress"><span style="width:'+pctLesson+'%"></span></div><span class="lesson-action">'+(p.completed?"Tekrar et →":isCurrent?"Derse başla →":"Dersi aç →")+'</span></button>'}).join("");
 }
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
