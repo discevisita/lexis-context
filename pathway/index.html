@@ -115,7 +115,11 @@ body{padding:16px;background:radial-gradient(circle at top,#202a42,#10131b 58%);
 .global-back:active{filter:brightness(1.08)}
 /* Seviye listesi geri butonunun altında ayrı bir kaydırma alanında kalır. */
 .course-grid.level-view{
- padding:8px 3px 24px!important;
+ border:1px solid #465574!important;
+ border-radius:20px!important;
+ background:linear-gradient(145deg,#202b41,#171e2c)!important;
+ box-sizing:border-box!important;
+ padding:14px 12px 24px!important;
  margin:0!important;
  min-height:0!important;
  flex:1 1 0!important;
@@ -148,7 +152,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 .head{flex:0 0 auto;min-height:48px;margin:0}
 .course-grid{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;align-content:start;margin:0;padding:2px 2px 16px;scrollbar-width:none}
 .course-grid::-webkit-scrollbar,.detail::-webkit-scrollbar{display:none}
-.detail{flex:1 1 auto;min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0;padding:14px;scroll-margin:0;scrollbar-width:none}
+.detail{box-sizing:border-box;border:1px solid #52627e;border-radius:20px;flex:1 1 auto;min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0;padding:14px;scroll-margin:0;scrollbar-width:none}
 .detail.open{display:block}
 
 .foot{display:none!important}
@@ -158,7 +162,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 </head>
 <body>
 <main>
-<div class="head"><div><strong>PATHWAY</strong><div class="muted">English Learning Platform</div></div><span class="pill" id="activeLessonBadge">Seviyeler</span></div>
+<div class="head"><div><strong>PATHWAY</strong><div class="muted">English Learning Platform</div></div></div>
 <button type="button" id="globalBackButton" class="lesson-return global-back" hidden><span class="return-corner return-corner-left"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span><span id="globalBackLabel"></span><span class="return-corner return-corner-right"><svg viewBox="0 0 48 48" focusable="false" aria-hidden="true"><path d="M18 10L6 24L18 38M7 24H35"/></svg></span></button>
 <div class="course-grid" id="courseGrid"></div>
 <section class="panel detail" id="lessonDetail" aria-live="polite"></section>
@@ -804,7 +808,6 @@ $("globalBackButton").addEventListener("click",()=>{
 function renderCourses(){
  const grid=$("courseGrid");
  grid.scrollTop=0;
- $("activeLessonBadge").textContent=selectedLevel?selectedLevel+" Dersleri":"Seviyeler";
  syncGlobalBack();
  const levelOrder=["A1","A2","B1","B2"];
  const completed=lessons.filter(l=>progress[l.id]?.completed).length;
@@ -819,11 +822,10 @@ function renderCourses(){
  const done=group.filter(x=>progress[x.l.id]?.completed).length;
  const next=group.findIndex(x=>!progress[x.l.id]?.completed);
  const currentIndex=next<0?group.length-1:next;
- $("courseGrid").innerHTML='<div class="course-level-heading" style="grid-column:1/-1;display:flex;align-items:center;justify-content:flex-start;gap:10px;margin:4px 0 8px;padding-bottom:10px;border-bottom:1px solid #465574"><div><strong>'+selectedLevel+' Dersleri</strong></div></div>'+
+ $("courseGrid").innerHTML=
  group.map(({l},i)=>{const p=progress[l.id]||{},isCurrent=next>=0&&i===currentIndex,pctLesson=p.completed?100:0,status=p.completed?"✓ Tamamlandı":isCurrent?"SIRADAKİ DERS":p.started?"Devam ediyor":"Başlanmadı";return '<button type="button" class="lesson-card lesson-button '+(p.completed?"completed ":"")+(isCurrent?"current":"")+'" data-open="'+l.id+'"><div class="lesson-top"><span class="lesson-number">'+String(i+1).padStart(2,"0")+'</span><span class="pill">'+l.level+'</span></div><h3>'+l.title+'</h3><p>'+l.goal+'</p><div class="lesson-top"><span class="meta">'+l.minutes+' dk · '+l.topics.length+' konu</span><span class="status">'+status+'</span></div><div class="lesson-progress"><span style="width:'+pctLesson+'%"></span></div></button>'}).join("");
 }
 function closeLesson(){
- $("activeLessonBadge").textContent=selectedLevel?selectedLevel+" Dersleri":"Seviyeler";
  const panel=$("lessonDetail");
  $("courseGrid").style.display="";
  panel.classList.remove("open");
@@ -836,7 +838,6 @@ function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
  const levelLessons=lessons.filter(x=>x.level===l.level);
  const lessonCode=l.level+"-"+(levelLessons.findIndex(x=>x.id===l.id)+1);
- $("activeLessonBadge").textContent=lessonCode;
  $("courseGrid").style.display="none";
  const lessonPanel=$("lessonDetail");
  lessonPanel.style.display="block";
