@@ -4182,8 +4182,8 @@ window.A2_STORIES = [
     "unit": "Airport · Passport control",
     "level": "A2",
     "type": "Seyahat diyaloğu",
-    "text": "Border Officer: Good morning. May I see your passport, please?\nTraveller: Of course. Here you are.\nBorder Officer: What is the purpose of your visit?\nTraveller: I'm here for tourism. I'm going to visit London and see some museums.\nBorder Officer: How long are you going to stay?\nTraveller: Ten days. I have a return ticket for next Sunday.\nBorder Officer: Where will you be staying?\nTraveller: At a hotel near King's Cross. Here is my booking confirmation.\nBorder Officer: Are you travelling alone?\nTraveller: No, I'm travelling with my wife.\nBorder Officer: Do you have enough money for your stay?\nTraveller: Yes. I have a credit card and some cash.\nBorder Officer: Thank you. Enjoy your visit.\nTraveller: Thank you. Have a good day.",
-    "tr": "Pasaport Polisi: Günaydın. Pasaportunuzu görebilir miyim lütfen?\nYolcu: Elbette. Buyurun.\nPasaport Polisi: Ziyaretinizin amacı nedir?\nYolcu: Turistik gezi için buradayım. Londra'yı ziyaret edip birkaç müze göreceğim.\nPasaport Polisi: Ne kadar kalacaksınız?\nYolcu: On gün. Gelecek pazar için dönüş biletim var.\nPasaport Polisi: Nerede kalacaksınız?\nYolcu: King's Cross yakınlarında bir otelde. Rezervasyon onayım burada.\nPasaport Polisi: Yalnız mı seyahat ediyorsunuz?\nYolcu: Hayır, eşimle seyahat ediyorum.\nPasaport Polisi: Konaklamanız için yeterli paranız var mı?\nYolcu: Evet. Kredi kartım ve biraz nakit param var.\nPasaport Polisi: Teşekkür ederim. İyi gezmeler.\nYolcu: Teşekkür ederim. İyi günler.",
+    "text": "Border Officer: Good morning. May I see your passport, please?\nTraveller: Of course. Here you are.\nBorder Officer: What is the purpose of your visit?\nTraveller: I'm here on holiday. My wife and I are planning to spend ten days in London.\nBorder Officer: Where will you be staying?\nTraveller: At a hotel near King's Cross. I have the booking confirmation here.\nBorder Officer: Do you have a return ticket?\nTraveller: Yes. We fly home next Sunday.\nBorder Officer: What do you plan to do during your stay?\nTraveller: We'd like to visit a few museums, see the main sights and meet some friends who live in the city.\nBorder Officer: Are you carrying anything for someone else?\nTraveller: No, just our own luggage.\nBorder Officer: How will you pay for your expenses?\nTraveller: We have credit cards and some cash.\nBorder Officer: Thank you. Enjoy your stay.\nTraveller: Thank you. Have a good day.",
+    "tr": "Pasaport Polisi: Günaydın. Pasaportunuzu görebilir miyim lütfen?\nYolcu: Elbette. Buyurun.\nPasaport Polisi: Ziyaretinizin amacı nedir?\nYolcu: Tatil için geldim. Eşimle Londra'da on gün geçirmeyi planlıyoruz.\nPasaport Polisi: Nerede kalacaksınız?\nYolcu: King's Cross yakınlarında bir otelde. Rezervasyon onayı burada.\nPasaport Polisi: Dönüş biletiniz var mı?\nYolcu: Evet. Gelecek pazar eve uçacağız.\nPasaport Polisi: Konaklamanız sırasında ne yapmayı planlıyorsunuz?\nYolcu: Birkaç müzeyi ziyaret etmek, başlıca turistik yerleri görmek ve şehirde yaşayan arkadaşlarımızla buluşmak istiyoruz.\nPasaport Polisi: Başka biri için yanınızda herhangi bir şey taşıyor musunuz?\nYolcu: Hayır, yalnızca kendi valizlerimiz var.\nPasaport Polisi: Masraflarınızı nasıl karşılayacaksınız?\nYolcu: Kredi kartlarımız ve biraz nakit paramız var.\nPasaport Polisi: Teşekkür ederim. İyi tatiller.\nYolcu: Teşekkür ederim. İyi günler.",
     "focus": "Polite requests · Present Continuous · going to · travel purpose",
     "words": [
       [
@@ -4191,126 +4191,142 @@ window.A2_STORIES = [
         "ziyaretinizin amacı"
       ],
       [
-        "tourism",
-        "turizm"
-      ],
-      [
-        "return ticket",
-        "gidiş-dönüş bileti"
+        "on holiday",
+        "tatilde"
       ],
       [
         "booking confirmation",
         "rezervasyon onayı"
       ],
       [
-        "credit card",
-        "kredi kartı"
+        "return ticket",
+        "dönüş bileti"
       ],
       [
-        "cash",
-        "nakit"
+        "during your stay",
+        "konaklamanız sırasında"
+      ],
+      [
+        "main sights",
+        "başlıca turistik yerler"
+      ],
+      [
+        "carrying ... for someone else",
+        "başkası için ... taşımak"
+      ],
+      [
+        "luggage",
+        "bagaj; valizler"
+      ],
+      [
+        "expenses",
+        "masraflar"
+      ],
+      [
+        "credit cards",
+        "kredi kartları"
       ]
     ],
     "questions": [
       {
-        "q": "Why is the traveller visiting the UK?",
+        "q": "Why are the visitors travelling to London?",
         "a": [
-          "For tourism",
-          "For a new job",
-          "To study at a university"
+          "For a holiday",
+          "To start a new job",
+          "To attend a course"
         ],
         "c": 0,
-        "why": "Yolcu açıkça turistik gezi için geldiğini söylüyor."
+        "why": "Yolcu eşiyle birlikte tatil için geldiklerini söylüyor."
       },
       {
-        "q": "How long will the traveller stay?",
+        "q": "How long do they plan to stay?",
         "a": [
-          "One week",
           "Ten days",
-          "One month"
-        ],
-        "c": 1,
-        "why": "Yolcu on gün kalacağını belirtiyor."
-      },
-      {
-        "q": "What does the traveller show the officer?",
-        "a": [
-          "A train map",
-          "A hotel booking confirmation",
-          "A work contract"
-        ],
-        "c": 1,
-        "why": "Otel rezervasyon onayını gösteriyor."
-      },
-      {
-        "q": "What does the border officer ask to see first?",
-        "a": [
-          "The traveller's passport",
-          "A hotel receipt",
-          "A driving licence"
+          "One week",
+          "Three weeks"
         ],
         "c": 0,
-        "why": "Görevli ilk olarak pasaportu görmek istiyor."
+        "why": "Londra'da on gün kalmayı planlıyorlar."
       },
       {
-        "q": "What is the purpose of the traveller's visit?",
+        "q": "Where will they stay?",
         "a": [
-          "Tourism",
-          "Business",
-          "Study"
+          "At a hotel near King's Cross",
+          "With friends outside the city",
+          "At an airport hotel"
         ],
         "c": 0,
-        "why": "Yolcu turizm amacıyla geldiğini söylüyor."
+        "why": "King's Cross yakınındaki bir otelde kalacaklar."
       },
       {
-        "q": "Which city does the traveller plan to visit?",
+        "q": "What document confirms their hotel booking?",
         "a": [
-          "London",
-          "Manchester",
-          "Edinburgh"
+          "A booking confirmation",
+          "A driving licence",
+          "A train ticket"
         ],
         "c": 0,
-        "why": "Londra'yı ve bazı müzeleri ziyaret etmeyi planlıyor."
+        "why": "Yolcu otel rezervasyon onayını gösteriyor."
       },
       {
-        "q": "Where is the traveller's hotel?",
-        "a": [
-          "Near King's Cross",
-          "Next to the airport",
-          "In central Oxford"
-        ],
-        "c": 0,
-        "why": "Konaklayacağı otelin King's Cross yakınında olduğunu söylüyor."
-      },
-      {
-        "q": "When is the return ticket?",
+        "q": "When will they fly home?",
         "a": [
           "Next Sunday",
-          "Tomorrow",
-          "Next Friday"
+          "Tomorrow morning",
+          "In two weeks"
         ],
         "c": 0,
-        "why": "Dönüş bileti gelecek pazar için."
+        "why": "Dönüş uçuşları gelecek pazar."
       },
       {
-        "q": "Who is travelling with the visitor?",
+        "q": "Which activities do they mention?",
         "a": [
-          "His wife",
-          "His brother",
-          "A colleague"
+          "Museums and main sights",
+          "A business conference",
+          "A university interview"
         ],
         "c": 0,
-        "why": "Yolcu eşiyle seyahat ettiğini söylüyor."
+        "why": "Müzeleri ve şehrin önemli yerlerini ziyaret etmek istiyorlar."
       },
       {
-        "q": "What does the traveller show as proof of accommodation?",
+        "q": "Who else do they hope to meet?",
         "a": [
-          "A hotel booking confirmation",
-          "A train timetable",
-          "A restaurant reservation"
+          "Friends who live in the city",
+          "Their tour guide",
+          "A hotel manager"
         ],
         "c": 0,
-        "why": "King's Cross yakınındaki otel rezervasyon onayını gösteriyor."
+        "why": "Şehirde yaşayan arkadaşlarıyla buluşmayı planlıyorlar."
+      },
+      {
+        "q": "What does the officer ask about their luggage?",
+        "a": [
+          "Whether they are carrying anything for someone else",
+          "Whether it is overweight",
+          "Whether it is new"
+        ],
+        "c": 0,
+        "why": "Görevli başkası için eşya taşıyıp taşımadıklarını soruyor."
+      },
+      {
+        "q": "How will they pay for their expenses?",
+        "a": [
+          "With credit cards and some cash",
+          "Only with travel cheques",
+          "Their friends will pay"
+        ],
+        "c": 0,
+        "why": "Kredi kartları ve bir miktar nakit kullanacaklarını söylüyor."
+      },
+      {
+        "q": "What does 'during your stay' refer to?",
+        "a": [
+          "The time they are in the country",
+          "The flight home",
+          "The time at passport control"
+        ],
+        "c": 0,
+        "why": "Ülkede konakladıkları süreyi ifade eder."
       }
     ],
     "prompt": "Pasaport kontrolünde sorulabilecek üç soruya kendi seyahat bilgilerinle cevap ver."
@@ -4320,147 +4336,159 @@ window.A2_STORIES = [
     "unit": "Restaurant · Ordering food",
     "level": "A2",
     "type": "Seyahat diyaloğu",
-    "text": "Waiter: Good evening. Do you have a reservation?\nGuest: Yes, a table for two under the name Demir.\nWaiter: Certainly. Please follow me. Here is the menu.\nGuest: Thank you. What would you recommend?\nWaiter: The grilled fish is very popular, and it comes with vegetables.\nGuest: That sounds good. Is it spicy?\nWaiter: No, it isn't. Would you like to start with a soup?\nGuest: Yes, please. A tomato soup, and still water.\nWaiter: Of course. Are you ready to order your main course?\nGuest: I'd like the grilled fish, please. Could I have it without potatoes?\nWaiter: Certainly. Anything else?\nGuest: No, thank you. Could we have the bill when we're finished?\nWaiter: Of course. Enjoy your meal.",
-    "tr": "Garson: İyi akşamlar. Rezervasyonunuz var mı?\nMüşteri: Evet, Demir adına iki kişilik masa.\nGarson: Elbette. Lütfen beni takip edin. Menü burada.\nMüşteri: Teşekkür ederim. Ne önerirsiniz?\nGarson: Izgara balık çok tercih edilir ve sebzeyle servis edilir.\nMüşteri: Kulağa güzel geliyor. Acı mı?\nGarson: Hayır, acı değil. Başlangıç olarak çorba ister misiniz?\nMüşteri: Evet lütfen. Bir domates çorbası ve gazsız su.\nGarson: Elbette. Ana yemeğinizi sipariş etmeye hazır mısınız?\nMüşteri: Izgara balık istiyorum lütfen. Patatessiz alabilir miyim?\nGarson: Elbette. Başka bir şey?\nMüşteri: Hayır teşekkürler. Bitirdiğimizde hesabı alabilir miyiz?\nGarson: Elbette. Afiyet olsun.",
+    "text": "Waiter: Good evening. Do you have a reservation?\nGuest: Yes, a table for two under the name Demir.\nWaiter: Certainly. Your table is ready. Would you prefer to sit by the window or near the entrance?\nGuest: By the window, if possible.\nWaiter: Of course. Here are the menus. Can I bring you something to drink?\nGuest: Still water, please. And could you tell us which dishes are suitable for someone who doesn't eat meat?\nWaiter: The grilled vegetable plate is vegetarian. The fish is also available, but it isn't vegetarian.\nGuest: Thank you. Is the vegetable plate served with rice?\nWaiter: It comes with rice and a side salad.\nGuest: That sounds good. I'll have that. My wife would like the grilled fish, but could she have it without the sauce?\nWaiter: Certainly. I'll make a note of that. Would you like a starter?\nGuest: Just one tomato soup to share, please.\nWaiter: No problem. I'll bring your drinks first.",
+    "tr": "Garson: İyi akşamlar. Rezervasyonunuz var mı?\nMüşteri: Evet, Demir adına iki kişilik masa.\nGarson: Elbette. Masanız hazır. Pencere kenarında mı yoksa girişe yakın mı oturmak istersiniz?\nMüşteri: Mümkünse pencere kenarında.\nGarson: Tabii. Menüleriniz burada. İçmeniz için bir şey getireyim mi?\nMüşteri: Gazsız su lütfen. Ayrıca et yemeyen biri için hangi yemeklerin uygun olduğunu söyleyebilir misiniz?\nGarson: Izgara sebze tabağı vejetaryen. Balık da var ama vejetaryen değil.\nMüşteri: Teşekkürler. Sebze tabağı pilavla mı servis ediliyor?\nGarson: Pilav ve yanında salatayla geliyor.\nMüşteri: Kulağa güzel geliyor. Ben onu alayım. Eşim ızgara balık istiyor ama sos olmadan alabilir mi?\nGarson: Elbette. Bunu not edeceğim. Başlangıç ister misiniz?\nMüşteri: Paylaşmak için yalnızca bir domates çorbası lütfen.\nGarson: Sorun değil. Önce içeceklerinizi getireyim.",
     "focus": "Would like · Could I...? · food and restaurant requests",
     "words": [
-      [
-        "reservation",
-        "rezervasyon"
-      ],
       [
         "under the name",
         "... adına"
       ],
       [
-        "certainly",
-        "kesinlikle"
+        "prefer to",
+        "... tercih etmek"
       ],
       [
-        "recommend",
-        "önermek"
+        "by the window",
+        "pencere kenarında"
       ],
       [
-        "grilled",
-        "ızgara"
+        "still water",
+        "gazsız su"
       ],
       [
-        "spicy",
-        "baharatlı"
+        "suitable for",
+        "... için uygun"
       ],
       [
-        "order",
-        "sipariş"
+        "doesn't eat meat",
+        "et yemiyor"
       ],
       [
-        "main course",
-        "ana yemek"
+        "vegetarian",
+        "vejetaryen"
       ],
       [
-        "bill",
-        "hesap"
+        "side salad",
+        "yanında servis edilen salata"
+      ],
+      [
+        "without the sauce",
+        "sos olmadan"
+      ],
+      [
+        "make a note of",
+        "not almak"
+      ],
+      [
+        "starter",
+        "başlangıç yemeği"
+      ],
+      [
+        "to share",
+        "paylaşmak için"
       ]
     ],
     "questions": [
       {
-        "q": "What does the guest order as a starter?",
-        "a": [
-          "Tomato soup",
-          "A salad",
-          "Chicken"
-        ],
-        "c": 0,
-        "why": "Müşteri başlangıç olarak domates çorbası istiyor."
-      },
-      {
-        "q": "Is the grilled fish spicy?",
-        "a": [
-          "Yes, very spicy",
-          "No, it isn't",
-          "The waiter doesn't know"
-        ],
-        "c": 1,
-        "why": "Garson balığın acı olmadığını söylüyor."
-      },
-      {
-        "q": "What change does the guest request?",
-        "a": [
-          "No vegetables",
-          "Without potatoes",
-          "Extra sauce"
-        ],
-        "c": 1,
-        "why": "Balığın patatessiz hazırlanmasını istiyor."
-      },
-      {
-        "q": "For how many people is the reservation?",
+        "q": "How many people is the reservation for?",
         "a": [
           "Two",
           "Three",
           "Four"
         ],
         "c": 0,
-        "why": "Misafir Demir adına iki kişilik masa ayırttığını söylüyor."
+        "why": "Demir adına iki kişilik masa ayırtılmış."
       },
       {
-        "q": "What does the waiter recommend?",
+        "q": "Where would the guest prefer to sit?",
         "a": [
-          "Grilled fish with vegetables",
-          "Chicken soup",
-          "Mushroom pizza"
+          "By the window",
+          "Near the entrance",
+          "Outside"
         ],
         "c": 0,
-        "why": "Garson sebzelerle servis edilen ızgara balığı öneriyor."
+        "why": "Müşteri mümkünse pencere kenarında oturmak istiyor."
       },
       {
-        "q": "What does the guest ask about the fish?",
-        "a": [
-          "Whether it is spicy",
-          "Whether it contains cheese",
-          "Whether it is expensive"
-        ],
-        "c": 0,
-        "why": "Misafir balığın acı olup olmadığını soruyor."
-      },
-      {
-        "q": "What does the guest choose as a starter?",
-        "a": [
-          "Tomato soup",
-          "Green salad",
-          "Garlic bread"
-        ],
-        "c": 0,
-        "why": "Başlangıç olarak domates çorbası seçiyor."
-      },
-      {
-        "q": "What does the guest drink?",
+        "q": "What does the guest order to drink?",
         "a": [
           "Still water",
           "Sparkling water",
-          "Orange juice"
+          "Apple juice"
         ],
         "c": 0,
-        "why": "Misafir durgun su istiyor."
+        "why": "Gazsız su istiyor."
       },
       {
-        "q": "How does the guest want the fish served?",
+        "q": "Which dish does the waiter say is vegetarian?",
         "a": [
-          "Without potatoes",
-          "Without vegetables",
-          "With extra rice"
+          "The grilled vegetable plate",
+          "The grilled fish",
+          "The tomato soup with meat"
         ],
         "c": 0,
-        "why": "Ana yemeğini patatessiz istiyor."
+        "why": "Garson ızgara sebze tabağının vejetaryen olduğunu belirtiyor."
       },
       {
-        "q": "When does the guest ask for the bill?",
+        "q": "What comes with the vegetable plate?",
         "a": [
-          "When they have finished",
-          "Before ordering",
-          "As soon as they sit down"
+          "Rice and a side salad",
+          "Chips and bread",
+          "Soup and fruit"
         ],
         "c": 0,
-        "why": "Yemeklerini bitirdiklerinde hesabı istemeyi söylüyor."
+        "why": "Sebze tabağı pilav ve yanında salatayla servis ediliyor."
+      },
+      {
+        "q": "What does the guest's wife request?",
+        "a": [
+          "Grilled fish without the sauce",
+          "Vegetables without rice",
+          "Fish with extra sauce"
+        ],
+        "c": 0,
+        "why": "Eşi ızgara balığı sossuz istiyor."
+      },
+      {
+        "q": "What does 'suitable for' mean?",
+        "a": [
+          "Appropriate for",
+          "Too expensive for",
+          "Prepared by"
+        ],
+        "c": 0,
+        "why": "Bir kişi veya amaç için uygun anlamına gelir."
+      },
+      {
+        "q": "How many tomato soups do they order?",
+        "a": [
+          "One to share",
+          "Two separate bowls",
+          "None"
+        ],
+        "c": 0,
+        "why": "Paylaşmak için bir domates çorbası istiyorlar."
+      },
+      {
+        "q": "What will the waiter do about the sauce?",
+        "a": [
+          "Make a note of the request",
+          "Bring it in a separate bottle without asking",
+          "Cancel the fish"
+        ],
+        "c": 0,
+        "why": "Garson sossuz isteğini not edeceğini söylüyor."
+      },
+      {
+        "q": "What will the waiter bring first?",
+        "a": [
+          "Their drinks",
+          "The main courses",
+          "The bill"
+        ],
+        "c": 0,
+        "why": "Önce içecekleri getireceğini söylüyor."
       }
     ],
     "prompt": "Restoranda sevmediğin bir malzemeyi söyleyerek sipariş ver."
@@ -4470,68 +4498,62 @@ window.A2_STORIES = [
     "unit": "Hotel · Check-in",
     "level": "A2",
     "type": "Seyahat diyaloğu",
-    "text": "Receptionist: Good afternoon. Welcome to the Riverside Hotel. How can I help you?\nGuest: Hello. I have a reservation for three nights. The name is Demir.\nReceptionist: Let me check. Yes, I found it. Could I see your passport, please?\nGuest: Certainly. Here it is.\nReceptionist: Thank you. You booked a double room with breakfast.\nGuest: That's right. Is breakfast included in the price?\nReceptionist: Yes. It is served from seven to ten on the first floor.\nGuest: Great. What time is check-out?\nReceptionist: Check-out is at eleven in the morning.\nGuest: Is Wi-Fi available in the room?\nReceptionist: Yes. The password is on your key card.\nGuest: Thank you. Could you tell me how to get to the lift?\nReceptionist: It's just around the corner, on your left.\nGuest: Perfect. Thank you for your help.",
-    "tr": "Resepsiyonist: İyi günler. Riverside Otel'e hoş geldiniz. Size nasıl yardımcı olabilirim?\nMisafir: Merhaba. Üç gecelik rezervasyonum var. Demir adına.\nResepsiyonist: Kontrol edeyim. Evet, buldum. Pasaportunuzu görebilir miyim lütfen?\nMisafir: Elbette. Buyurun.\nResepsiyonist: Teşekkürler. Kahvaltı dâhil çift kişilik oda ayırtmışsınız.\nMisafir: Doğru. Kahvaltı fiyata dâhil mi?\nResepsiyonist: Evet. Birinci katta saat yediden ona kadar servis edilir.\nMisafir: Harika. Çıkış saati kaç?\nResepsiyonist: Çıkış sabah saat on birde.\nMisafir: Odada Wi-Fi var mı?\nResepsiyonist: Evet. Şifre oda kartınızın üzerinde.\nMisafir: Teşekkürler. Asansöre nasıl gideceğimi söyleyebilir misiniz?\nResepsiyonist: Hemen köşede, solunuzda.\nMisafir: Harika. Yardımınız için teşekkür ederim.",
+    "text": "Receptionist: Good afternoon. Welcome to the Riverside Hotel. How can I help you?\nGuest: Hello. I have a reservation for three nights under the name Demir.\nReceptionist: Let me check. Yes, I have found it. Could I see your passport, please?\nGuest: Certainly. Here you are.\nReceptionist: Thank you. You have booked a double room with breakfast included.\nGuest: That's right. Is the room ready now?\nReceptionist: I'm afraid housekeeping is still preparing it. Check-in normally begins at two, but I can store your luggage if you would like to go out.\nGuest: That's helpful. Could you tell me what time breakfast is served?\nReceptionist: From seven until ten on the first floor.\nGuest: And what time should we check out?\nReceptionist: By eleven on the morning of your departure.\nGuest: Is Wi-Fi available in the room?\nReceptionist: Yes. The password is printed on your key card holder.\nGuest: Great. Could you also show me where the lift is?\nReceptionist: Certainly. It's around the corner on your left. Enjoy your stay.\nGuest: Thank you for your help.",
+    "tr": "Resepsiyonist: İyi günler. Riverside Otel'e hoş geldiniz. Size nasıl yardımcı olabilirim?\nMisafir: Merhaba. Demir adına üç gecelik rezervasyonum var.\nResepsiyonist: Kontrol edeyim. Evet, buldum. Pasaportunuzu görebilir miyim lütfen?\nMisafir: Elbette. Buyurun.\nResepsiyonist: Teşekkürler. Kahvaltı dâhil çift kişilik oda ayırtmışsınız.\nMisafir: Doğru. Oda şu anda hazır mı?\nResepsiyonist: Maalesef kat hizmetleri hâlâ odayı hazırlıyor. Giriş normalde saat ikide başlıyor ama dışarı çıkmak isterseniz valizlerinizi muhafaza edebilirim.\nMisafir: Çok iyi olur. Kahvaltının saat kaçta servis edildiğini söyleyebilir misiniz?\nResepsiyonist: Birinci katta sabah yediden ona kadar.\nMisafir: Peki ayrılacağımız gün saat kaçta çıkış yapmalıyız?\nResepsiyonist: Ayrılacağınız gün sabah saat on bire kadar.\nMisafir: Odada Wi-Fi var mı?\nResepsiyonist: Evet. Şifre oda kartı kılıfınızın üzerine basılmış.\nMisafir: Harika. Asansörün nerede olduğunu da gösterebilir misiniz?\nResepsiyonist: Elbette. Köşeyi dönünce solunuzda. İyi konaklamalar.\nMisafir: Yardımınız için teşekkür ederim.",
     "focus": "Hotel vocabulary · Past Simple reservation · polite questions",
     "words": [
       [
-        "receptionist",
-        "resepsiyon görevlisi"
+        "under the name",
+        "... adına"
       ],
       [
-        "reservation",
-        "rezervasyon"
+        "have found it",
+        "buldum"
       ],
       [
-        "certainly",
-        "kesinlikle"
+        "double room",
+        "çift kişilik oda"
       ],
       [
         "included",
         "dâhil"
       ],
       [
-        "served",
-        "servis edilir"
+        "housekeeping",
+        "kat hizmetleri"
+      ],
+      [
+        "check-in",
+        "otele giriş işlemi"
+      ],
+      [
+        "store your luggage",
+        "valizlerinizi muhafaza etmek"
+      ],
+      [
+        "departure",
+        "ayrılış"
       ],
       [
         "available",
-        "mevcut; müsait"
+        "mevcut; kullanılabilir"
+      ],
+      [
+        "printed on",
+        "üzerine basılmış"
+      ],
+      [
+        "key card holder",
+        "oda kartı kılıfı"
+      ],
+      [
+        "around the corner",
+        "köşeyi dönünce"
       ]
     ],
     "questions": [
       {
-        "q": "How many nights is the reservation for?",
-        "a": [
-          "Two nights",
-          "Three nights",
-          "Five nights"
-        ],
-        "c": 1,
-        "why": "Misafir üç gecelik rezervasyonu olduğunu söylüyor."
-      },
-      {
-        "q": "Is breakfast included?",
-        "a": [
-          "Yes, it is",
-          "No, it costs extra",
-          "The hotel has no breakfast"
-        ],
-        "c": 0,
-        "why": "Resepsiyonist kahvaltının fiyata dâhil olduğunu doğruluyor."
-      },
-      {
-        "q": "Where is the lift?",
-        "a": [
-          "Next to the entrance",
-          "Around the corner on the left",
-          "At the end of the street"
-        ],
-        "c": 1,
-        "why": "Asansör köşeyi dönünce solda."
-      },
-      {
-        "q": "How long is the guest staying at the hotel?",
+        "q": "How many nights has the guest booked?",
         "a": [
           "Three nights",
           "Two nights",
@@ -4541,64 +4563,94 @@ window.A2_STORIES = [
         "why": "Misafirin üç gecelik rezervasyonu var."
       },
       {
-        "q": "What type of room has the guest booked?",
+        "q": "What document does the receptionist request?",
+        "a": [
+          "A passport",
+          "A driving licence",
+          "A printed train ticket"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist pasaportunu görmek istiyor."
+      },
+      {
+        "q": "What type of room has been booked?",
         "a": [
           "A double room with breakfast",
           "A single room without breakfast",
           "A family suite"
         ],
         "c": 0,
-        "why": "Çift kişilik oda ve kahvaltı rezervasyonu yapılmış."
+        "why": "Kahvaltı dâhil çift kişilik oda ayırtılmış."
       },
       {
-        "q": "What document does reception request?",
+        "q": "Why can't the guest go to the room immediately?",
         "a": [
-          "A passport",
-          "A driving licence",
-          "A credit card statement"
+          "Housekeeping is still preparing it",
+          "The room has been cancelled",
+          "The guest arrived a day late"
         ],
         "c": 0,
-        "why": "Resepsiyon görevlisi pasaportunu görmek istiyor."
+        "why": "Kat hizmetleri odayı henüz hazırlıyor."
+      },
+      {
+        "q": "What can the hotel do with the luggage?",
+        "a": [
+          "Store it while the guest goes out",
+          "Send it to the airport",
+          "Take it to another hotel"
+        ],
+        "c": 0,
+        "why": "Misafir dışarı çıkarken valizlerini muhafaza edebileceklerini söylüyor."
       },
       {
         "q": "Where is breakfast served?",
         "a": [
           "On the first floor",
-          "In the lobby",
-          "On the top floor"
+          "In the guest's room",
+          "In the lobby"
         ],
         "c": 0,
         "why": "Kahvaltı birinci katta servis ediliyor."
       },
       {
-        "q": "What time does breakfast begin?",
+        "q": "What time should the guest check out?",
         "a": [
-          "Seven",
-          "Six",
-          "Eight"
+          "By eleven",
+          "At seven",
+          "At two"
         ],
         "c": 0,
-        "why": "Kahvaltı sabah yedide başlıyor."
+        "why": "Ayrılış günü sabah on bire kadar çıkış yapmalı."
       },
       {
-        "q": "When is check-out?",
+        "q": "Where is the Wi-Fi password?",
         "a": [
-          "At eleven in the morning",
-          "At ten in the morning",
-          "At noon"
-        ],
-        "c": 0,
-        "why": "Çıkış saati sabah on bir."
-      },
-      {
-        "q": "Where can the guest find the Wi-Fi password?",
-        "a": [
-          "On the key card",
+          "On the key card holder",
           "On the room door",
-          "At the front desk"
+          "In the lift"
         ],
         "c": 0,
-        "why": "Wi-Fi şifresi oda kartının üzerinde yazıyor."
+        "why": "Şifre oda kartı kılıfının üzerine basılmış."
+      },
+      {
+        "q": "What does 'housekeeping' refer to here?",
+        "a": [
+          "The hotel staff who prepare and clean rooms",
+          "The reception desk",
+          "The restaurant team"
+        ],
+        "c": 0,
+        "why": "Burada odaları hazırlayan ve temizleyen otel personelini ifade eder."
+      },
+      {
+        "q": "Where is the lift?",
+        "a": [
+          "Around the corner on the left",
+          "At the end of the street",
+          "Behind the restaurant"
+        ],
+        "c": 0,
+        "why": "Asansör köşeyi dönünce solda."
       }
     ],
     "prompt": "Otel resepsiyonuna odandaki bir sorunla ilgili kibarca yardım iste."
@@ -4608,123 +4660,167 @@ window.A2_STORIES = [
     "unit": "City tour · Directions",
     "level": "A2",
     "type": "Seyahat diyaloğu",
-    "text": "Tourist: Excuse me. Could you help me, please?\nLocal: Of course. What are you looking for?\nTourist: I'm trying to find the British Museum. Is it far from here?\nLocal: Not really. It's about a ten-minute walk.\nTourist: Should I go straight ahead?\nLocal: Yes. Go straight along this road and turn left at the traffic lights.\nTourist: Is the museum next to the park?\nLocal: That's right. It's opposite the big library.\nTourist: Can I walk there, or should I take a bus?\nLocal: You can easily walk. You don't need a bus.\nTourist: Thank you. Is there a café near the museum?\nLocal: Yes, there's one beside the main entrance.\nTourist: That's very helpful. Thanks a lot.\nLocal: You're welcome. Enjoy your day!",
-    "tr": "Turist: Affedersiniz. Bana yardım edebilir misiniz lütfen?\nYerel kişi: Elbette. Ne arıyorsunuz?\nTurist: British Museum'u bulmaya çalışıyorum. Buradan uzak mı?\nYerel kişi: Pek değil. Yürüyerek yaklaşık on dakika.\nTurist: Dümdüz mü gitmeliyim?\nYerel kişi: Evet. Bu yol boyunca dümdüz gidin ve trafik ışıklarından sola dönün.\nTurist: Müze parkın yanında mı?\nYerel kişi: Aynen öyle. Büyük kütüphanenin karşısında.\nTurist: Oraya yürüyebilir miyim, yoksa otobüse mi binmeliyim?\nYerel kişi: Rahatça yürüyebilirsiniz. Otobüse ihtiyacınız yok.\nTurist: Teşekkür ederim. Müzenin yakınında kafe var mı?\nYerel kişi: Evet, ana girişin yanında bir tane var.\nTurist: Çok yardımcı oldunuz. Çok teşekkürler.\nYerel kişi: Rica ederim. İyi günler!",
+    "text": "Tourist: Excuse me. Could you help me find the British Museum?\nLocal: Of course. Are you walking, or are you looking for public transport?\nTourist: I'd prefer to walk if it isn't too far.\nLocal: It's about ten minutes on foot. Go straight along this road until you reach the traffic lights.\nTourist: Do I turn left there?\nLocal: Yes. Cross at the lights and turn left. Then walk past the small park.\nTourist: Is the museum easy to recognise?\nLocal: Yes. It's opposite the large library, and there are usually signs near the entrance.\nTourist: Is there anywhere to get a coffee nearby?\nLocal: There's a café beside the main entrance, but it can get busy around lunchtime.\nTourist: Thanks. Would you recommend booking a museum ticket in advance?\nLocal: It's worth checking the museum's official website before you go.\nTourist: That's very helpful. Thank you.\nLocal: You're welcome. Enjoy your visit!",
+    "tr": "Turist: Affedersiniz. British Museum'u bulmama yardım edebilir misiniz?\nYerel kişi: Elbette. Yürüyerek mi gidiyorsunuz, yoksa toplu taşıma mı arıyorsunuz?\nTurist: Çok uzak değilse yürümeyi tercih ederim.\nYerel kişi: Yürüyerek yaklaşık on dakika. Trafik ışıklarına ulaşana kadar bu yol boyunca dümdüz gidin.\nTurist: Orada sola mı döneyim?\nYerel kişi: Evet. Işıklardan karşıya geçip sola dönün. Sonra küçük parkı geçin.\nTurist: Müzeyi kolayca tanıyabilir miyim?\nYerel kişi: Evet. Büyük kütüphanenin karşısında ve girişin yakınında genellikle tabelalar bulunur.\nTurist: Yakınlarda kahve içebileceğim bir yer var mı?\nYerel kişi: Ana girişin yanında bir kafe var ama öğle saatlerinde kalabalık olabilir.\nTurist: Teşekkürler. Müze biletini önceden ayırtmamı önerir misiniz?\nYerel kişi: Gitmeden önce müzenin resmî internet sitesini kontrol etmekte fayda var.\nTurist: Çok yardımcı oldunuz. Teşekkür ederim.\nYerel kişi: Rica ederim. İyi gezmeler!",
     "focus": "Polite questions · Directions · Prepositions of place",
     "words": [
       [
-        "traffic",
-        "trafik"
+        "public transport",
+        "toplu taşıma"
+      ],
+      [
+        "prefer to",
+        "... tercih etmek"
+      ],
+      [
+        "on foot",
+        "yürüyerek"
+      ],
+      [
+        "go straight along",
+        "boyunca dümdüz gitmek"
+      ],
+      [
+        "traffic lights",
+        "trafik ışıkları"
+      ],
+      [
+        "cross at",
+        "...den karşıya geçmek"
+      ],
+      [
+        "walk past",
+        "yanından geçip yürümek"
       ],
       [
         "opposite",
         "karşısında"
       ],
       [
-        "helpful",
-        "yardımsever; faydalı"
+        "recognise",
+        "tanımak; ayırt etmek"
+      ],
+      [
+        "near the entrance",
+        "girişin yakınında"
+      ],
+      [
+        "nearby",
+        "yakınlarda"
+      ],
+      [
+        "get busy",
+        "kalabalıklaşmak"
+      ],
+      [
+        "in advance",
+        "önceden"
+      ],
+      [
+        "worth checking",
+        "kontrol etmeye değer"
       ]
     ],
     "questions": [
       {
-        "q": "How long does it take to walk to the museum?",
-        "a": [
-          "About ten minutes",
-          "About half an hour",
-          "An hour"
-        ],
-        "c": 0,
-        "why": "Yerel kişi yürüyerek yaklaşık on dakika olduğunu söylüyor."
-      },
-      {
-        "q": "Where should the tourist turn left?",
-        "a": [
-          "At the traffic lights",
-          "At the museum entrance",
-          "At the bus station"
-        ],
-        "c": 0,
-        "why": "Sola dönüş trafik ışıklarında yapılacak."
-      },
-      {
-        "q": "What is opposite the museum?",
-        "a": [
-          "A café",
-          "A big library",
-          "A park"
-        ],
-        "c": 1,
-        "why": "Müze büyük kütüphanenin karşısında."
-      },
-      {
         "q": "Which place is the tourist trying to find?",
         "a": [
           "The British Museum",
-          "The National Gallery",
-          "The Tower of London"
+          "A railway station",
+          "A shopping centre"
         ],
         "c": 0,
         "why": "Turist British Museum'u bulmaya çalışıyor."
       },
       {
-        "q": "How far away is the museum on foot?",
+        "q": "How long is the walk?",
         "a": [
           "About ten minutes",
-          "About twenty minutes",
-          "About half an hour"
+          "About half an hour",
+          "Nearly an hour"
         ],
         "c": 0,
-        "why": "Yerel kişi yaklaşık on dakikalık yürüyüş olduğunu söylüyor."
+        "why": "Yerel kişi yürüyerek yaklaşık on dakika olduğunu söylüyor."
       },
       {
-        "q": "Which direction should the tourist go first?",
+        "q": "What should the tourist look for first?",
         "a": [
-          "Straight ahead",
-          "Turn right immediately",
-          "Cross the park"
+          "The traffic lights",
+          "A bus stop",
+          "A hotel entrance"
         ],
         "c": 0,
-        "why": "Önce yol boyunca dümdüz gitmesi gerekiyor."
+        "why": "Önce trafik ışıklarına kadar dümdüz gitmesi gerekiyor."
       },
       {
-        "q": "Where is the café located?",
+        "q": "What should the tourist do at the lights?",
         "a": [
-          "Beside the main entrance",
-          "Inside the library",
-          "Across from the park"
+          "Cross and turn left",
+          "Turn right without crossing",
+          "Wait for a bus"
         ],
         "c": 0,
-        "why": "Yerel kişi kafenin müzenin ana girişinin yanında olduğunu belirtiyor."
+        "why": "Işıklardan karşıya geçip sola dönmeli."
+      },
+      {
+        "q": "What should the tourist walk past?",
+        "a": [
+          "A small park",
+          "A large hotel",
+          "A train station"
+        ],
+        "c": 0,
+        "why": "Sola döndükten sonra küçük parkın yanından geçecek."
       },
       {
         "q": "What landmark is opposite the museum?",
         "a": [
-          "A big library",
-          "A hotel",
-          "A railway station"
+          "A large library",
+          "A café",
+          "A bus station"
         ],
         "c": 0,
-        "why": "Müzenin karşısında büyük bir kütüphane var."
-      },
-      {
-        "q": "Does the tourist need to take a bus?",
-        "a": [
-          "No, walking is easy",
-          "Yes, for two stops",
-          "Yes, because it is far"
-        ],
-        "c": 0,
-        "why": "Yerel kişi otobüse gerek olmadığını söylüyor."
+        "why": "Müze büyük kütüphanenin karşısında."
       },
       {
         "q": "Where is the café?",
         "a": [
           "Beside the main entrance",
-          "Behind the library",
-          "Across the park"
+          "Inside the library",
+          "Across the road from the park"
         ],
         "c": 0,
-        "why": "Kafe müzenin ana girişinin yanında."
+        "why": "Kafe ana girişin yanında."
+      },
+      {
+        "q": "When can the café get busy?",
+        "a": [
+          "Around lunchtime",
+          "Early in the morning only",
+          "Late at night"
+        ],
+        "c": 0,
+        "why": "Öğle saatlerinde kalabalık olabiliyor."
+      },
+      {
+        "q": "What does the local person suggest checking?",
+        "a": [
+          "The museum's official website",
+          "A restaurant review",
+          "The bus timetable"
+        ],
+        "c": 0,
+        "why": "Müzenin resmî internet sitesini kontrol etmeyi öneriyor."
+      },
+      {
+        "q": "What does 'in advance' mean?",
+        "a": [
+          "Beforehand",
+          "Afterwards",
+          "At the same time"
+        ],
+        "c": 0,
+        "why": "Önceden anlamına gelir."
       }
     ],
     "prompt": "Bir turist olarak görmek istediğin bir yere yol tarifi sor."
@@ -4734,139 +4830,163 @@ window.A2_STORIES = [
     "unit": "City tour · Public transport",
     "level": "A2",
     "type": "Seyahat diyaloğu",
-    "text": "Passenger: Hello. I'd like a day travel card, please.\nTicket Clerk: Certainly. Which zones do you need?\nPassenger: I'm staying in central London. I want to visit the main sights.\nTicket Clerk: Then zones one and two should be enough.\nPassenger: How much is the ticket?\nTicket Clerk: It costs fifteen pounds.\nPassenger: Can I use it on buses and the Underground?\nTicket Clerk: Yes. It is valid on both, and you can travel as many times as you like today.\nPassenger: Great. Where can I find the Underground station?\nTicket Clerk: Go downstairs and follow the signs.\nPassenger: Do I need to touch the card on the yellow reader?\nTicket Clerk: Yes, touch in when you enter and touch out when you leave.\nPassenger: Thank you. That's clear.\nTicket Clerk: You're welcome. Have a good journey.",
-    "tr": "Yolcu: Merhaba. Günlük ulaşım kartı istiyorum lütfen.\nBilet Görevlisi: Elbette. Hangi bölgelere ihtiyacınız var?\nYolcu: Londra merkezinde kalıyorum. Başlıca turistik yerleri ziyaret etmek istiyorum.\nBilet Görevlisi: O zaman birinci ve ikinci bölgeler yeterli olmalı.\nYolcu: Bilet ne kadar?\nBilet Görevlisi: On beş sterlin.\nYolcu: Otobüslerde ve metroda kullanabilir miyim?\nBilet Görevlisi: Evet. Her ikisinde de geçerlidir ve bugün istediğiniz kadar seyahat edebilirsiniz.\nYolcu: Harika. Metro istasyonunu nerede bulabilirim?\nBilet Görevlisi: Aşağı inin ve işaretleri takip edin.\nYolcu: Sarı okuyucuya kartı dokundurmam gerekiyor mu?\nBilet Görevlisi: Evet, girerken okutun ve çıkarken tekrar okutun.\nYolcu: Teşekkür ederim. Açık oldu.\nBilet Görevlisi: Rica ederim. İyi yolculuklar.",
+    "text": "Passenger: Hello. I'd like a day travel pass, please.\nTicket Clerk: Certainly. Will you be travelling only in the city centre, or further out as well?\nPassenger: Mostly in the centre. I want to visit the main sights and perhaps go to the market.\nTicket Clerk: Then this pass covers the central travel zones. You can use it on the buses and the Underground.\nPassenger: Is there a limit to how many journeys I can make?\nTicket Clerk: No. You can make as many journeys as you need during the day shown on the pass.\nPassenger: Does it start working as soon as I buy it?\nTicket Clerk: It becomes valid on the date you select. Please check that date before you pay.\nPassenger: Thanks. How do I use it at the station?\nTicket Clerk: Touch the card on the yellow reader when you enter and again when you leave. Follow the signs to the Underground platforms.\nPassenger: And if the gate doesn't open?\nTicket Clerk: Try once more, and if it still doesn't work, speak to a member of staff.\nPassenger: That's clear. I'll take one, please.\nTicket Clerk: Certainly. Have a good journey.",
+    "tr": "Yolcu: Merhaba. Günlük ulaşım kartı almak istiyorum lütfen.\nBilet Görevlisi: Elbette. Yalnızca şehir merkezinde mi seyahat edeceksiniz, yoksa daha dış bölgelere de gidecek misiniz?\nYolcu: Çoğunlukla merkezde olacağım. Başlıca turistik yerleri ve belki pazarı ziyaret etmek istiyorum.\nBilet Görevlisi: O hâlde bu kart merkezî ulaşım bölgelerini kapsıyor. Otobüslerde ve metroda kullanabilirsiniz.\nYolcu: Yapabileceğim yolculuk sayısında bir sınır var mı?\nBilet Görevlisi: Hayır. Kartta belirtilen gün boyunca ihtiyacınız olduğu kadar yolculuk yapabilirsiniz.\nYolcu: Satın alır almaz geçerli olmaya başlıyor mu?\nBilet Görevlisi: Seçtiğiniz tarihte geçerli olur. Ödeme yapmadan önce lütfen tarihi kontrol edin.\nYolcu: Teşekkürler. İstasyonda nasıl kullanacağım?\nBilet Görevlisi: Girerken ve çıkarken kartı sarı okuyucuya dokundurun. Metro peronlarına gitmek için tabelaları takip edin.\nYolcu: Peki turnike açılmazsa?\nBilet Görevlisi: Bir kez daha deneyin. Hâlâ çalışmazsa bir görevliyle konuşun.\nYolcu: Anlaşıldı. Bir tane alayım lütfen.\nBilet Görevlisi: Elbette. İyi yolculuklar.",
     "focus": "Would like · can/can't · travel vocabulary · instructions",
     "words": [
       [
-        "passenger",
-        "yolcu"
+        "day travel pass",
+        "günlük ulaşım kartı"
       ],
       [
-        "travel card",
-        "ulaşım kartı"
+        "further out",
+        "daha dış bölgelere"
       ],
       [
-        "certainly",
-        "kesinlikle"
+        "main sights",
+        "başlıca turistik yerler"
       ],
       [
-        "underground",
-        "metro"
+        "covers",
+        "kapsar"
       ],
       [
-        "valid",
-        "geçerli"
+        "travel zones",
+        "ulaşım bölgeleri"
       ],
       [
-        "go downstairs",
-        "alt kata inmek"
+        "a limit",
+        "bir sınır"
       ],
       [
-        "journey",
-        "yolculuk"
+        "as many ... as",
+        "... kadar"
+      ],
+      [
+        "becomes valid",
+        "geçerli hâle gelir"
+      ],
+      [
+        "date you select",
+        "seçtiğiniz tarih"
+      ],
+      [
+        "yellow reader",
+        "sarı kart okuyucu"
+      ],
+      [
+        "platforms",
+        "peronlar"
+      ],
+      [
+        "gate",
+        "turnike"
+      ],
+      [
+        "member of staff",
+        "görevli personel"
       ]
     ],
     "questions": [
       {
-        "q": "Which travel zones does the passenger need?",
+        "q": "What type of ticket does the passenger want?",
         "a": [
-          "Zones one and two",
-          "Zones three and four",
-          "All zones"
-        ],
-        "c": 0,
-        "why": "Bilet görevlisi merkezdeki ziyaretler için birinci ve ikinci bölgelerin yeterli olduğunu söylüyor."
-      },
-      {
-        "q": "Where can the day card be used?",
-        "a": [
-          "Only on buses",
-          "On buses and the Underground",
-          "Only on trains"
-        ],
-        "c": 1,
-        "why": "Kart hem otobüste hem metroda geçerli."
-      },
-      {
-        "q": "What should the passenger do when leaving?",
-        "a": [
-          "Buy another ticket",
-          "Touch out on the reader",
-          "Show a passport"
-        ],
-        "c": 1,
-        "why": "Çıkışta kartı tekrar okuyucuya dokundurması gerekiyor."
-      },
-      {
-        "q": "What kind of ticket does the passenger ask for?",
-        "a": [
-          "A day travel card",
+          "A day travel pass",
           "A single bus ticket",
-          "A weekly train pass"
+          "A weekly train ticket"
         ],
         "c": 0,
         "why": "Yolcu günlük ulaşım kartı istiyor."
       },
       {
-        "q": "Which area is the passenger staying in?",
+        "q": "Where will the passenger mostly travel?",
         "a": [
-          "Central London",
-          "North London",
-          "Outside London"
+          "In the city centre",
+          "In the countryside",
+          "Between different cities"
         ],
         "c": 0,
-        "why": "Yolcu Londra merkezinde kaldığını söylüyor."
+        "why": "Çoğunlukla şehir merkezinde seyahat edecek."
       },
       {
-        "q": "Which zones are enough for the passenger?",
-        "a": [
-          "Zones one and two",
-          "Zones two and three",
-          "All zones"
-        ],
-        "c": 0,
-        "why": "Görevli birinci ve ikinci bölgelerin yeterli olacağını söylüyor."
-      },
-      {
-        "q": "How much does the ticket cost?",
-        "a": [
-          "Fifteen pounds",
-          "Ten pounds",
-          "Twenty pounds"
-        ],
-        "c": 0,
-        "why": "Günlük kartın ücreti on beş pound."
-      },
-      {
-        "q": "Which transport can the card be used on?",
+        "q": "Which transport can the pass be used on?",
         "a": [
           "Buses and the Underground",
           "Taxis and trains",
-          "Only the Underground"
+          "Only buses"
         ],
         "c": 0,
-        "why": "Kart otobüslerde ve metroda geçerli."
+        "why": "Kart otobüslerde ve metroda kullanılabiliyor."
       },
       {
-        "q": "How many journeys can the passenger make that day?",
+        "q": "Is there a limit to the number of journeys?",
         "a": [
-          "As many as they like",
-          "Only two",
-          "Only five"
+          "No, not during the valid day",
+          "Yes, only two",
+          "Yes, only five"
         ],
         "c": 0,
-        "why": "Kartla o gün istenildiği kadar yolculuk yapılabiliyor."
+        "why": "Görevli kartın geçerli olduğu gün içinde yolculuk sayısı sınırı olmadığını söylüyor."
       },
       {
-        "q": "What should the passenger do when entering?",
+        "q": "When does the pass become valid?",
         "a": [
-          "Touch in on the yellow reader",
-          "Show the card to the driver",
+          "On the date selected by the passenger",
+          "As soon as it is printed",
+          "The following week"
+        ],
+        "c": 0,
+        "why": "Kart yolcunun seçtiği tarihte geçerli oluyor."
+      },
+      {
+        "q": "What should the passenger check before paying?",
+        "a": [
+          "The selected date",
+          "The colour of the card",
+          "The weather forecast"
+        ],
+        "c": 0,
+        "why": "Ödeme öncesinde seçilen tarihi kontrol etmesi isteniyor."
+      },
+      {
+        "q": "What should the passenger do when entering the station?",
+        "a": [
+          "Touch the card on the yellow reader",
+          "Show a passport to the driver",
           "Buy another ticket"
         ],
         "c": 0,
-        "why": "Girişte sarı okuyucuya kartı dokundurması gerekiyor."
+        "why": "Girişte kartı sarı okuyucuya dokundurmalı."
+      },
+      {
+        "q": "What should the passenger do when leaving?",
+        "a": [
+          "Touch the card again",
+          "Leave it at the gate",
+          "Give it to a member of staff"
+        ],
+        "c": 0,
+        "why": "Çıkışta da kartı okuyucuya dokundurmalı."
+      },
+      {
+        "q": "Where should the passenger follow the signs to?",
+        "a": [
+          "The Underground platforms",
+          "The taxi rank",
+          "The bus garage"
+        ],
+        "c": 0,
+        "why": "Tabelalar metro peronlarına yönlendiriyor."
+      },
+      {
+        "q": "Who can help if the gate still does not work?",
+        "a": [
+          "A member of staff",
+          "Another passenger's child",
+          "The bus driver"
+        ],
+        "c": 0,
+        "why": "Turnike hâlâ çalışmazsa bir görevliyle konuşmalı."
       }
     ],
     "prompt": "Bir şehirde toplu taşıma bileti alırken soracağın iki soruyu İngilizce yaz."
