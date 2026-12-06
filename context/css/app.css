@@ -19,3 +19,68 @@ main{max-width:620px;margin:0 auto;width:100%}
 #storyQuestions .feedback{min-height:0;margin:7px 0 0;font-size:13px;line-height:1.5}
 #storyCheck{width:100%;min-height:44px;font-weight:800}
 @media(max-width:370px){.story-brand strong{font-size:18px}.story-level-badge{min-width:54px;min-height:36px;padding:6px 11px;font-size:13px}#readTitle{font-size:20px}}
+
+
+/* Lingua ortak görsel standardı: marka başlığı, seviye rozeti ve temel renkler. */
+body{
+  background:radial-gradient(circle at top,#202a42,#10131b 58%);
+  color:#f5f7ff;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:15px;
+}
+main{max-width:620px;width:100%;margin-left:auto;margin-right:auto}
+.head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  min-height:48px;
+}
+.head .home-nav,
+.head>div:first-child{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  gap:2px;
+  min-width:0;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:inherit;
+  text-align:left;
+}
+.head .home-nav strong,
+.head>div:first-child>strong{
+  color:#f5f7ff;
+  font-size:20px;
+  font-weight:800;
+  line-height:1.2;
+  letter-spacing:.06em;
+}
+.head .home-nav .muted,
+.head>div:first-child .muted{
+  display:block;
+  color:#aab5cc;
+  font-size:13px;
+  line-height:1.3;
+}
+.head .location-badge,
+.head>span.muted{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  min-width:58px;
+  min-height:38px;
+  box-sizing:border-box;
+  padding:7px 13px;
+  border:1px solid #8FA9D3;
+  border-radius:13px;
+  background:linear-gradient(145deg,#344C70,#243752);
+  color:#F5F8FF;
+  font-size:14px;
+  font-weight:900;
+  letter-spacing:.35px;
+  box-shadow:0 0 0 2px rgba(143,169,211,.12),0 3px 10px rgba(0,0,0,.18);
+}
