@@ -149,8 +149,8 @@ A model-assisted semantic review has been conducted across the four source colle
 - Corpus-frequency ranking is not claimed. BNC2014 remains a usage reference, but an exact frequency-ranked deck requires checking the actual frequency lists and dispersion data item by item.
 
 
-### App runtime deck totals
-After cross-deck duplicate handling, the three visible decks contain 1,532 word/verb cards, 1,264 full-sentence cards and 355 expression/pattern cards. Eight standalone conjunction words, 24 verb-pattern duplicates and two exact sentence fronts are excluded from the other decks. The expression deck has eight categories, each with at least 20 cards.
+### App runtime deck totals — refreshed 6 December 2026
+The current LEXIS interface contains six separate decks: 1,769 word/verb cards, 35 pronoun cards, 49 sentence-building structure cards, 630 tense cards (50 in 12 groups and 30 in Past Perfect Continuous), 474 daily expression cards and 721 complete non-tense sentence cards. The 52 source structure records include three fronts already represented in the expression deck; those are excluded from the structure deck. The 1,260-record CONTEXT_VOCABULARY bank is reserved for Context: its entries contain a front and Turkish gloss but no example sentence or example translation, so they are deliberately not imported into LEXIS until they are fully authored. The word display-order array contains exactly 1,769 unique entries and covers every card in the runtime word/verb deck.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
