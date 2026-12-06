@@ -249,6 +249,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 
 <footer class="foot">PATHWAY · Özgün ders içeriği · CEFR hedefleriyle uyumlu tasarım</footer>
 </main>
+<script src="../shared-language-data.js?v=1"></script>
 <script>
 const lessons=[
 {id:"a1-01",level:"A1",title:"Present Simple: günlük rutinler",category:"grammar",minutes:25,goal:"Günlük alışkanlıklarını, rutinlerini ve genel gerçekleri doğru özne-fiil uyumuyla anlatabilmek.",topics:["I / you / we / they ve he / she / it","Olumlu cümlede -s / -es","Olumsuz ve soru cümlelerinde do / does"],explain:"Present Simple; alışkanlıkları, tekrar eden işleri ve genel gerçekleri anlatır. I, you, we, they ile fiilin yalın hâli kullanılır. He, she, it ile olumlu cümlede fiile genellikle -s veya -es eklenir. Olumsuz ve soru cümlelerinde does kullanıldığında ana fiil yalın hâle döner.",examples:[["I usually have breakfast at seven.","Genellikle saat yedide kahvaltı yaparım."],["My brother works in a hotel.","Erkek kardeşim bir otelde çalışıyor."],["She doesn't drive to work.","İşe arabayla gitmez."],["What time do you start work?","İşe saat kaçta başlarsın?"]],formula:"I / You / We / They + V1  ·  He / She / It + V-s  ·  Do / Does + subject + V1?",quiz:[{q:"My sister ___ English every evening.",opts:["study","studies","studying"],a:1,why:"My sister = she. Olumlu Present Simple cümlesinde fiile -ies gelir: studies."},{q:"___ your parents live in Ankara?",opts:["Do","Does","Are"],a:0,why:"Your parents çoğul özne olduğu için soru yardımcı fiili do kullanılır."},{q:"He doesn't ___ coffee.",opts:["drinks","drink","drinking"],a:1,why:"Doesn't sonrasında ana fiil yalın hâlde kullanılır: drink."}]},
@@ -1082,8 +1083,10 @@ function openLesson(id){
   ? '<section class="model-dialogues"><h3>Örnek diyaloglar</h3><p class="phrase-intro">Önce rolleri sırayla sesli oku. İkinci turda Türkçe satırları kapatıp konuşmayı kendin tamamla.</p>'+dialogues.map(d=>'<div class="model-dialogue"><h4>'+d.title+'</h4>'+d.turns.map(t=>'<div class="dialogue-turn"><div class="phrase-en">'+t[0]+' <button type="button" class="speak-button" data-speak="'+t[0].replace(/"/g,'&quot;')+'" aria-label="Diyaloğu dinle">▶ Dinle</button></div><div class="phrase-tr">'+t[1]+'</div></div>').join("")+'</div>').join("")+'</section>'
   : "";
 
- const phraseBankHtml=phraseBank.length
-  ? '<section class="phrase-bank"><h3>Gerçek konuşmada kullanacağın kalıplar</h3><p class="phrase-intro">Tek tek kelime ezberlemek yerine bu ifadeleri bir bütün olarak öğren. Önce İngilizcesini sesli söyle, sonra Türkçesini kontrol et.</p>'+phraseBank.map((p,i)=>'<article class="phrase-item"><div class="phrase-en">'+(i+1)+'. '+p[0]+' <button type="button" class="speak-button" data-speak="'+p[0].replace(/"/g,'&quot;')+'" aria-label="İngilizce ifadeyi dinle">▶ Dinle</button></div><div class="phrase-tr">'+p[1]+'</div><div class="phrase-context">'+p[2]+'</div></article>').join("")+'</section>'
+ function getPathwayPhraseMeaning(phrase,fallback){const entry=window.LEXIS_SHARED_DB&&window.LEXIS_SHARED_DB.getVocabulary(phrase);return entry&&entry.meaning?entry.meaning:fallback;}
+
+const phraseBankHtml=phraseBank.length
+  ? '<section class="phrase-bank"><h3>Gerçek konuşmada kullanacağın kalıplar</h3><p class="phrase-intro">Tek tek kelime ezberlemek yerine bu ifadeleri bir bütün olarak öğren. Önce İngilizcesini sesli söyle, sonra Türkçesini kontrol et.</p>'+phraseBank.map((p,i)=>'<article class="phrase-item"><div class="phrase-en">'+(i+1)+'. '+p[0]+' <button type="button" class="speak-button" data-speak="'+p[0].replace(/"/g,'&quot;')+'" aria-label="İngilizce ifadeyi dinle">▶ Dinle</button></div><div class="phrase-tr">'+getPathwayPhraseMeaning(p[0],p[1])+'</div><div class="phrase-context">'+p[2]+'</div></article>').join("")+'</section>'
   : "";
 
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
