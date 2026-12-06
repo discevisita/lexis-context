@@ -14,9 +14,7 @@ window.A2_STORIES = [
       "wrong way",
       "driver",
       "get off",
-      "next stop",
-      "take bus 18",
-      "twenty minutes later"
+      "next stop"
     ],
     "focus": "A2 · Simple Past · transport and asking for help",
     "questions": [
@@ -138,9 +136,7 @@ window.A2_STORIES = [
       "box of cakes",
       "welcome",
       "board game",
-      "play together",
-      "laugh",
-      "visit again"
+      "play together"
     ],
     "focus": "A2 · Simple Past · invitations and friendship",
     "questions": [
@@ -262,9 +258,7 @@ window.A2_STORIES = [
       "hall",
       "window",
       "harbour",
-      "piano",
-      "music",
-      "favourite song"
+      "piano"
     ],
     "focus": "A2 · Simple Past · hotel and memories",
     "questions": [
@@ -386,9 +380,7 @@ window.A2_STORIES = [
       "feel ill",
       "manager",
       "pharmacy",
-      "pharmacist",
-      "medicine",
-      "rest"
+      "pharmacist"
     ],
     "focus": "A2 · Simple Past · common health problems",
     "questions": [
@@ -510,9 +502,7 @@ window.A2_STORIES = [
       "button",
       "pocket",
       "paper",
-      "address",
-      "by mistake",
-      "give back"
+      "address"
     ],
     "focus": "A2 · Simple Past · clothes and simple discoveries",
     "questions": [
@@ -634,9 +624,7 @@ window.A2_STORIES = [
       "phone",
       "bank card",
       "ticket machine",
-      "cleaner",
-      "coins",
-      "thank"
+      "cleaner"
     ],
     "focus": "A2 · Simple Past · transport and kindness",
     "questions": [
@@ -758,9 +746,7 @@ window.A2_STORIES = [
       "carry",
       "upstairs",
       "from Spain",
-      "English class",
-      "library",
-      "thank"
+      "English class"
     ],
     "focus": "A2 · Simple Past · neighbours and offering help",
     "questions": [
@@ -882,9 +868,7 @@ window.A2_STORIES = [
       "cooker",
       "soup",
       "Sunday",
-      "carrots",
-      "small pieces",
-      "together"
+      "carrots"
     ],
     "focus": "A2 · Simple Past · family and food",
     "questions": [
@@ -1006,9 +990,7 @@ window.A2_STORIES = [
       "ask the way",
       "map",
       "street",
-      "bookshop",
-      "garden",
-      "pocket"
+      "bookshop"
     ],
     "focus": "A2 · Simple Past · asking for directions",
     "questions": [
@@ -1130,9 +1112,7 @@ window.A2_STORIES = [
       "fruit",
       "drinks",
       "rain",
-      "come to my house",
-      "play games",
-      "good day"
+      "come to my house"
     ],
     "focus": "A2 · Simple Past · plans and weather",
     "questions": [
@@ -1254,9 +1234,7 @@ window.A2_STORIES = [
       "curtains",
       "soft knock",
       "nervous",
-      "collect a box of letters",
-      "explained",
-      "late husband"
+      "collect a box of letters"
     ],
     "focus": "Simple Past · home and family",
     "questions": [
@@ -1378,9 +1356,7 @@ window.A2_STORIES = [
       "take the wallet there",
       "looked frightened",
       "explained",
-      "missing the wallet",
-      "as if",
-      "priceless"
+      "missing the wallet"
     ],
     "focus": "Simple Past · lost and found",
     "questions": [
@@ -1501,9 +1477,7 @@ window.A2_STORIES = [
       "envelope",
       "smiled sadly",
       "explained",
-      "far away",
-      "suggested helping",
-      "video call"
+      "far away"
     ],
     "focus": "Simple Past · offering help",
     "questions": [
@@ -1625,9 +1599,7 @@ window.A2_STORIES = [
       "followed the recipe",
       "recipe",
       "carefully",
-      "completely",
-      "disappointed",
-      "describe every step"
+      "completely"
     ],
     "focus": "Simple Past · food and instructions",
     "questions": [
@@ -1749,9 +1721,7 @@ window.A2_STORIES = [
       "noticed",
       "written on the handle",
       "lunch break",
-      "recognised it",
-      "immediately",
-      "returned to work"
+      "recognised it"
     ],
     "focus": "Simple Past · lost property",
     "questions": [
@@ -1873,9 +1843,7 @@ window.A2_STORIES = [
       "promised",
       "almost full",
       "brick wall",
-      "disappointed",
-      "carefully",
-      "checked the booking again"
+      "disappointed"
     ],
     "focus": "Simple Past · hotel requests",
     "questions": [
@@ -1997,9 +1965,7 @@ window.A2_STORIES = [
       "took a breath",
       "conversation",
       "lasted less than",
-      "discovered",
-      "speaking did not need to be perfect",
-      "useful"
+      "discovered"
     ],
     "focus": "Simple Past · asking about prices",
     "questions": [
@@ -2121,9 +2087,7 @@ window.A2_STORIES = [
       "removed",
       "weeds",
       "pile",
-      "seeds",
-      "wooden benches",
-      "forgotten"
+      "seeds"
     ],
     "focus": "Simple Past · neighbours and community",
     "questions": [
@@ -2245,9 +2209,7 @@ window.A2_STORIES = [
       "collected the cake",
       "with great care",
       "looked embarrassed",
-      "copied the name",
-      "offered a new cake",
-      "in the end"
+      "copied the name"
     ],
     "focus": "Simple Past · mistakes and solutions",
     "questions": [
@@ -2369,9 +2331,7 @@ window.A2_STORIES = [
       "path",
       "realised",
       "wrong turn",
-      "rather than",
-      "guessing",
-      "marked trail"
+      "rather than"
     ],
     "focus": "Simple Past · directions and safety",
     "questions": [
@@ -2493,12 +2453,7 @@ window.A2_STORIES = [
       "noticed",
       "knocked on his door",
       "thick",
-      "perfectly fine",
-      "invited",
-      "repaired the problem",
-      "refused",
-      "fresh",
-      "changed his mind"
+      "perfectly fine"
     ],
     "focus": "Simple Past · although / while · nazik davet",
     "questions": [
@@ -2620,13 +2575,7 @@ window.A2_STORIES = [
       "searched",
       "latest version",
       "disappeared",
-      "panic rising",
-      "colleague",
-      "previous",
-      "in his inbox",
-      "downloaded",
-      "shaking",
-      "went smoothly"
+      "panic rising"
     ],
     "focus": "Past Perfect · Simple Past · problem çözme",
     "questions": [
@@ -2748,10 +2697,7 @@ window.A2_STORIES = [
       "ride it to school",
       "even in winter",
       "disliked cycling",
-      "looked through",
-      "more photographs",
-      "discovered",
-      "could hold"
+      "looked through"
     ],
     "focus": "Used to · Past Continuous · geçmiş alışkanlıklar",
     "questions": [
@@ -2873,12 +2819,7 @@ window.A2_STORIES = [
       "in a hurry",
       "considered keeping it",
       "carefully",
-      "elderly customer",
-      "earlier",
-      "returned the extra coins",
-      "with relief",
-      "made a mistake",
-      "feeling lighter"
+      "elderly customer"
     ],
     "focus": "Simple Past · although · ahlaki seçim",
     "questions": [
@@ -3000,13 +2941,7 @@ window.A2_STORIES = [
       "imagined",
       "breakfast rush",
       "mixed up two orders",
-      "nearly dropped",
-      "noticed",
-      "organise the tickets",
-      "take over",
-      "stayed nearby",
-      "more confidently",
-      "had not given up"
+      "nearly dropped"
     ],
     "focus": "Past Simple · Past Continuous · phrasal verb: give up",
     "questions": [
@@ -3130,9 +3065,7 @@ window.A2_STORIES = [
       "booking confirmation",
       "travelling alone",
       "enough money",
-      "credit card",
-      "cash",
-      "Enjoy your visit"
+      "credit card"
     ],
     "questions": [
       {
@@ -3254,11 +3187,7 @@ window.A2_STORIES = [
       "grilled fish",
       "vegetables",
       "That sounds good",
-      "spicy",
-      "start with",
-      "soup",
-      "main course",
-      "when we're finished"
+      "spicy"
     ],
     "questions": [
       {
@@ -3380,10 +3309,7 @@ window.A2_STORIES = [
       "included",
       "served",
       "check-out",
-      "available",
-      "password",
-      "around the corner",
-      "on your left"
+      "available"
     ],
     "questions": [
       {
@@ -3505,8 +3431,7 @@ window.A2_STORIES = [
       "traffic lights",
       "opposite",
       "library",
-      "beside",
-      "main entrance"
+      "beside"
     ],
     "questions": [
       {
@@ -3628,11 +3553,7 @@ window.A2_STORIES = [
       "underground",
       "valid",
       "both",
-      "as many times as you like",
-      "touch",
-      "yellow reader",
-      "reader",
-      "touch in"
+      "as many times as you like"
     ],
     "questions": [
       {
