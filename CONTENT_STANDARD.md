@@ -1,43 +1,33 @@
-# Content Standard — British Everyday English
+# Content Standard — Natural Everyday English
 
 ## Purpose
 
-Build the learning content around two complementary needs:
+Build the learning content around **contemporary, widely understood everyday English** rather than a regional-only or American-only course. Prioritise the language an ordinary English speaker is likely to use in conversation, travel, work and daily life.
 
-1. **Everyday British English:** words, short expressions, discourse markers, common verb patterns and collocations that occur naturally in ordinary conversation in the UK.
-2. **English needed by a Turkish visitor to the UK:** airport and border control, transport, hotels, restaurants, cafés, shopping, directions, sightseeing, bookings, payments, complaints and asking for help.
+Use a broadly shared international core first. Where common usage differs by region (for example, *flat/apartment*, *lift/elevator*, *holiday/vacation* or spelling variants), label the difference briefly instead of presenting one variety as the only correct English.
 
-The first learning app has four primary sections in this order: Kelimeler, Kalıp Pratiği, Zamanlar, En Çok Kullanılan Cümleler. Kalıp Pratiği combines standalone expressions with reusable sentence-building structures, distinguished by category filters. Reading belongs to the separate second app.
+The target is natural communication: a grammatically correct sentence is not automatically a good teaching example if a fluent speaker would rarely say it in that situation.
 
 ## Evidence base
 
-### Primary: contemporary spoken British English
+Use more than one source when evaluating frequency and naturalness:
 
-Use the Spoken British National Corpus 2014 (Spoken BNC2014) as the primary frequency and usage reference. It contains approximately 11.5 million words of transcribed informal conversations from 1,251 conversations and 672 speakers across the UK, recorded between 2012 and 2016. It is a much better reference for ordinary spoken British English than a list based only on written texts.
+- Spoken BNC2014 as a substantial reference for informal spoken English in the UK.
+- Contemporary American English corpus resources (such as COCA) as a comparison source for US usage.
+- Reliable learner dictionaries and usage references to verify meaning, register, grammar patterns and regional labels.
 
-- Lancaster University / BNC2014: https://corpora.lancs.ac.uk/bnc2014/
-- Lancaster University's CASS overview: https://cass.lancs.ac.uk/cass-projects/spoken-bnc2014/
+No single corpus represents every English speaker. Compare frequency and dispersion across sources where possible, and prioritise expressions that are common across contexts and speakers. Do not invent exact corpus ranks or describe a hand-curated list as an exact “top 1,000” unless the underlying ranked data has been checked.
 
-### Secondary: frequency, dispersion and multi-word expressions
+## Selection principles
 
-Use the Lancaster LancsLex resources and the *Frequency Dictionary of British English* (2024) to check core vocabulary, frequency and dispersion. Use the *Frequency Dictionary of Multi-Word Expressions in British English* (2026) to check common chunks, collocations and multi-word patterns.
+Assess each candidate on:
+- Frequency in contemporary spoken English.
+- Dispersion across speakers, conversations and topics.
+- Practical value in ordinary communication.
+- Clarity of meaning, grammar pattern and register.
+- Usefulness to a Turkish learner in everyday situations.
 
-- LancsLex: https://lancslex.lancaster.ac.uk/
-
-The downloadable LancsLex wordlists are marked CC BY-NC-ND. Treat them as research benchmarks; do not copy or adapt the lists wholesale into the app. App examples and Turkish explanations must be independently authored.
-
-## How to select content
-
-A literal list of “the words one British person says in one average day” does not exist: daily vocabulary changes with the speaker, setting, job, age and topic. The defensible target is a **representative spoken core**, checked against a real British conversation corpus and supplemented with the situations a UK visitor is likely to encounter.
-
-For editorial prioritisation, assess each candidate on:
-
-- Frequency in informal spoken British English.
-- Dispersion: whether it appears across many speakers and conversations, rather than in one narrow topic.
-- Practical value in ordinary conversation.
-- Value to a Turkish learner: useful meanings, common patterns and likely communication needs.
-
-Do not invent exact corpus ranks or describe a hand-curated list as the exact “top 1,000” unless the underlying ranked source data has been checked.
+Keep region-specific vocabulary when it is genuinely useful, but label it as regional and provide a broadly understood alternative where appropriate. Do not make the whole curriculum follow one national variety.
 
 ## Content architecture
 
@@ -47,7 +37,7 @@ Do not invent exact corpus ranks or describe a hand-curated list as the exact �
 - Put multi-word expressions such as **instead of**, **according to** and **in case** in the daily-expression section, not among single-word entries.
 - Include important senses, common grammatical patterns and prepositions where they change meaning.
 - Distinguish meanings that Turkish learners often confuse.
-- Use British spelling consistently where there is a UK/US difference (for example, *colour, favourite, organised*).
+- Use regional spelling consistently where there is a UK/US difference (for example, *colour, favourite, organised*).
 - Keep examples complete, idiomatic and plausible in everyday speech.
 
 ### Verb and phrasal-verb cards
@@ -60,7 +50,7 @@ Do not invent exact corpus ranks or describe a hand-curated list as the exact �
 ### Sentence-building patterns inside Kalıp Pratiği
 
 - Teach reusable sentence-building patterns alongside standalone expressions, but keep them identifiable under the **Cümle Kurma Yapıları** category filter.
-- Each card includes the pattern, a precise Turkish explanation, one natural British-English example, a faithful Turkish translation, CEFR level and category.
+- Each card includes the pattern, a precise Turkish explanation, one natural regional English example, a faithful Turkish translation, CEFR level and category.
 - Avoid exact duplicate fronts; where a pattern already exists as a standalone expression, keep one card only.
 
 ### Tense cards
@@ -79,7 +69,7 @@ Do not invent exact corpus ranks or describe a hand-curated list as the exact �
 - Keep standalone conjunctions, discourse markers, fixed expressions, polite chunks and reusable travel patterns in the separate expression deck.
 - Use eight filters: conversation and everyday communication; requests and politeness; understanding and communication; opinions and reactions; plans and time; travel and everyday needs; conjunctions and linking structures; fixed expressions and prepositional patterns.
 - Every expression card must include a Turkish meaning, a natural example sentence and a faithful Turkish translation.
-- Prioritise contemporary British usage and label formal or less conversational connectors clearly in the meaning note.
+- Prioritise contemporary regional usage and label formal or less conversational connectors clearly in the meaning note.
 - Do not duplicate expression fronts in the word/verb or full-sentence decks.
 
 ## Translation standard for Turkish
@@ -102,7 +92,7 @@ For every content release:
 1. Check that every card has a front, Turkish meaning, natural English example and faithful Turkish translation.
 2. Check for duplicate fronts and repeated examples.
 3. Check that multi-word expressions are in the correct section.
-4. Check British spelling and natural UK usage.
+4. Check regional spelling and natural UK usage.
 5. Check all 13 tense groups for correct auxiliaries, word order, objects and time references.
 6. Check that all records are reachable through the existing filters and search.
 7. Run a JavaScript syntax check and verify the published cache version.
@@ -123,7 +113,7 @@ For every content release:
 
 ## Pronunciation and accent setting
 
-The card audio is fixed to British English (`en-GB`) to match the app's UK-learning focus. There is no accent selector. Actual voice quality and available voice names depend on the voices installed and exposed by the learner's browser or iOS device. The app requests the British locale, but cannot guarantee that every device provides the same native voice.
+The card audio is fixed to regional English (`en-GB`) to match the app's general-English learning focus. There is no accent selector. Actual voice quality and available voice names depend on the voices installed and exposed by the learner's browser or iOS device. The app requests the regional locale, but cannot guarantee that every device provides the same native voice.
 
 
 ## Semantic review log — 5 December 2026
@@ -131,7 +121,7 @@ The card audio is fixed to British English (`en-GB`) to match the app's UK-learn
 A model-assisted semantic review has been conducted across the four source collections (words, verbs/patterns, sentences and expressions). This is separate from structural validation and does not amount to certification by a professional human translator or a UK native-speaker panel.
 
 ### Scope reviewed
-- 1,131 word cards: meanings, example fit, common multiple senses, register and selected British/US distinctions.
+- 1,131 word cards: meanings, example fit, common multiple senses, register and selected regional/US distinctions.
 - 546 verb and multi-word pattern cards: pattern meaning, required prepositions/particles, gerund/infinitive complements, example fit and Turkish equivalents.
 - 1,266 sentence cards: English/Turkish alignment, including person, tense/aspect, negation, modality, time references and omitted/added details.
 - 355 expression cards: the original 321 plus 34 additional examples, with naturalness, politeness, register and travel-context fit reviewed during the restructuring.
@@ -142,7 +132,7 @@ A model-assisted semantic review has been conducted across the four source colle
 - Corrected future-perfect subordinate clauses and future-perfect-continuous duration references.
 - Fixed a range of mistranslations, missing or added referents, awkward Turkish phrasing and ambiguous pronoun references.
 - Improved polysemous-word notes and examples for items including get, take, make, just, since, as, like, while, over, through, by, miss, book, charge, bill, coach, mind and others.
-- Added British-English distinctions: practise (verb) / practice (noun), programme (broadcast) / program (computing), flat / apartment, autumn / fall, city centre / downtown, motorway / highway, shopping centre / mall, queue, pushchair, bill and service charge.
+- Added regional English distinctions: practise (verb) / practice (noun), programme (broadcast) / program (computing), flat / apartment, autumn / fall, city centre / downtown, motorway / highway, shopping centre / mall, queue, pushchair, bill and service charge.
 - Corrected the UK travel phrase for a visa so it does not assume a physical visa sticker, and added “I have a UK eVisa.”
 - Removed one duplicate get along with pattern and corrected additional verb-pattern translations.
 - Classified **be supposed to** as a grammar structure rather than a basic lexical verb.
@@ -174,9 +164,9 @@ Added seven practical A2 cards covering the purpose of the visit, length of stay
 - Follow-up bilingual edit: clarified the Turkish instruction for asking where to get off, made the lost-contact-number response more natural, and replaced the repetitive “Here's your coffee. Here you are.” example with a natural handover exchange.
 
 
-### British everyday vocabulary expansion — 5 December 2026
+### regional everyday vocabulary expansion — 5 December 2026
 
-Added 22 high-utility words and expressions to the word collection: mate, cheers, queue, loo, lift, flat, rubbish, brilliant, knackered, fancy, takeaway, chemist's, postcode, petrol, motorway, roundabout, lovely, anyway, maybe, stuff, pretty and properly. Entries include UK-specific usage/register notes where relevant and original English examples with Turkish translations. This is a practical British-English supplement, not a claim that these items occupy exact corpus frequency ranks.
+Added 22 high-utility words and expressions to the word collection: mate, cheers, queue, loo, lift, flat, rubbish, brilliant, knackered, fancy, takeaway, chemist's, postcode, petrol, motorway, roundabout, lovely, anyway, maybe, stuff, pretty and properly. Entries include UK-specific usage/register notes where relevant and original English examples with Turkish translations. This is a practical regional English supplement, not a claim that these items occupy exact corpus frequency ranks.
 
 
 ### Three-deck restructuring — 5 December 2026
@@ -197,7 +187,7 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 - Ordered tabs: 1. Kelimeler; 2. Kalıp Pratiği; 3. Zamanlar; 4. En Çok Kullanılan Cümleler.
 - Kalıp Pratiği combines 355 standalone expressions with 49 non-duplicate sentence-building patterns. The latter are grouped under the **Cümle Kurma Yapıları** filter; total 404 cards.
 - The 52 source structure records contain three exact fronts already present in the expression deck; those duplicates are excluded.
-- The first app retains the dark theme, 24 px front English text, 310 px card height, horizontal 3D flip, swipe navigation, previous/next controls, counters, learned counts, progress bar and British English speech.
+- The first app retains the dark theme, 24 px front English text, 310 px card height, horizontal 3D flip, swipe navigation, previous/next controls, counters, learned counts, progress bar and regional English speech.
 - Existing structure progress is mapped into the combined Kalıp Pratiği section by matching card fronts. Older word, phrase and sentence progress remains supported.
 - JavaScript syntax check passed; all referenced DOM IDs exist; service-worker cache is v98. Public iPhone runtime verification remains outstanding.
 
@@ -243,19 +233,19 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 
 - Added 100 previously absent single-word cards to the spoken vocabulary supplement. Selection was informed by the SUBTLEX-UK subtitle-frequency dataset, which contains 160,022 word types and provides frequency (Zipf), contextual-diversity (CD) and dominant part-of-speech information.
 - Candidates were sorted by subtitle frequency and contextual diversity, reduced to useful lexical headwords, checked against the app's existing word, verb, sentence and spoken-supplement fronts, and selected from the high-frequency portion. This is a curated selection from the ranked source, not a claim that the 100 items are the corpus's literal top 100 words.
-- The new cards include natural examples and Turkish explanations/translations. British forms include **mum**, **centre** and **football**. Category labels were checked against the app's existing word filters; the pronoun **nobody** is assigned to the existing “other” filter so it remains visible.
-- Source dataset: SUBTLEX-UK, based on British television subtitles; van Heuven, W. J. B., Mandera, P., Keuleers, E. & Brysbaert, M. (2014), *A new and improved word frequency database for British English*, Quarterly Journal of Experimental Psychology, 67(6), 1176–1190. Dataset details and availability: https://journals.sagepub.com/doi/10.1080/17470218.2013.850521 and https://shiny.psychology.nottingham.ac.uk/lpzwjv/SUBTLEX-UK/.
-- Broader spoken-British-English reference: Spoken BNC2014, an 11.5-million-word corpus of informal UK conversations: https://corpora.lancs.ac.uk/bnc2014/.
+- The new cards include natural examples and Turkish explanations/translations. regional forms include **mum**, **centre** and **football**. Category labels were checked against the app's existing word filters; the pronoun **nobody** is assigned to the existing “other” filter so it remains visible.
+- Source dataset: SUBTLEX-UK, based on regional television subtitles; van Heuven, W. J. B., Mandera, P., Keuleers, E. & Brysbaert, M. (2014), *A new and improved word frequency database for regional English*, Quarterly Journal of Experimental Psychology, 67(6), 1176–1190. Dataset details and availability: https://journals.sagepub.com/doi/10.1080/17470218.2013.850521 and https://shiny.psychology.nottingham.ac.uk/lpzwjv/SUBTLEX-UK/.
+- Broader spoken-regional English reference: Spoken BNC2014, an 11.5-million-word corpus of informal UK conversations: https://corpora.lancs.ac.uk/bnc2014/.
 - Structural QA: 100 records, 100 unique fronts, zero overlap with existing fronts, and no missing front/meaning/example/translation/category fields. Data script reference refreshed to v106; service-worker cache refreshed to v115. Live iPhone/browser interaction remains to be tested.
 - The subtitle list is a frequency signal, not a guarantee that every word is equally useful in every film genre or conversation. Examples and Turkish explanations are independently authored; the source frequency table is not copied into the app.
 
 ## Word-deck display ordering
 
 - The complete word deck must always have a display-order entry for every unique card front. Never use a short hand-curated priority list as if it ranked the full deck.
-- Single-word cards are ordered using the British SUBTLEX-UK subtitle frequency data: higher LogFreq(Zipf) first, then higher contextual diversity (CD), then the source rank for deterministic tie-breaking.
+- Single-word cards are ordered using the regional SUBTLEX-UK subtitle frequency data: higher LogFreq(Zipf) first, then higher contextual diversity (CD), then the source rank for deterministic tie-breaking.
 - Multi-word verb and pattern cards are ordered by the frequency of their leading lexical verb because SUBTLEX-UK's word-form table does not provide phrase frequency. This is a proxy, not an exact phrase-frequency rank; use a dedicated multi-word corpus if exact phrase ranking is later required.
 - Every release must verify that the order array has the same number of entries as the unique word-deck fronts, contains no duplicates, and covers every card. The first unfiltered card must show 1 / total, never a position inherited from the length of an incomplete priority list.
-- Source used for the current full-deck ordering: van Heuven, W.J.B., Mandera, P., Keuleers, E., & Brysbaert, M. (2014), SUBTLEX-UK, British television subtitle frequency database. Do not present the resulting display order as an exact universal ranking of all spoken British English.
+- Source used for the current full-deck ordering: van Heuven, W.J.B., Mandera, P., Keuleers, E., & Brysbaert, M. (2014), SUBTLEX-UK, regional television subtitle frequency database. Do not present the resulting display order as an exact universal ranking of all spoken regional English.
 
 
 ## CEFR-wide alignment policy
