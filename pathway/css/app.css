@@ -614,3 +614,28 @@ button.module-name-button{cursor:pointer}
 .placement-submit{margin-top:22px}.placement-result{margin-top:16px;padding:14px;border-radius:12px;background:rgba(143,169,211,.12);line-height:1.6}
 .placement-result:empty{display:none}
 @media(max-width:650px){.placement-hub{margin:18px 0;padding:15px}.placement-head{display:block}.placement-count{display:inline-block;margin-top:8px}.placement-option{flex:1 1 100%}}
+
+/* Mobilde ön değerlendirme ana ekranda kısa karttır; sınav ayrı ve kaydırılabilir görünümde açılır. */
+.placement-hub{flex:0 0 auto;min-height:0;max-height:34vh;overflow:hidden;margin:4px 0 0;padding:14px;box-sizing:border-box}
+.placement-intro h2{margin:5px 0 7px;font-size:21px}
+.placement-intro p{margin:0;line-height:1.45;font-size:13px;color:var(--muted)}
+.placement-intro .placement-note{margin:9px 0;padding:9px 11px;font-size:11px;line-height:1.4}
+.placement-start{width:100%;min-height:46px;margin-top:2px}
+.placement-hub.placement-active{display:block!important;flex:1 1 0;min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;margin:0;padding:14px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.placement-test-head{position:sticky;top:-14px;z-index:3;margin:-14px -14px 12px;padding:12px 14px 10px;background:#151e2e;border-bottom:1px solid var(--line)}
+.placement-test-head h2{margin:7px 0 3px;font-size:20px}
+.placement-test-head p{margin:0;font-size:12px;color:var(--muted)}
+.placement-back{border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:#202a40;color:#fff;font-weight:750}
+.placement-questions{padding-bottom:20px}
+.placement-options{display:grid;grid-template-columns:1fr;gap:8px}
+.placement-option{width:100%;min-height:44px;touch-action:manipulation}
+.placement-question{padding:12px 0}
+.placement-question p{font-size:15px;line-height:1.45}
+.placement-submit{width:100%;min-height:48px;margin:20px 0}
+.placement-result{margin-bottom:24px}
+@media(max-width:650px){
+ .placement-hub{max-height:34vh;padding:12px}
+ .placement-hub.placement-active{max-height:none;padding:12px}
+ .placement-test-head{top:-12px;margin:-12px -12px 10px;padding:10px 12px}
+ .placement-intro h2{font-size:19px}
+}

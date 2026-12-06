@@ -39,11 +39,19 @@ const placementItems=[
 const labels={grammar:"Dilbilgisi",vocabulary:"Kelime",reading:"Okuma",listening:"Dinleme",speaking:"Konuşma",writing:"Yazma"};
 function renderPlacementTest(){
  const host=$("placementHub");if(!host)return;
+ host.classList.remove("placement-active");
+ $("courseGrid").style.display="";
+ host.innerHTML='<div class="placement-intro"><div><span class="eyebrow">PATHWAY · ÖN DEĞERLENDİRME</span><h2>Seviye tespit sınavı</h2><p>'+placementItems.length+' soruluk yazılı ön değerlendirme. Soruları yanıtla; her seviyedeki başarıya göre önerilen başlangıç noktanı gösterelim.</p><div class="placement-note">Bu sınav dilbilgisi, kelime ve okuma becerilerini örnekler. Konuşma, gerçek dinleme ve yazma performansı ölçülmediği için sonuç resmî CEFR belgesi veya kesin seviye kararı değildir.</div></div><button type="button" class="btn primary placement-start" data-placement-start>Sınava başla · '+placementItems.length+' soru</button></div>';
+}
+function startPlacementTest(){
+ const host=$("placementHub");if(!host)return;
  const levels=["A1","A2","B1","B2"];
- host.innerHTML='<div class="placement-head"><div><span class="eyebrow">PATHWAY · ÖN DEĞERLENDİRME</span><h2>Seviye tespit sınavı</h2><p>'+placementItems.length+' soruluk yazılı ön değerlendirme. Soruları yanıtla; her seviyedeki başarıya göre önerilen başlangıç noktanı gösterelim.</p></div><span class="placement-count">'+placementItems.length+' soru</span></div>'+
- '<div class="placement-note">Bu sınav dilbilgisi, kelime ve okuma becerilerini örnekler. Konuşma, gerçek dinleme ve yazma performansı ölçülmediği için sonuç resmî CEFR belgesi veya kesin seviye kararı değildir.</div>'+
- levels.map(level=>'<section class="placement-level"><h3>'+level+'</h3>'+placementItems.map((q,i)=>({q,i})).filter(x=>x.q.level===level).map(({q,i})=>'<article class="placement-question" data-placement-question="'+i+'"><p><span class="placement-area">'+q.area+'</span> '+(i+1)+'. '+q.q+'</p>'+(q.text?'<blockquote>'+q.text+'</blockquote>':'')+'<div class="placement-options">'+q.o.map((option,k)=>'<button type="button" class="placement-option" data-placement-q="'+i+'" data-placement-a="'+k+'">'+option+'</button>').join('')+'</div></article>').join('')+'</section>').join('')+
- '<button type="button" class="btn primary placement-submit" data-placement-submit>Sınavı değerlendir</button><div class="placement-result" id="placementResult" aria-live="polite"></div>';
+ host.classList.add("placement-active");
+ $("courseGrid").style.display="none";
+ host.innerHTML='<div class="placement-test-head"><button type="button" class="placement-back" data-placement-back>← Ana sayfaya dön</button><div><span class="eyebrow">PATHWAY · SEVİYE TESPİTİ</span><h2>Seviye tespit sınavı</h2><p>'+placementItems.length+' soru · Yanıtlarını seçip en alttan değerlendir.</p></div></div>'+
+ '<div class="placement-questions">'+levels.map(level=>'<section class="placement-level"><h3>'+level+'</h3>'+placementItems.map((q,i)=>({q,i})).filter(x=>x.q.level===level).map(({q,i})=>'<article class="placement-question" data-placement-question="'+i+'"><p><span class="placement-area">'+q.area+'</span> '+(i+1)+'. '+q.q+'</p>'+(q.text?'<blockquote>'+q.text+'</blockquote>':'')+'<div class="placement-options">'+q.o.map((option,k)=>'<button type="button" class="placement-option" data-placement-q="'+i+'" data-placement-a="'+k+'">'+option+'</button>').join('')+'</div></article>').join('')+'</section>').join('')+
+ '<button type="button" class="btn primary placement-submit" data-placement-submit>Sınavı değerlendir</button><div class="placement-result" id="placementResult" aria-live="polite"></div></div>';
+ host.scrollTop=0;
 }
 function evaluatePlacementTest(){
  const result=$("placementResult");if(!result)return;
@@ -868,6 +876,7 @@ function syncGlobalBack(){
 $("homeNav").addEventListener("click",()=>{
  selectedLevel=null;
  activeLesson=null;
+ renderPlacementTest();
  const panel=$("lessonDetail");
  panel.classList.remove("open");
  panel.style.display="none";
@@ -1009,7 +1018,7 @@ function checkQuiz(l){
   progress[l.id]={...progress[l.id],started:true,score:totalScore,knowledgeScore:totalScore,completed:passed,skills:l.skills||[l.category||"grammar"]};
   save();result.textContent="Doğru cevap: "+correct+"/"+quiz.length+" · Başarı: "+totalScore+"/100. "+(passed?"Ders tamamlandı. Tebrikler!":"70 puana ulaşmak için yanlış yaptığın konuları tekrar çalışıp testi yeniden yap.");result.style.color=passed?"var(--green)":"var(--gold)";renderCourses();
 }
-$("placementHub")?.addEventListener("click",e=>{const option=e.target.closest("[data-placement-q]");if(option){const q=option.dataset.placementQ;document.querySelectorAll('[data-placement-q="'+q+'"]').forEach(x=>x.classList.remove("selected"));option.classList.add("selected");return;}if(e.target.closest("[data-placement-submit]"))evaluatePlacementTest();});
+$("placementHub")?.addEventListener("click",e=>{if(e.target.closest("[data-placement-start]")){startPlacementTest();return;}if(e.target.closest("[data-placement-back]")){renderPlacementTest();return;}const option=e.target.closest("[data-placement-q]");if(option){const q=option.dataset.placementQ;document.querySelectorAll('[data-placement-q="'+q+'"]').forEach(x=>x.classList.remove("selected"));option.classList.add("selected");return;}if(e.target.closest("[data-placement-submit]"))evaluatePlacementTest();});
 $("courseGrid").addEventListener("click",e=>{const level=e.target.closest("[data-level]");if(level){selectedLevel=level.dataset.level;const grid=$("courseGrid");grid.scrollTop=0;renderCourses();grid.scrollTop=0;return;}const b=e.target.closest("[data-open]");if(b)openLesson(b.dataset.open)});
 
 $("lessonDetail").addEventListener("input",e=>{const field=e.target.closest("[data-skill-writing]");if(field&&activeLesson){progress[activeLesson]={...(progress[activeLesson]||{}),writingDraft:field.value};save();}});
