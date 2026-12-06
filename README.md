@@ -3,7 +3,7 @@
 **Lexis + Context + Pathway** — İngilizceyi kelime bilgisi, dil kalıpları, okuma ve gerçek bağlam içinde birlikte geliştiren bütünleşik öğrenme platformu.
 
 - [Lexis — Kelime ve dil kalıpları](https://discevisita.github.io/lexis-context/)
-- [Context — Okuma ve bağlam içinde öğrenme](https://discevisita.github.io/lexis-context/gunluk-pratik/)
+- [Context — Okuma ve bağlam içinde öğrenme](https://discevisita.github.io/lexis-context/context/)
 - [Pathway — Seviyeli ders programı ve ilerleme](https://discevisita.github.io/lexis-context/pathway/)
 
 Üç modül de ortak `shared-language-data.js` veri kaynağını kullanır. Kelime, fiil, ifade, temel yapı ve Context kelime havuzu tek merkezden yönetilir; Pathway ve Context bu sözlükteki kayıtları yeniden kullanır. Yeni seviye etiketli cümle ve yapılar A1 → A2 → B1 → B2 sırasına göre gösterilir.
