@@ -279,7 +279,7 @@
     const type=$('pronounTypeFilter').value;
     return base.map((c,i)=>({c,i})).filter(x=>type==='all'||x.c.pronounType===type).map(x=>x.i);
    }
-   if(deck==='tenses'){const selected=$('tenseFilter').value;return base.map((c,i)=>({c,i})).filter(x=>selected==='all'||(x.c.meaning||'').split(' — ')[0]===selected).map(x=>x.i);}
+   if(deck==='tenses'){const selected=$('tenseFilter').value;return base.map((c,i)=>({c,i})).filter(x=>selected==='all'||(x.c.meaning||'').split(' — ')[0]===selected).sort((a,b)=>window.LEXIS_SHARED_DB.levelRank(a.c.level)-window.LEXIS_SHARED_DB.levelRank(b.c.level)||a.i-b.i).map(x=>x.i);}
    if(deck==='sentences'){
     const q=norm($('sentenceSearch').value.trim()),topic=$('sentenceTopicFilter').value;
     return base.map((c,i)=>({c,i})).filter(x=>(topic==='all'||sentenceTopic(x.c)===topic)&&(!q||norm([x.c.front,x.c.meaning,x.c.example,x.c.translation].join(' ')).includes(q)))
