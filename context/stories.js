@@ -72,10 +72,6 @@ window.A2_STORIES = [
         "harita"
       ],
       [
-        "Before",
-        "Önce"
-      ],
-      [
         "Station",
         "istasyon"
       ],
@@ -98,10 +94,6 @@ window.A2_STORIES = [
       [
         "Next stop",
         "sonraki durak"
-      ],
-      [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
       ],
       [
         "Arrived at",
@@ -266,20 +258,12 @@ window.A2_STORIES = [
         "Daha önce; daha erken."
       ],
       [
-        "Sunday",
-        "pazar"
-      ],
-      [
         "Arrived at",
         "...e vardı"
       ],
       [
         "Welcomed him warmly",
         "onu sıcak karşıladılar"
-      ],
-      [
-        "Welcomed him",
-        "onu karşıladılar"
       ],
       [
         "Warmly",
@@ -292,14 +276,6 @@ window.A2_STORIES = [
       [
         "At first",
         "başlangıçta"
-      ],
-      [
-        "Until",
-        "-e kadar"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Promised to visit",
@@ -478,10 +454,6 @@ window.A2_STORIES = [
       [
         "Arrived at",
         "...e vardı"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Key",
@@ -668,10 +640,6 @@ window.A2_STORIES = [
       [
         "Important meeting",
         "önemli toplantı"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Manager",
@@ -1296,10 +1264,6 @@ window.A2_STORIES = [
         "taşımayı teklif etti"
       ],
       [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
-      ],
-      [
         "Explained",
         "açıkladı"
       ],
@@ -1484,10 +1448,6 @@ window.A2_STORIES = [
       [
         "Explained",
         "açıkladı"
-      ],
-      [
-        "Sunday",
-        "pazar"
       ],
       [
         "Vegetable soup",
@@ -1886,10 +1846,6 @@ window.A2_STORIES = [
         "düzenlemek"
       ],
       [
-        "Sunday",
-        "pazar"
-      ],
-      [
         "Fruit",
         "meyve"
       ],
@@ -1908,10 +1864,6 @@ window.A2_STORIES = [
       [
         "Before noon",
         "öğleden önce"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Space",
@@ -2130,10 +2082,6 @@ window.A2_STORIES = [
       [
         "For months",
         "aylardır"
-      ],
-      [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
       ],
       [
         "Smiled sadly",
@@ -2591,10 +2539,6 @@ window.A2_STORIES = [
         "aydınlandı"
       ],
       [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
-      ],
-      [
         "Offer",
         "Teklif etmek; teklif"
       ]
@@ -3009,10 +2953,6 @@ window.A2_STORIES = [
       [
         "Return",
         "Geri dönmek; iade etmek"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Disappeared",
@@ -3681,10 +3621,6 @@ window.A2_STORIES = [
         "Arkasında"
       ],
       [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
-      ],
-      [
         "Neighbours",
         "komşular"
       ],
@@ -3921,10 +3857,6 @@ window.A2_STORIES = [
       [
         "Confirm",
         "teyit etmek"
-      ],
-      [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
       ],
       [
         "Collected the cake",
@@ -4189,20 +4121,12 @@ window.A2_STORIES = [
         "bitişiğinde"
       ],
       [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
-      ],
-      [
         "Spotted",
         "gözüne çarptı; fark etti"
       ],
       [
         "Hidden",
         "gizlenmiş"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Missing",
@@ -4427,10 +4351,6 @@ window.A2_STORIES = [
         "mutfak"
       ],
       [
-        "Until",
-        "-e kadar"
-      ],
-      [
         "Electricity",
         "elektrik"
       ],
@@ -4449,10 +4369,6 @@ window.A2_STORIES = [
       [
         "Path",
         "patika"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Carefully",
@@ -4655,10 +4571,6 @@ window.A2_STORIES = [
       [
         "Included",
         "dâhil"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Laptop",
@@ -4901,10 +4813,6 @@ window.A2_STORIES = [
       [
         "Cupboard",
         "dolap"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "At the back",
@@ -5151,10 +5059,6 @@ window.A2_STORIES = [
       [
         "cost him",
         "ona mal oldu"
-      ],
-      [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
       ],
       [
         "Change",
@@ -5659,10 +5563,6 @@ window.A2_STORIES = [
         "bilet"
       ],
       [
-        "Sunday",
-        "pazar"
-      ],
-      [
         "Carrying",
         "taşımak"
       ],
@@ -6103,10 +6003,6 @@ window.A2_STORIES = [
         "servis edildi"
       ],
       [
-        "Until",
-        "-e kadar"
-      ],
-      [
         "Password",
         "şifre"
       ],
@@ -6301,10 +6197,6 @@ window.A2_STORIES = [
         "Tür: Temel fiil. Tercih etmek"
       ],
       [
-        "Until",
-        "-e kadar"
-      ],
-      [
         "Traffic",
         "trafik"
       ],
@@ -6347,10 +6239,6 @@ window.A2_STORIES = [
       [
         "Ticket",
         "bilet"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Helpful",
@@ -6557,10 +6445,6 @@ window.A2_STORIES = [
       [
         "Valid",
         "geçerli"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Station",
@@ -6923,10 +6807,6 @@ window.A2_STORIES = [
         "bir buçuğa kadar"
       ],
       [
-        "Until",
-        "-e kadar"
-      ],
-      [
         "Extra",
         "ekstra"
       ],
@@ -7115,10 +6995,6 @@ window.A2_STORIES = [
       [
         "Bring them right away",
         "hemen getirmek"
-      ],
-      [
-        "Right away",
-        "hemen"
       ]
     ],
     "questions": [
@@ -8109,10 +7985,6 @@ window.A2_STORIES = [
         "araç kullanmadan önce"
       ],
       [
-        "Before",
-        "Önce"
-      ],
-      [
         "Label",
         "Etiket"
       ],
@@ -8627,12 +8499,8 @@ window.A2_STORIES = [
         "otuz dakika"
       ],
       [
-        "Could i leave my bags here",
-        "Çantalarımı burada bırakabilir miyim?"
-      ],
-      [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
+        "Leave",
+        "Ayrılmak"
       ],
       [
         "Store",
@@ -8965,10 +8833,6 @@ window.A2_STORIES = [
       [
         "Include the clock tower",
         "saat kulesini kadraja almak"
-      ],
-      [
-        "Clock tower",
-        "saat kulesi"
       ],
       [
         "To the left",
@@ -9329,14 +9193,6 @@ window.A2_STORIES = [
       [
         "Button",
         "Düğme; buton"
-      ],
-      [
-        "Before",
-        "Önce"
-      ],
-      [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
       ]
     ],
     "questions": [
@@ -9809,10 +9665,6 @@ window.A2_STORIES = [
         "binmek"
       ],
       [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
-      ],
-      [
         "Sightseeing bus",
         "turistik gezi otobüsü"
       ],
@@ -9843,10 +9695,6 @@ window.A2_STORIES = [
       [
         "Hop on and off",
         "inip binmek"
-      ],
-      [
-        "As many times as you like",
-        "istediğin kadar"
       ],
       [
         "Tower of london",
@@ -10555,10 +10403,6 @@ window.A2_STORIES = [
       [
         "When the room is ready",
         "oda hazır olduğunda"
-      ],
-      [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
       ]
     ],
     "questions": [
@@ -11249,10 +11093,6 @@ window.A2_STORIES = [
         "kameraya bakmak"
       ],
       [
-        "Look at",
-        "Tür: Fiil + parçacık/edat kalıbı (phrasal verb ve yakın yapılar). look at + isim: bir şeye bakmak veya onu incelemek."
-      ],
-      [
         "Camera",
         "Kamera; fotoğraf makinesi"
       ]
@@ -11585,10 +11425,6 @@ window.A2_STORIES = [
         "yoldan uzakta"
       ],
       [
-        "Away from",
-        "... uzağında"
-      ],
-      [
         "Extra",
         "ekstra"
       ],
@@ -11747,10 +11583,6 @@ window.A2_STORIES = [
         "kemerinizi çıkarmak"
       ],
       [
-        "Take off",
-        "Tür: Fiil + parçacık/edat kalıbı (phrasal verb ve yakın yapılar). Çıkarmak; (uçak) havalanmak"
-      ],
-      [
         "I'm afraid",
         "üzülerek belirtmeliyim"
       ],
@@ -11903,14 +11735,6 @@ window.A2_STORIES = [
       [
         "Ticket",
         "bilet"
-      ],
-      [
-        "Before",
-        "Önce"
-      ],
-      [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
       ],
       [
         "Accept contactless cards",
@@ -12545,8 +12369,8 @@ window.A2_STORIES = [
         "iki buçukta kalkar"
       ],
       [
-        "Half past two",
-        "iki buçuk"
+        "Past",
+        "Geçmiş; geçmişteki dönem. Ayrıca zaman ve konum bildiren yapılarda kullanılır."
       ],
       [
         "Takes about one hour",
@@ -12881,10 +12705,6 @@ window.A2_STORIES = [
         "yardımsever; faydalı"
       ],
       [
-        "Until",
-        "-e kadar"
-      ],
-      [
         "Get there",
         "oraya gitmek"
       ],
@@ -13032,10 +12852,6 @@ window.A2_STORIES = [
       [
         "Arrived at",
         "...e vardı"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Flight",
@@ -13418,10 +13234,6 @@ window.A2_STORIES = [
         "Balık."
       ],
       [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
-      ],
-      [
         "Mushroom pizza",
         "mantarlı pizza"
       ],
@@ -13452,10 +13264,6 @@ window.A2_STORIES = [
       [
         "Finish",
         "Tür: Temel fiil. Bitirmek"
-      ],
-      [
-        "A box to take the rest home",
-        "kalanı eve götürmek için bir kutu"
       ]
     ],
     "focus": "Countable nouns · ordering food",
@@ -13582,10 +13390,6 @@ window.A2_STORIES = [
       [
         "relieved",
         "rahatlamış"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Could not find",
@@ -13782,10 +13586,6 @@ window.A2_STORIES = [
         "Müze"
       ],
       [
-        "Before",
-        "Önce"
-      ],
-      [
         "Quieter",
         "daha sessiz"
       ],
@@ -13942,10 +13742,6 @@ window.A2_STORIES = [
       [
         "Welcomed him warmly",
         "onu sıcak karşıladılar"
-      ],
-      [
-        "Welcomed him",
-        "onu karşıladılar"
       ],
       [
         "Warmly",
@@ -14140,10 +13936,6 @@ window.A2_STORIES = [
       [
         "Call",
         "Aramak; çağırmak"
-      ],
-      [
-        "Put his bag on the rack",
-        "çantayı rafa koydu"
       ]
     ],
     "focus": "Past Simple · transport announcements",
@@ -14472,10 +14264,6 @@ window.A2_STORIES = [
       [
         "Shining",
         "parlıyordu"
-      ],
-      [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
       ],
       [
         "Under an umbrella",
@@ -14826,10 +14614,6 @@ window.A2_STORIES = [
         "tanıdık"
       ],
       [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
-      ],
-      [
         "Turned around",
         "arkasını döndü"
       ],
@@ -14986,10 +14770,6 @@ window.A2_STORIES = [
       [
         "peaceful",
         "huzurlu"
-      ],
-      [
-        "Sunday",
-        "pazar"
       ],
       [
         "Stopped working",
@@ -15196,14 +14976,6 @@ window.A2_STORIES = [
       [
         "Correct",
         "Doğru; düzeltmek"
-      ],
-      [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
-      ],
-      [
-        "Before",
-        "Önce"
       ],
       [
         "Thanked her",
@@ -16080,10 +15852,6 @@ window.A2_STORIES = [
         "aktarma bağlantısı"
       ],
       [
-        "Stop",
-        "Tür: Temel fiil. Durmak; durdurmak"
-      ],
-      [
         "Teenager",
         "ergen"
       ],
@@ -16264,10 +16032,6 @@ window.A2_STORIES = [
       [
         "Pass by the window",
         "pencerenin önünden geçmek"
-      ],
-      [
-        "By the window",
-        "pencere kenarında"
       ],
       [
         "Walking tour",
@@ -17220,10 +16984,6 @@ window.A2_STORIES = [
         "sanat galerisi"
       ],
       [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
-      ],
-      [
         "Familiar song",
         "tanıdık şarkı"
       ],
@@ -17572,10 +17332,6 @@ window.A2_STORIES = [
         "kabul etti"
       ],
       [
-        "Before",
-        "Önce"
-      ],
-      [
         "Walking path",
         "yürüyüş yolu"
       ],
@@ -17598,6 +17354,10 @@ window.A2_STORIES = [
       [
         "Beginning to change colour",
         "renk değiştirmeye başlamak"
+      ],
+      [
+        "Change",
+        "Değiştirmek; değişim"
       ],
       [
         "Stone bridge",
@@ -17940,10 +17700,6 @@ window.A2_STORIES = [
         "kapı zili çaldı"
       ],
       [
-        "While",
-        "…-iken; oysa. İsim olarak 'bir süre' anlamına da gelebilir."
-      ],
-      [
         "Family friend",
         "aile dostu"
       ],
@@ -17966,10 +17722,6 @@ window.A2_STORIES = [
       [
         "Welcomed him inside",
         "onu içeri buyur ettiler"
-      ],
-      [
-        "Welcomed him",
-        "onu karşıladılar"
       ],
       [
         "Not enough food",
@@ -18148,6 +17900,10 @@ window.A2_STORIES = [
       [
         "Set fair prices",
         "adil fiyatlar belirlemek"
+      ],
+      [
+        "Fair",
+        "Adil; makul. Ayrıca fairground/fair anlamında panayır veya fuar olabilir; bu örnekte 'adil' anlamındadır."
       ],
       [
         "Photographs",
