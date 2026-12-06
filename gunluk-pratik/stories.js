@@ -9779,81 +9779,41 @@ window.A2_STORIES = [
     "focus": "Past Simple · learning about history",
     "questions": [
       {
-        "q": "What was the museum about?",
-        "a": [
-          "Art",
-          "City history",
-          "Science"
-        ],
-        "c": 1,
-        "why": "Müze şehrin tarihini anlatıyordu."
-      },
-      {
-        "q": "Why was Ben interested in the shop sign?",
-        "a": [
-          "His great-grandfather owned a nearby shop.",
-          "He wanted to buy it.",
-          "It was very new."
-        ],
-        "c": 0,
-        "why": "Büyük büyükbabası yakınlarda dükkân sahibiydi."
-      },
-      {
-        "q": "Where did Ben read more information?",
-        "a": [
-          "At home",
-          "At school",
-          "In the museum library"
-        ],
-        "c": 2,
-        "why": "Müze kütüphanesinde okudu."
-      },
-      {
-        "q": "What was the museum about?",
-        "a": [
-          "The history of the city",
-          "Modern technology",
-          "Wild animals"
-        ],
-        "c": 0,
-        "why": "Müze şehrin tarihini anlatıyordu."
-      },
-      {
         "q": "What did the guide show the group?",
         "a": [
           "Old photographs, maps and everyday objects",
-          "Only paintings",
-          "New buildings"
+          "Modern paintings and sculptures",
+          "Films about the future"
         ],
         "c": 0,
-        "why": "Rehber eski fotoğraflar, haritalar ve günlük eşyalar gösterdi."
+        "why": "Rehber gruba eski fotoğraflar, haritalar ve günlük eşyalar gösterdi."
       },
       {
-        "q": "Which object interested Ben most?",
+        "q": "What caught Ben's attention?",
         "a": [
           "A small shop sign",
-          "An old bicycle",
-          "A family letter"
+          "A large clock",
+          "A family portrait"
         ],
         "c": 0,
-        "why": "Ben özellikle küçük dükkân tabelasıyla ilgilendi."
+        "why": "Ben özellikle küçük bir dükkân tabelasıyla ilgilendi."
       },
       {
-        "q": "Why was the sign special to Ben?",
+        "q": "Why was the sign personally interesting to him?",
         "a": [
-          "His great-grandfather had owned a nearby shop.",
-          "He had made it at school.",
-          "It belonged to his teacher."
+          "His great-grandfather had owned a shop nearby.",
+          "He had designed it at school.",
+          "His father had bought it recently."
         ],
         "c": 0,
-        "why": "Büyük büyükbabası yakında bir dükkân işletmişti."
+        "why": "Büyük büyükbabası yakında bir dükkân sahibi olduğu için tabela Ben'e anlamlı geldi."
       },
       {
-        "q": "Where did Ben go after the tour?",
+        "q": "Where did Ben look for more information after the tour?",
         "a": [
-          "The museum library",
-          "The gift shop",
-          "The railway station"
+          "In the museum library",
+          "At the school office",
+          "In a nearby shop"
         ],
         "c": 0,
         "why": "Turdan sonra müze kütüphanesinde daha fazla bilgi okudu."
@@ -9861,22 +9821,62 @@ window.A2_STORIES = [
       {
         "q": "What did Ben do while reading?",
         "a": [
-          "Took notes",
-          "Bought a map",
-          "Called his family"
+          "He took notes.",
+          "He drew a map.",
+          "He wrote a letter."
         ],
         "c": 0,
-        "why": "Okudukları hakkında notlar aldı."
+        "why": "Müzede okudukları hakkında notlar aldı."
+      },
+      {
+        "q": "What period did the objects and photographs help explain?",
+        "a": [
+          "Life about a hundred years ago",
+          "Life in the future",
+          "The previous summer"
+        ],
+        "c": 0,
+        "why": "Sergilenen eşyalar ve fotoğraflar yüz yıl önceki yaşamı gösteriyordu."
       },
       {
         "q": "What did Ben understand better after the visit?",
         "a": [
           "His family's past",
-          "Modern art",
-          "How to run a museum"
+          "How to become a guide",
+          "How to open a shop"
         ],
         "c": 0,
-        "why": "Müze ziyareti ailesinin geçmişini daha iyi anlamasını sağladı."
+        "why": "Ziyaret, Ben'in ailesinin geçmişini daha iyi anlamasını sağladı."
+      },
+      {
+        "q": "Who led the group around the museum?",
+        "a": [
+          "A guide",
+          "Ben's grandfather",
+          "A shopkeeper"
+        ],
+        "c": 0,
+        "why": "Gruba müze turunda bir rehber eşlik etti."
+      },
+      {
+        "q": "Which detail connected the exhibition to Ben's family?",
+        "a": [
+          "The nearby shop sign",
+          "A photograph of a school",
+          "A map of another country"
+        ],
+        "c": 0,
+        "why": "Yakındaki dükkân tabelası Ben'in ailesinin geçmişiyle bağlantılıydı."
+      },
+      {
+        "q": "How did Ben probably feel about the visit?",
+        "a": [
+          "Interested and pleased",
+          "Bored and disappointed",
+          "Angry and confused"
+        ],
+        "c": 0,
+        "why": "Ailesinin geçmişi hakkında daha fazla şey öğrendiği için ziyaret ilgisini çekti."
       }
     ],
     "prompt": "Ailenden öğrendiğin tarihî bir bilgiyi İngilizce anlat."
@@ -9901,104 +9901,104 @@ window.A2_STORIES = [
     "focus": "Past Continuous · asking directions",
     "questions": [
       {
-        "q": "Where was Olivia going?",
-        "a": [
-          "A bookshop",
-          "A museum",
-          "A station"
-        ],
-        "c": 0,
-        "why": "Ünlü bir kitapçıyı arıyordu."
-      },
-      {
-        "q": "Why did she ask for directions?",
-        "a": [
-          "She was hungry.",
-          "She did not recognise the area and her phone was low.",
-          "The shop was closed."
-        ],
-        "c": 1,
-        "why": "Yolu tanımıyordu ve telefonunun şarjı azdı."
-      },
-      {
-        "q": "What did she decide to carry?",
-        "a": [
-          "A compass",
-          "A second phone",
-          "A paper map"
-        ],
-        "c": 2,
-        "why": "Çantasında kâğıt harita taşımaya karar verdi."
-      },
-      {
-        "q": "Where was Olivia going?",
+        "q": "Where was Olivia trying to go?",
         "a": [
           "A famous bookshop",
-          "A restaurant",
-          "A railway station"
+          "A railway museum",
+          "A restaurant"
         ],
         "c": 0,
-        "why": "Öğle yemeğinden sonra ünlü bir kitapçıya gitmek istiyordu."
+        "why": "Olivia ünlü bir kitapçıya gitmek istiyordu."
       },
       {
-        "q": "What kind of street did she take?",
+        "q": "What made her realise she was lost?",
         "a": [
-          "A narrow street",
-          "A busy motorway",
-          "A wide shopping street"
+          "She no longer recognised the buildings.",
+          "She saw that the shops were closed.",
+          "She missed a bus."
         ],
         "c": 0,
-        "why": "Dar bir sokağa girdi."
+        "why": "Binaları tanımadığını fark edince yolunu kaybettiğini anladı."
       },
       {
-        "q": "Why did she ask the shopkeeper for help?",
+        "q": "What was the problem with her phone?",
         "a": [
-          "She did not recognise the buildings and her phone battery was low.",
-          "She had lost her wallet.",
-          "The bookshop was closed."
+          "Its battery was almost empty.",
+          "It had no camera.",
+          "It had been left at home."
         ],
         "c": 0,
-        "why": "Binaları tanımıyordu ve telefonunun şarjı bitmek üzereydi."
+        "why": "Telefonunun şarjı bitmek üzereydi."
+      },
+      {
+        "q": "Who did she ask for directions?",
+        "a": [
+          "A shopkeeper",
+          "A police officer",
+          "A bus driver"
+        ],
+        "c": 0,
+        "why": "Yol tarifi için bir dükkân sahibine sordu."
       },
       {
         "q": "What did the shopkeeper draw?",
         "a": [
           "A simple map",
-          "A shopping list",
-          "A bus ticket"
+          "A picture of the bookshop",
+          "A bus timetable"
         ],
         "c": 0,
-        "why": "Dükkân sahibi basit bir harita çizdi."
+        "why": "Dükkân sahibi ona basit bir harita çizdi."
       },
       {
-        "q": "Which landmark did he point to?",
+        "q": "Which landmark did he point out?",
         "a": [
-          "A church",
-          "A bridge",
-          "A hotel"
+          "A church at the end of the road",
+          "A bridge beside the river",
+          "A hotel near the square"
         ],
         "c": 0,
         "why": "Yolun sonundaki kiliseyi işaret etti."
       },
       {
-        "q": "Did Olivia find the bookshop?",
+        "q": "How did Olivia reach the bookshop?",
         "a": [
-          "Yes",
-          "No",
-          "She decided not to go"
+          "She followed the directions.",
+          "She used her phone's map.",
+          "She took a taxi."
         ],
         "c": 0,
-        "why": "Tarifi takip ederek kitapçıyı buldu."
+        "why": "Verilen tarifi takip ederek kitapçıyı buldu."
       },
       {
-        "q": "What did she decide to carry in the future?",
+        "q": "Where had Olivia started her walk?",
         "a": [
-          "A paper map",
-          "A second suitcase",
-          "A larger phone"
+          "At the main square",
+          "At the railway station",
+          "Outside her hotel"
         ],
         "c": 0,
-        "why": "Gelecekte çantasında kâğıt harita taşımaya karar verdi."
+        "why": "Öğle yemeğinden sonra ana meydandan ayrıldı."
+      },
+      {
+        "q": "What did she decide to carry in future?",
+        "a": [
+          "A paper map",
+          "A spare battery",
+          "A larger handbag"
+        ],
+        "c": 0,
+        "why": "Gelecekte yanında kâğıt harita taşımaya karar verdi."
+      },
+      {
+        "q": "Why was asking a local person useful?",
+        "a": [
+          "She could get directions without relying on her phone.",
+          "The shopkeeper had a car.",
+          "The bookshop was inside the shop."
+        ],
+        "c": 0,
+        "why": "Telefonunun şarjı az olduğu için yerel birinden yol tarifi almak işe yaradı."
       }
     ],
     "prompt": "Şehirde kaybolduğunda yardım istemek için üç soru hazırla."
@@ -10023,64 +10023,44 @@ window.A2_STORIES = [
     "focus": "Present Simple · getting to know people",
     "questions": [
       {
-        "q": "Where did the new family move?",
+        "q": "What did Peter do to welcome the new family?",
         "a": [
-          "Into the flat upstairs",
-          "Next door",
-          "Into Peter's house"
+          "He brought them a box of biscuits.",
+          "He invited them to a restaurant.",
+          "He offered them a lift."
         ],
         "c": 0,
-        "why": "Üst kattaki daireye taşındılar."
+        "why": "Peter hoş geldin demek için onlara bir kutu bisküvi götürdü."
+      },
+      {
+        "q": "Where was the family's new flat?",
+        "a": [
+          "Upstairs from Peter's flat",
+          "Next to the garden",
+          "Across the street"
+        ],
+        "c": 0,
+        "why": "Yeni aile Peter'ın dairesinin üst katına taşındı."
+      },
+      {
+        "q": "Where had the family moved from?",
+        "a": [
+          "Another town",
+          "Another country",
+          "A nearby village"
+        ],
+        "c": 0,
+        "why": "Aile başka bir kasabadan taşınmıştı."
       },
       {
         "q": "Why had they moved?",
         "a": [
-          "To study",
           "Because of a new job",
-          "To be near the sea"
-        ],
-        "c": 1,
-        "why": "Yeni bir iş nedeniyle taşındılar."
-      },
-      {
-        "q": "What did the children do together?",
-        "a": [
-          "Cooked dinner",
-          "Went shopping",
-          "Played in the garden"
-        ],
-        "c": 2,
-        "why": "Bahçede birlikte oynadılar."
-      },
-      {
-        "q": "Who moved into the flat upstairs?",
-        "a": [
-          "A new family",
-          "An elderly couple",
-          "Peter's colleague"
+          "To be closer to the beach",
+          "To study at college"
         ],
         "c": 0,
-        "why": "Üst kattaki daireye yeni bir aile taşındı."
-      },
-      {
-        "q": "What did Peter bring when he visited them?",
-        "a": [
-          "A small box of biscuits",
-          "A cake",
-          "Flowers"
-        ],
-        "c": 0,
-        "why": "Hoş geldin demek için küçük bir kutu bisküvi götürdü."
-      },
-      {
-        "q": "Why had the family moved to the town?",
-        "a": [
-          "Because of a new job",
-          "To study at university",
-          "To be near the airport"
-        ],
-        "c": 0,
-        "why": "Yeni bir iş nedeniyle başka bir kasabadan taşındılar."
+        "why": "Yeni bir iş nedeniyle taşındıklarını açıkladılar."
       },
       {
         "q": "Who was the same age as Peter's child?",
@@ -10093,34 +10073,54 @@ window.A2_STORIES = [
         "why": "Yeni ailenin kızı Peter'ın çocuğuyla aynı yaştaydı."
       },
       {
-        "q": "What did the children do a few days later?",
+        "q": "What happened a few days later?",
         "a": [
-          "Played together in the garden",
-          "Went to the cinema",
-          "Started a school project"
+          "The children played together in the garden.",
+          "The families went on holiday.",
+          "Peter moved to another flat."
         ],
         "c": 0,
-        "why": "Birkaç gün sonra bahçede birlikte oynadılar."
+        "why": "Birkaç gün sonra çocuklar bahçede birlikte oynadı."
       },
       {
         "q": "What did the families begin to share?",
         "a": [
           "Useful local information",
-          "Their work documents",
-          "Their holiday photos"
+          "Their work schedules",
+          "Their personal documents"
         ],
         "c": 0,
         "why": "Aileler yararlı yerel bilgileri paylaşmaya başladı."
       },
       {
-        "q": "How did the families help one another?",
+        "q": "What does 'knocked on their door' mean?",
         "a": [
-          "By sharing information and helping each other",
-          "By moving house together",
-          "By changing jobs"
+          "He hit the door gently to get their attention.",
+          "He opened the door with a key.",
+          "He left a note outside."
         ],
         "c": 0,
-        "why": "Birbirlerine yardım etmeye başladılar."
+        "why": "Kapılarını çalmak, dikkatlerini çekmek için kapıya vurmak demektir."
+      },
+      {
+        "q": "How did the families' relationship develop?",
+        "a": [
+          "They began helping each other.",
+          "They stopped speaking.",
+          "They decided to live together."
+        ],
+        "c": 0,
+        "why": "Zamanla birbirlerine yardım etmeye başladılar."
+      },
+      {
+        "q": "What was Peter's first action towards the new neighbours?",
+        "a": [
+          "He introduced himself with a small gift.",
+          "He asked them to be quiet.",
+          "He offered to rent them a room."
+        ],
+        "c": 0,
+        "why": "Peter ilk olarak küçük bir hediyeyle onları karşılamaya gitti."
       }
     ],
     "prompt": "Yeni bir komşuyla tanışırken kendini tanıt."
@@ -10145,104 +10145,104 @@ window.A2_STORIES = [
     "focus": "Present Perfect · opinions and experiences",
     "questions": [
       {
-        "q": "Where would Clara publish her review?",
-        "a": [
-          "A travel magazine",
-          "The neighbourhood website",
-          "A school newspaper"
-        ],
-        "c": 1,
-        "why": "Mahalle internet sitesi için yazdı."
-      },
-      {
-        "q": "What was one negative point?",
-        "a": [
-          "The music was too loud.",
-          "The prices were too low.",
-          "The staff were rude."
-        ],
-        "c": 0,
-        "why": "Müziğin fazla yüksek olduğunu belirtti."
-      },
-      {
-        "q": "Why did readers thank her?",
-        "a": [
-          "She gave them free food.",
-          "She owned the restaurant.",
-          "Her details helped them decide."
-        ],
-        "c": 2,
-        "why": "Ayrıntılar karar vermelerine yardımcı oldu."
-      },
-      {
-        "q": "Where would Clara publish her review?",
+        "q": "Where did Clara plan to publish her review?",
         "a": [
           "On the neighbourhood website",
-          "In a national newspaper",
-          "In a hotel brochure"
+          "In a travel magazine",
+          "On the restaurant's menu"
         ],
         "c": 0,
-        "why": "Clara mahalle internet sitesi için değerlendirme yazmayı teklif etti."
+        "why": "Clara değerlendirmesini mahalle internet sitesinde yayımlayacaktı."
       },
       {
-        "q": "What positive details did she mention?",
+        "q": "Which positive point did she mention?",
         "a": [
-          "Warm welcome, fresh ingredients and reasonable prices",
-          "Loud music and slow service",
-          "A large car park"
+          "The warm welcome",
+          "The loud music",
+          "The slow main course"
         ],
         "c": 0,
-        "why": "Sıcak karşılama, taze malzemeler ve makul fiyatlardan söz etti."
+        "why": "Restorandaki sıcak karşılamayı olumlu bir özellik olarak anlattı."
+      },
+      {
+        "q": "What did she say about the ingredients?",
+        "a": [
+          "They were fresh.",
+          "They were expensive.",
+          "They were difficult to find."
+        ],
+        "c": 0,
+        "why": "Malzemelerin taze olduğunu belirtti."
+      },
+      {
+        "q": "How did she describe the prices?",
+        "a": [
+          "Reasonable",
+          "Unfairly high",
+          "Very cheap"
+        ],
+        "c": 0,
+        "why": "Fiyatları makul olarak değerlendirdi."
       },
       {
         "q": "What was one problem with the restaurant?",
         "a": [
           "The music was too loud.",
-          "The food was cold.",
-          "The staff were unfriendly."
+          "The restaurant was too far away.",
+          "The menu was too short."
         ],
         "c": 0,
-        "why": "Müziğin çok yüksek olduğunu belirtti."
+        "why": "Müziğin fazla yüksek olduğunu yazdı."
       },
       {
         "q": "What happened to the main course?",
         "a": [
           "It arrived later than expected.",
-          "It was served before the starter.",
-          "It was never served."
+          "It arrived before the starter.",
+          "It was not available."
         ],
         "c": 0,
         "why": "Ana yemek beklenenden daha geç geldi."
       },
       {
-        "q": "Why did Clara include negative points?",
+        "q": "Why did Clara include both good and bad points?",
         "a": [
           "She wanted the review to be fair.",
-          "She wanted the restaurant to close.",
-          "She disliked the neighbourhood."
+          "She wanted to make the restaurant famous.",
+          "She wanted to complain about the staff."
         ],
         "c": 0,
-        "why": "Değerlendirmesinin adil olmasını istiyordu."
+        "why": "Hem olumlu hem olumsuz noktaları yazarak adil bir değerlendirme yapmak istedi."
       },
       {
-        "q": "What did the readers find useful?",
+        "q": "Who found her review useful?",
         "a": [
-          "The details in her review",
-          "The restaurant's address only",
-          "The photographs of the kitchen"
+          "Several readers",
+          "Only the restaurant owner",
+          "Her family alone"
         ],
         "c": 0,
-        "why": "Yazıdaki ayrıntılar okuyuculara karar vermede yardımcı oldu."
+        "why": "Birkaç okuyucu ayrıntılar için ona teşekkür etti."
       },
       {
-        "q": "What does 'whether to visit' mean?",
+        "q": "What did the review help readers decide?",
         "a": [
-          "If they should visit or not",
-          "When the restaurant closes",
-          "How to cook the food"
+          "Whether to visit the restaurant",
+          "What time to cook dinner",
+          "Where to park their cars"
         ],
         "c": 0,
-        "why": "Whether to visit, gidip gitmemeye karar vermek anlamına gelir."
+        "why": "Ayrıntılar okuyucuların restorana gidip gitmemeye karar vermesine yardımcı oldu."
+      },
+      {
+        "q": "Which word in the story means the main food course?",
+        "a": [
+          "Main course",
+          "Ingredients",
+          "Review"
+        ],
+        "c": 0,
+        "why": "Main course, yemekteki ana yemek anlamına gelir."
       }
     ],
     "prompt": "Bir restoran hakkında dengeli bir değerlendirme yaz."
@@ -10267,91 +10267,71 @@ window.A2_STORIES = [
     "focus": "Past Simple · cause and effect",
     "questions": [
       {
-        "q": "What was Mr Lewis carrying?",
+        "q": "What did Mr Lewis usually carry?",
         "a": [
           "A heavy shopping bag",
-          "A suitcase",
-          "A box of books"
-        ],
-        "c": 0,
-        "why": "Ağır bir alışveriş çantası taşıyordu."
-      },
-      {
-        "q": "Where did the teenager walk with him?",
-        "a": [
-          "To the bus station",
-          "To his building",
-          "To a shop"
-        ],
-        "c": 1,
-        "why": "Onunla binasına kadar yürüdü."
-      },
-      {
-        "q": "What did he bring the next week?",
-        "a": [
-          "Flowers",
-          "A book",
-          "A thank-you card"
-        ],
-        "c": 2,
-        "why": "Bir teşekkür kartı getirdi."
-      },
-      {
-        "q": "What was Mr Lewis carrying?",
-        "a": [
-          "A heavy shopping bag",
-          "A suitcase",
+          "A small suitcase",
           "A box of tools"
         ],
         "c": 0,
-        "why": "Mr Lewis ağır bir alışveriş çantası taşıyordu."
+        "why": "Mr Lewis her sabah ağır bir alışveriş çantası taşıyordu."
       },
       {
-        "q": "What did the teenager notice?",
+        "q": "Where did the teenager see him?",
+        "a": [
+          "At the same bus stop",
+          "Outside a supermarket",
+          "Near the school gate"
+        ],
+        "c": 0,
+        "why": "Genç kız onu her zamanki otobüs durağında gördü."
+      },
+      {
+        "q": "What did she notice?",
         "a": [
           "He was struggling to carry the bag.",
-          "He was waiting for a taxi.",
-          "He had dropped his wallet."
+          "He was looking for his phone.",
+          "He had missed the bus."
         ],
         "c": 0,
         "why": "Çantayı taşımakta zorlandığını fark etti."
       },
       {
-        "q": "What did she offer to do?",
+        "q": "What did the teenager offer to do?",
         "a": [
           "Help him carry the bag",
-          "Buy him lunch",
-          "Call his family"
+          "Buy him a new bag",
+          "Call a taxi for him"
         ],
         "c": 0,
         "why": "Çantayı taşımasına yardım etmeyi teklif etti."
       },
       {
-        "q": "Where did she walk with him?",
+        "q": "Where did they walk together?",
         "a": [
-          "To his building",
-          "To the supermarket",
+          "To Mr Lewis's building",
+          "To the nearest shop",
           "To the bus station"
         ],
         "c": 0,
-        "why": "Onunla binasına kadar yürüdü."
+        "why": "Birlikte Mr Lewis'in binasına kadar yürüdüler."
       },
       {
         "q": "What did they discover during the walk?",
         "a": [
           "They lived on the same street.",
-          "They worked together.",
-          "They went to the same school."
+          "They worked in the same building.",
+          "They had the same surname."
         ],
         "c": 0,
-        "why": "Aynı sokakta yaşadıklarını keşfettiler."
+        "why": "Aynı sokakta yaşadıklarını fark ettiler."
       },
       {
         "q": "What did Mr Lewis bring the following week?",
         "a": [
           "A thank-you card",
-          "A shopping bag",
-          "A book"
+          "A bunch of flowers",
+          "A shopping voucher"
         ],
         "c": 0,
         "why": "Sonraki hafta küçük bir teşekkür kartı getirdi."
@@ -10359,12 +10339,32 @@ window.A2_STORIES = [
       {
         "q": "What did the teenager realise?",
         "a": [
-          "A few minutes of help can create a connection.",
-          "Helping people always takes hours.",
-          "Neighbours should not talk."
+          "A little help can create a meaningful connection.",
+          "Helping always requires a lot of time.",
+          "People should avoid talking to strangers."
         ],
         "c": 0,
-        "why": "Birkaç dakikalık yardımın anlamlı bir bağ kurabileceğini anladı."
+        "why": "Birkaç dakikalık yardımın anlamlı bir bağ oluşturabileceğini anladı."
+      },
+      {
+        "q": "What does 'struggling to carry' mean?",
+        "a": [
+          "Finding it difficult to carry",
+          "Carrying something carefully",
+          "Refusing to carry something"
+        ],
+        "c": 0,
+        "why": "Struggling to carry, taşımakta zorlanmak demektir."
+      },
+      {
+        "q": "How long did the walk together take?",
+        "a": [
+          "A short time",
+          "Several hours",
+          "The whole afternoon"
+        ],
+        "c": 0,
+        "why": "Metinde birlikte kısa bir yürüyüş yaptıkları belirtiliyor."
       }
     ],
     "prompt": "Küçük bir iyiliğin nasıl büyük etki yaratabileceğini anlat."
