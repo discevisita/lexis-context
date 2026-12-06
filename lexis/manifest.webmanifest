@@ -1,0 +1,10 @@
+{
+  "name": "Lexis — English Learning",
+  "short_name": "Lexis",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10131b",
+  "theme_color": "#10131b",
+  "lang": "tr"
+}
