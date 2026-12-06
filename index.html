@@ -50,6 +50,7 @@ body.card-style-standard .example{
 
 </style>
 <script src="./shared-language-data.js?v=6"></script>
+<script src="./shared-learning-store.js?v=1"></script>
 
 </head>
 <body>
@@ -239,7 +240,7 @@ body.card-style-standard .example{
     }
     const n=phraseCards.findIndex(x=>normalize(x.front)===key);if(n>=0)done.phrases.add(n);
    };
-   let current=null;try{current=JSON.parse(localStorage.getItem('ik-progress-six-section')||'null')}catch(e){}
+   let current=null;try{current=window.LEARNING_PLATFORM_DB?window.LEARNING_PLATFORM_DB.getModule('lexis'):null;if(!current)current=JSON.parse(localStorage.getItem('ik-progress-six-section')||'null')}catch(e){}
    if(current&&keys.every(k=>Array.isArray(current[k]))){
     return Object.fromEntries(keys.map(k=>[k,valid(current[k],sizes[k])]));
    }
@@ -269,7 +270,7 @@ body.card-style-standard .example{
    }
    const migrated=Object.fromEntries(keys.map(k=>[k,[...done[k]]]));save(migrated);return migrated;
   }
-  function save(p){try{localStorage.setItem('ik-progress-six-section',JSON.stringify(p))}catch(e){}}
+  function save(p){try{if(window.LEARNING_PLATFORM_DB)window.LEARNING_PLATFORM_DB.setModule('lexis',p);else localStorage.setItem('ik-progress-six-section',JSON.stringify(p))}catch(e){}}
   function norm(s){return String(s||'').toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
   // Kelime kartları, fiil destesindeki aynı kelime yüzünden gizlenmez. İki deste ayrı çalışma hedefidir.
   function setup(){
