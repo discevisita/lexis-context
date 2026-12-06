@@ -7578,7 +7578,7 @@ window.A2_STORIES = [
     "prompt": "Gezi otobüsü için bilet al ve biletin neleri kapsadığını öğren."
   },
   {
-    "title": "At the Car Rental Desk",
+    "title": "Choosing Insurance at the Car Rental Desk",
     "unit": "Airport · Car rental",
     "level": "A2",
     "type": "Seyahat diyaloğu",
@@ -7822,7 +7822,7 @@ window.A2_STORIES = [
     "prompt": "Kayıp bagajını tarif et ve otele teslim edilmesini rica et."
   },
   {
-    "title": "Asking for a Vegetarian Meal",
+    "title": "Ordering a Vegetarian Meal Without Cheese",
     "unit": "Restaurant · Dietary needs",
     "level": "A2",
     "type": "Seyahat diyaloğu",
@@ -7960,7 +7960,7 @@ window.A2_STORIES = [
     "prompt": "Restoranda yemediğin bir malzemeyi ve alerjini açıkça belirt."
   },
   {
-    "title": "The Room Is Not Ready",
+    "title": "Waiting for a Room to Be Ready",
     "unit": "Hotel · Waiting for a room",
     "level": "A2",
     "type": "Seyahat diyaloğu",
@@ -8106,7 +8106,7 @@ window.A2_STORIES = [
     "prompt": "Odan henüz hazır değilse resepsiyondan bekleme ve bagaj konusunda yardım iste."
   },
   {
-    "title": "Asking for the Wi-Fi Password",
+    "title": "Troubleshooting Hotel Wi-Fi",
     "unit": "Hotel · Facilities",
     "level": "A2",
     "type": "Seyahat diyaloğu",
@@ -8480,7 +8480,7 @@ window.A2_STORIES = [
     "prompt": "Otel kahvaltısında kahvaltının dâhil olup olmadığını ve yiyecek seçeneklerini sor."
   },
   {
-    "title": "Asking Someone to Take a Photo",
+    "title": "Taking a Group Photo at a Landmark",
     "unit": "City tour · Meeting people",
     "level": "A2",
     "type": "Seyahat diyaloğu",
