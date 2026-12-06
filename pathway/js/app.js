@@ -899,7 +899,7 @@ function buildFourSkillPractice(l){
  const sample=ex.length?ex.map(x=>x[0]):["I need a little more time.","Could you explain that, please?"];
  const safe=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  return '<section class="four-skill-practice"><h3>Dört beceri uygulaması</h3>'+
- '<article class="skill-task"><h4>1–2. Reading–Listening</h4><button type="button" class="btn secondary" data-skill-listen data-idle-label="Dinle">Dinle</button><button type="button" class="btn secondary" data-skill-transcript>Metni göster</button><div class="skill-transcript" hidden>'+sample.map((x,i)=>'<p>'+(i+1)+'. '+safe(x)+'</p>').join('')+'<button type="button" class="btn secondary" data-transcript-speak data-idle-label="Speaking">Speaking</button></div></article>'+
+ '<article class="skill-task"><h4>1–2. Reading–Listening</h4><div class="skill-transcript">'+sample.map((x,i)=>'<p>'+(i+1)+'. '+safe(x)+'</p>').join('')+'</div><button type="button" class="btn secondary" data-skill-transcript>Metni gizle</button><button type="button" class="btn secondary" data-skill-listen data-idle-label="Dinle">Dinle</button></article>'+
  '<article class="skill-task speaking-workshop"><h4>3. Speaking</h4><div class="speaking-recorder"><button type="button" class="btn primary" data-speaking-record>Kaydı başlat</button><button type="button" class="btn secondary" data-speaking-play disabled>Dinle</button><audio data-speaking-playback hidden></audio></div></article>'+
  '<article class="skill-task writing-workshop"><h4>4. Writing</h4><textarea class="skill-writing" data-skill-writing rows="5" placeholder="İngilizce metnini yaz...">'+safe(progress[l.id]?.writingDraft||'')+'</textarea></article></section>';
 }
@@ -982,8 +982,6 @@ $("lessonDetail").addEventListener("input",e=>{const field=e.target.closest("[da
 $("lessonDetail").addEventListener("click",e=>{
  const transcript=e.target.closest("[data-skill-transcript]");
  if(transcript){const panel=transcript.parentElement.querySelector(".skill-transcript");panel.hidden=!panel.hidden;transcript.textContent=panel.hidden?"Metni göster":"Metni gizle";return;}
- const read=e.target.closest("[data-transcript-speak]");
- if(read){const phrase=[...read.parentElement.querySelectorAll("p")].map(p=>p.textContent.replace(/^\\d+\\.\\s*/,"")).join(". ");toggleLessonSpeech(read,phrase,0.82);return;}
  const listen=e.target.closest("[data-skill-listen]");
  if(listen){const text=(lessons.find(x=>x.id===activeLesson)?.examples||[]).slice(0,4).map(x=>x[0]).join(". ");toggleLessonSpeech(listen,text,0.86);return;}
  const record=e.target.closest("[data-speaking-record]");
