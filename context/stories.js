@@ -4,8 +4,8 @@ window.A2_STORIES = [
     "unit": "Daily life",
     "type": "Hikâye",
     "title": "The Wrong Bus",
-    "text": "Emma planned to visit the city museum on Saturday, so she checked the bus map before leaving home. At the station, she was in a hurry and got on the number 16 bus by mistake. After a few minutes, she noticed that the streets looked unfamiliar and that the bus was travelling in the opposite direction. She asked the driver for help. He explained that she needed to get off at the next stop and wait for bus 18. Emma followed his advice and arrived at the museum twenty minutes later than planned. Although she had lost some time, she was pleased that she had asked instead of getting more confused.",
-    "tr": "Emma cumartesi günü şehir müzesini ziyaret etmeyi planlıyordu; bu yüzden evden çıkmadan önce otobüs haritasını kontrol etti. Durakta acele ediyordu ve yanlışlıkla 16 numaralı otobüse bindi. Birkaç dakika sonra sokakların tanıdık görünmediğini ve otobüsün ters yönde ilerlediğini fark etti. Şoförden yardım istedi. Şoför, bir sonraki durakta inip 18 numaralı otobüsü beklemesi gerektiğini açıkladı. Emma onun tavsiyesine uydu ve müzeye planladığından yirmi dakika geç vardı. Biraz zaman kaybetmiş olsa da daha fazla kafası karışmadan yardım istemiş olmaktan memnundu.",
+    "text": "Emma planned to visit the city museum on Saturday, so she checked the bus map before leaving home. At the station, she was in a hurry and got on the number 16 bus by mistake. After a few minutes, she noticed that the streets looked unfamiliar and that the bus was travelling in the opposite direction. She asked the driver for help. He explained that she needed to get off at the next stop and wait for bus 18. Emma followed his advice and arrived at the museum twenty minutes later than planned. She was glad she'd asked for help instead of guessing what to do.",
+    "tr": "Emma cumartesi günü şehir müzesini ziyaret etmeyi planlıyordu; bu yüzden evden çıkmadan önce otobüs haritasını kontrol etti. Durakta acele ediyordu ve yanlışlıkla 16 numaralı otobüse bindi. Birkaç dakika sonra sokakların tanıdık görünmediğini ve otobüsün ters yönde ilerlediğini fark etti. Şoförden yardım istedi. Şoför, bir sonraki durakta inip 18 numaralı otobüsü beklemesi gerektiğini açıkladı. Emma onun tavsiyesine uydu ve müzeye planladığından yirmi dakika geç vardı. Biraz zaman kaybetmiş olsa da ne yapacağını tahmin etmeye çalışmak yerine yardım istediği için sevindi.",
     "words": [
       [
         "in a hurry",
@@ -44,8 +44,8 @@ window.A2_STORIES = [
         "-e rağmen"
       ],
       [
-        "pleased",
-        "memnun"
+        "glad",
+        "memnun; sevinmiş"
       ],
       [
         "instead of",
@@ -202,8 +202,8 @@ window.A2_STORIES = [
     "unit": "Friendship",
     "type": "Hikâye",
     "title": "The Sunday Promise",
-    "text": "When Sam invited Alex to lunch, he did not realise how much the invitation would mean to him. Alex had moved to the city only a few weeks earlier and still did not know many people. On Sunday, he arrived at Sam’s house with a small box of cakes from a bakery near his flat. Sam’s parents welcomed him warmly, although Alex was quiet at first. After lunch, Sam found an old board game in a cupboard, and the two friends began to play. They laughed and disagreed about the rules until the rain stopped. By then, Alex seemed much more relaxed. Before leaving, he promised to visit again. Sam was glad that a simple lunch had helped a new friendship begin.",
-    "tr": "Sam, Alex'i öğle yemeğine davet ettiğinde bu davetin onun için ne kadar önemli olacağını fark etmemişti. Alex yalnızca birkaç hafta önce şehre taşınmıştı ve hâlâ çok fazla insan tanımıyordu. Pazar günü dairesinin yakınındaki bir fırından aldığı küçük bir kutu kekle Sam'in evine geldi. Alex başlangıçta sessiz olsa da Sam'in ailesi onu sıcak karşıladı. Öğle yemeğinden sonra Sam dolapta eski bir kutu oyunu buldu ve iki arkadaş oynamaya başladı. Yağmur durana kadar gülüp kurallar konusunda tartıştılar. O zamana gelindiğinde Alex çok daha rahat görünüyordu. Ayrılmadan önce yeniden geleceğine söz verdi. Sam, basit bir öğle yemeğinin yeni bir dostluğun başlamasına yardımcı olmasına sevindi.",
+    "text": "When Sam invited Alex to lunch, he did not realise how much the invitation would mean to him. Alex had moved to the city only a few weeks earlier and still did not know many people. On Sunday, he arrived at Sam’s house with a small box of cakes from a bakery near his flat. Sam’s parents welcomed him warmly, although Alex was quiet at first. After lunch, Sam found an old board game in a cupboard, and the two friends began to play. They laughed and disagreed about the rules until the rain stopped. By then, Alex seemed much more relaxed. Before leaving, he promised to visit again. Sam was glad they'd become friends.",
+    "tr": "Sam, Alex'i öğle yemeğine davet ettiğinde bu davetin onun için ne kadar önemli olacağını fark etmemişti. Alex yalnızca birkaç hafta önce şehre taşınmıştı ve hâlâ çok fazla insan tanımıyordu. Pazar günü dairesinin yakınındaki bir fırından aldığı küçük bir kutu kekle Sam'in evine geldi. Alex başlangıçta sessiz olsa da Sam'in ailesi onu sıcak karşıladı. Öğle yemeğinden sonra Sam dolapta eski bir kutu oyunu buldu ve iki arkadaş oynamaya başladı. Yağmur durana kadar gülüp kurallar konusunda tartıştılar. O zamana gelindiğinde Alex çok daha rahat görünüyordu. Ayrılmadan önce yeniden geleceğine söz verdi. Sam, Alex'le arkadaş olduklarına sevindi.",
     "words": [
       [
         "realise",
@@ -392,8 +392,8 @@ window.A2_STORIES = [
     "unit": "Travel",
     "type": "Hikâye",
     "title": "The Room at the End of the Hall",
-    "text": "Maya arrived at the old hotel just before sunset. The receptionist gave her a key and showed her a narrow staircase. Her room was at the end of a long hallway, with a small window overlooking the harbour. Later that evening, she heard someone playing the piano downstairs. The melody sounded familiar, although she could not remember where she had heard it before. The next morning, she asked the receptionist about the music. He explained that an elderly guest played the same tune every evening because it had been his wife’s favourite. Maya found the man sitting alone in the dining room and listened to his story. After thanking him, she realised that the hotel no longer felt like a strange place.",
-    "tr": "Maya eski otele gün batımından hemen önce vardı. Resepsiyon görevlisi ona bir anahtar verdi ve dar bir merdiveni gösterdi. Odası uzun bir koridorun sonundaydı; küçük penceresinden liman görünüyordu. O akşam daha sonra aşağı katta birinin piyano çaldığını duydu. Melodi tanıdık geliyordu ama daha önce nerede duyduğunu hatırlayamıyordu. Ertesi sabah resepsiyon görevlisine müziği sordu. Görevli, yaşlı bir misafirin aynı ezgiyi her akşam çaldığını, çünkü bunun eşinin en sevdiği melodi olduğunu açıkladı. Maya adamı yemek salonunda yalnız otururken buldu ve hikâyesini dinledi. Ona teşekkür ettikten sonra otelin artık yabancı bir yer gibi gelmediğini fark etti.",
+    "text": "Maya arrived at the old hotel just before sunset. The receptionist gave her a key and showed her a narrow staircase. Her room was at the end of a long hallway, with a small window overlooking the harbour. Later that evening, she heard someone playing the piano downstairs. The melody sounded familiar, although she could not remember where she had heard it before. The next morning, she asked the receptionist about the music. He explained that an elderly guest played the same tune every evening because it had been his wife’s favourite. Maya found the man sitting alone in the dining room and listened to his story. After hearing his story, Maya felt more at home in the hotel.",
+    "tr": "Maya eski otele gün batımından hemen önce vardı. Resepsiyon görevlisi ona bir anahtar verdi ve dar bir merdiveni gösterdi. Odası uzun bir koridorun sonundaydı; küçük penceresinden liman görünüyordu. O akşam daha sonra aşağı katta birinin piyano çaldığını duydu. Melodi tanıdık geliyordu ama daha önce nerede duyduğunu hatırlayamıyordu. Ertesi sabah resepsiyon görevlisine müziği sordu. Görevli, yaşlı bir misafirin aynı ezgiyi her akşam çaldığını, çünkü bunun eşinin en sevdiği melodi olduğunu açıkladı. Maya adamı yemek salonunda yalnız otururken buldu ve hikâyesini dinledi. Adamın hikâyesini dinledikten sonra Maya otelde kendini daha rahat hissetti.",
     "words": [
       [
         "sunset",
@@ -1168,8 +1168,8 @@ window.A2_STORIES = [
     "unit": "Neighbours",
     "type": "Hikâye",
     "title": "The New Neighbour",
-    "text": "A new family moved into the flat next door last week. Yesterday, I met their daughter Lily in the entrance hall. She was carrying two heavy bags up the stairs, so I offered to carry one of them. We talked while walking to her flat. Lily explained that her family had moved from Spain because her father had started a new job. She was hoping to find an English course and meet people in the neighbourhood. I recommended the community centre near the library, where evening classes were available. She thanked me and said she would visit it at the weekend. I was pleased that a small offer of help had made her first week easier.",
-    "tr": "Geçen hafta yan daireye yeni bir aile taşındı. Dün girişte kızları Lily ile tanıştım. Merdivenlerden iki ağır çanta çıkarıyordu, ben de çantalardan birini taşımayı teklif ettim. Dairesine doğru yürürken sohbet ettik. Lily, babası yeni bir işe başladığı için ailesinin İspanya'dan taşındığını açıkladı. Bir İngilizce kursu bulmayı ve mahallede insanlarla tanışmayı umuyordu. Ona kütüphanenin yakınındaki toplum merkezini önerdim; orada akşam dersleri vardı. Bana teşekkür etti ve hafta sonunda orayı ziyaret edeceğini söyledi. Küçük bir yardım teklifinin ilk haftasını kolaylaştırmasına sevindim.",
+    "text": "A new family moved into the flat next door last week. Yesterday, I met their daughter Lily in the entrance hall. She was carrying two heavy bags up the stairs, so I offered to carry one of them. We talked while walking to her flat. Lily explained that her family had moved from Spain because her father had started a new job. She was hoping to find an English course and meet people in the neighbourhood. I recommended the community centre near the library, where evening classes were available. She thanked me and said she would visit it at the weekend. I was glad I could make her first week a little easier.",
+    "tr": "Geçen hafta yan daireye yeni bir aile taşındı. Dün girişte kızları Lily ile tanıştım. Merdivenlerden iki ağır çanta çıkarıyordu, ben de çantalardan birini taşımayı teklif ettim. Dairesine doğru yürürken sohbet ettik. Lily, babası yeni bir işe başladığı için ailesinin İspanya'dan taşındığını açıkladı. Bir İngilizce kursu bulmayı ve mahallede insanlarla tanışmayı umuyordu. Ona kütüphanenin yakınındaki toplum merkezini önerdim; orada akşam dersleri vardı. Bana teşekkür etti ve hafta sonunda orayı ziyaret edeceğini söyledi. İlk haftasını biraz olsun kolaylaştırabildiğim için sevindim.",
     "words": [
       [
         "entrance hall",
@@ -1208,8 +1208,8 @@ window.A2_STORIES = [
         "mevcut; müsait"
       ],
       [
-        "pleased",
-        "memnun"
+        "glad",
+        "memnun; sevinmiş"
       ],
       [
         "first week",
@@ -2827,8 +2827,8 @@ window.A2_STORIES = [
     "unit": "Small decisions",
     "type": "Hikâye",
     "title": "The Umbrella on the Train",
-    "text": "Daniel was running late for work when he caught the train. He found an empty seat near the door and noticed a woman placing a blue umbrella beside it. At the next station, she got off in a hurry and left the umbrella behind. Daniel picked it up, hoping to return it before she disappeared into the crowd, but the doors had already closed. A small label attached to the handle showed the name of a school near his office. At lunchtime, he took the umbrella to the school reception. A teacher recognised it immediately: one of the parents had reported it missing that morning. Daniel left his details in case the owner wanted to thank him. He was pleased that a small effort had prevented the umbrella from being lost for good.",
-    "tr": "Daniel trene yetiştiğinde işe geç kalıyordu. Kapının yakınında boş bir koltuk buldu ve bir kadının mavi şemsiyesini yanına bıraktığını fark etti. Bir sonraki istasyonda kadın aceleyle indi ve şemsiyeyi geride bıraktı. Daniel şemsiyeyi alıp kadın kalabalığın içinde kaybolmadan önce geri vermeyi umdu; ancak kapılar çoktan kapanmıştı. Sapına iliştirilmiş küçük bir etikette ofisinin yakınındaki bir okulun adı yazıyordu. Öğle arasında şemsiyeyi okulun danışmasına götürdü. Bir öğretmen onu hemen tanıdı: Velilerden biri o sabah şemsiyeyi kayıp olarak bildirmişti. Sahibi kendisine teşekkür etmek isterse diye iletişim bilgilerini bıraktı. Küçük bir çabanın şemsiyenin tamamen kaybolmasını önlemiş olmasından memnundu.",
+    "text": "Daniel was running late for work when he caught the train. He found an empty seat near the door and noticed a woman placing a blue umbrella beside it. At the next station, she got off in a hurry and left the umbrella behind. Daniel picked it up, hoping to return it before she disappeared into the crowd, but the doors had already closed. A small label attached to the handle showed the name of a school near his office. At lunchtime, he took the umbrella to the school reception. A teacher recognised it immediately: one of the parents had reported it missing that morning. Daniel left his details in case the owner wanted to thank him. He was glad he'd been able to return the umbrella to the school.",
+    "tr": "Daniel trene yetiştiğinde işe geç kalıyordu. Kapının yakınında boş bir koltuk buldu ve bir kadının mavi şemsiyesini yanına bıraktığını fark etti. Bir sonraki istasyonda kadın aceleyle indi ve şemsiyeyi geride bıraktı. Daniel şemsiyeyi alıp kadın kalabalığın içinde kaybolmadan önce geri vermeyi umdu; ancak kapılar çoktan kapanmıştı. Sapına iliştirilmiş küçük bir etikette ofisinin yakınındaki bir okulun adı yazıyordu. Öğle arasında şemsiyeyi okulun danışmasına götürdü. Bir öğretmen onu hemen tanıdı: Velilerden biri o sabah şemsiyeyi kayıp olarak bildirmişti. Sahibi kendisine teşekkür etmek isterse diye iletişim bilgilerini bıraktı. Şemsiyeyi okula teslim edebildiği için sevindi.",
     "words": [
       [
         "running late",
