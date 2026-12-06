@@ -102,6 +102,10 @@ The following issues raised in the first pass are now corrected in the current s
 
 These corrections are verified in the current source code; the original first-pass notes should not be read as outstanding defects.
 
+### Placement screening — implementation status
+
+The PATHWAY overview now renders a 24-question written screening test across A1–B2 (A1: 7, A2: 8, B1: 4, B2: 5). It reports a suggested starting level using a sequential 70% threshold for each preceding band. It samples grammar, vocabulary and reading only; it does not score spoken production, authentic listening comprehension or writing. The result is explicitly described in the interface as a preliminary written recommendation, not a CEFR certificate or definitive placement decision.
+
 ### Remaining priorities
 1. **P1 — four-skill assessment:** The course still needs a systematic, level-appropriate sequence of reading, listening, speaking and writing tasks. Record each skill separately and distinguish assessed results from unassessed skills.
 2. **P1 — pronunciation and listening evidence:** Add actual audio or repeatable listening tasks where pronunciation/listening outcomes are claimed. Text-only recognition questions are not a substitute for listening or spoken production.
