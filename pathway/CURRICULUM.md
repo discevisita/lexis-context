@@ -74,11 +74,11 @@ Every complete lesson should contain:
 - Reading, listening, speaking and writing must be assessed separately and reflected in the learner dashboard.
 - The dashboard must distinguish measured results from skills that have not yet been assessed.
 
-## Initial implementation status
-- The first app shell is in `pathway/index.html`.
-- It currently contains 11 initial grammar lessons from A1+ through B1, level and skill filters, lesson quizzes, local progress storage and a dashboard.
-- The current lesson score records the lesson's actual category (grammar); other skill charts remain unassessed until authentic tasks are implemented.
-- The full programme above is the curriculum roadmap, not a claim that every listed lesson is already built.
+## Verified implementation status
+
+The active `lessons` array is assembled from 11 core lessons plus 25 records in `expandedCourse`, for **36 implemented lesson records**: 9 A1, 11 A2, 9 B1 and 7 B2. The roadmap and active application data are therefore aligned at the lesson-count level. Each lesson is shown with a level-specific CEFR communicative outcome in the lesson view.
+
+Implementation is not the same as full four-skill assessment: the current lesson bank is still primarily lesson/topic practice with selected listening and speaking supports. The dashboard must not imply that unassessed skills have been measured. Level completion requires a mixed-skills checkpoint.
 
 ## Reference framework
 - Council of Europe, CEFR Companion Volume (2020): https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions

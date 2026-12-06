@@ -45,13 +45,15 @@ Do not infer a learner's overall CEFR level from a single grammar quiz or vocabu
 - Preserve stable IDs and learner progress when correcting or splitting cards.
 - Keep level metadata and filters consistent across all modules.
 
-## Baseline findings (repository inspection)
+## Verified baseline findings — 6 December 2026
 
-- PATHWAY currently contains 36 lesson records: 9 A1, 11 A2, 9 B1 and 7 B2. This is a useful four-level spine, but the published curriculum blueprint needs to describe B2 explicitly and align lesson outcomes with the full four-skill CEFR profile.
-- CONTEXT currently has 100 level-tagged story records in the A2/B1 bands: 74 A2 and 26 B1. The story bank should be checked for A1 and B2 coverage if the module is intended to support the full A1–B2 pathway.
+- PATHWAY contains **36 active lesson records** when the core `lessons` array and `expandedCourse` records are combined: 9 A1, 11 A2, 9 B1 and 7 B2. The earlier 11-lesson baseline counted only the core array and omitted 25 expanded records that are inserted into the active course at runtime. This earlier statement was incomplete and is corrected here.
+- The course now supplies a CEFR communicative outcome for each implemented lesson ID. These are editorial can-do summaries, not official Council of Europe descriptor quotations or independent certification.
+- PATHWAY's four-skill assessment remains incomplete. Listening practice is present for selected lessons only; speaking/writing production and receptive skills are not yet measured systematically for every level.
+- CONTEXT currently has 100 level-tagged story records in the A2/B1 bands: 74 A2 and 26 B1. A1 and B2 coverage remains a gap for full-pathway alignment.
 - Shared language data contains 767 explicit A1–B2 level tags: 20 A1, 505 A2, 214 B1 and 28 B2. This distribution is strongly concentrated in A2; it should not be interpreted as a balanced level distribution or as corpus frequency.
-- Lexis includes multiple card families (words, verbs/patterns, expressions, structures, pronouns, tenses and sentences). A single level assigned to a polysemous headword may be misleading where senses differ.
-- CONTENT_STANDARD.md already records an important limitation: a model-assisted review is not the same as a full human bilingual/native-speaker proofread, and exact corpus ranking has not been established.
+- Lexis includes multiple card families (words, verbs/patterns, expressions, structures, pronouns, tenses and sentences). Polysemous headwords may need sense-level labels.
+- A model-assisted review is not a full human bilingual/native-speaker proofread; exact corpus ranking has not been established.
 
 ## Priority improvement plan
 
@@ -86,3 +88,10 @@ Specific editorial findings:
 - Current lesson records are grammar-led and use multiple-choice quizzes; they do not yet evidence balanced reading, listening, speaking and writing assessment.
 
 These findings are first-pass editorial checks, not professional certification or a complete human review of every lesson item. See the PATHWAY curriculum blueprint for priorities.
+
+
+## PATHWAY follow-up — complete CEFR outcome coverage
+
+The 36 implemented lesson IDs now each have a level-specific communicative outcome in the lesson view. This improves transparency about what learners should be able to do after a lesson. The outcomes are editorial summaries informed by CEFR principles, not official descriptor quotations.
+
+Remaining work: add systematic skill-specific tasks and evidence for reading, listening, spoken interaction/production and writing at each level; validate every item and distractor; and test filters, progression and saved progress in a real browser.
