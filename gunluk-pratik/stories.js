@@ -3497,8 +3497,8 @@ window.A2_STORIES = [
         "rakamlar; veriler"
       ],
       [
-        "connected ... to",
-        "...e bağladı"
+        "connected her laptop to",
+        "dizüstü bilgisayarını ...e bağladı"
       ],
       [
         "meeting-room screen",
@@ -3513,8 +3513,8 @@ window.A2_STORIES = [
         "paniğe kapılmaya başladı"
       ],
       [
-        "damage the proposal",
-        "teklife zarar vermek"
+        "damage the team's proposal",
+        "ekibin teklifine zarar vermek"
       ],
       [
         "colleague",
@@ -3675,12 +3675,12 @@ window.A2_STORIES = [
         "neredeyse tanıyamadı"
       ],
       [
-        "second-hand",
-        "ikinci el"
-      ],
-      [
         "saved his pocket money",
         "harçlığını biriktirdi"
+      ],
+      [
+        "second-hand",
+        "ikinci el"
       ],
       [
         "several kilometres",
@@ -4051,8 +4051,8 @@ window.A2_STORIES = [
         "sipariş fişleri"
       ],
       [
-        "group ... by",
-        "...e göre gruplamak"
+        "group the order slips by table number",
+        "sipariş fişlerini masa numarasına göre gruplamak"
       ],
       [
         "keep track of",
