@@ -893,7 +893,7 @@ function buildFourSkillPractice(l){
  const ex=(Array.isArray(l.examples)?l.examples:[]).filter(x=>Array.isArray(x)&&x[0]).slice(0,4);
  const sample=ex.length?ex.map(x=>x[0]):["I need a little more time.","Could you explain that, please?"];
  const done=progress[l.id]?.skillsCompleted||[];
- const safe=v=>String(v??"").replace(/[&<>\"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",\"\"":"&quot;"}[c]));
+ const safe=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  return '<section class="four-skill-practice"><h3>Dört beceri uygulaması</h3><p>Bu bölüm ders testinden ayrıdır. Önce görevi yap, ardından öz değerlendirmeni kaydet. İşaretleme öğretmen puanı değildir.</p>'+
  '<article class="skill-task"><h4>1. Reading · Anlamı yakala</h4><p>Örnekleri önce hızlıca oku, sonra ayrıntıları incele. Her cümlede kim/ne hakkında konuşulduğunu ve hangi bilginin verildiğini kendi sözlerinle açıkla.</p>'+sample.slice(0,3).map((x,i)=>'<p><b>'+(i+1)+'.</b> '+safe(x)+'</p>').join('')+'<p>Kontrol: Türkçe karşılığa bakmadan ana fikri açıklayabiliyor musun?</p></article>'+
  '<article class="skill-task"><h4>2. Listening · Önce dinle, sonra doğrula</h4><p>Metni görmeden dinle. İlk dinlemede genel anlamı, ikinci dinlemede fiil biçimlerini ve ayrıntıları yakala.</p><button type="button" class="btn secondary" data-skill-listen>Örnekleri dinle</button><button type="button" class="btn secondary" data-skill-transcript>Metni göster</button><div class="skill-transcript" hidden>'+sample.map((x,i)=>'<p>'+(i+1)+'. '+safe(x)+'</p>').join('')+'</div><p class="meta">Ses, cihazın metin okuma özelliğiyle üretilir; gerçek konuşmacı kaydı değildir.</p></article>'+
