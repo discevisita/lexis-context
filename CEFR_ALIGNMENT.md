@@ -72,3 +72,17 @@ A release may be described as **CEFR-aligned** only when:
 - unresolved editorial limitations are disclosed.
 
 A release must not be described as CEFR-certified or professionally certified without independent expert assessment.
+
+
+## PATHWAY first-pass findings — 6 December 2026
+
+A direct inspection of the live lesson array in `pathway/js/app.js` confirms **11 implemented lessons**, not 36: 4 A1, 6 A2 and 1 B1; B2 has no implemented lesson record. The wider curriculum blueprint is a roadmap only.
+
+Specific editorial findings:
+- `a2-04` names `have to` in its intended scope but does not adequately teach it in the lesson topics/examples. Add it and contrast `mustn't` (prohibition) with `don't have to` (absence of obligation), or narrow the title.
+- `a1-04` teaches regular `-ed` spelling but needs a listening/pronunciation objective for /t/, /d/ and /ɪd/.
+- `a2-03` should include `some` in common offer/request questions, not imply an absolute affirmative-versus-question rule.
+- `a2-01` should frame `will` and `be going to` as context-sensitive tendencies, not a rigid rule.
+- Current lesson records are grammar-led and use multiple-choice quizzes; they do not yet evidence balanced reading, listening, speaking and writing assessment.
+
+These findings are first-pass editorial checks, not professional certification or a complete human review of every lesson item. See the PATHWAY curriculum blueprint for priorities.
