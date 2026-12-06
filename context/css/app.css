@@ -194,3 +194,72 @@ button.module-title-pill{cursor:pointer}
  .module-title-pill{min-height:48px!important;min-width:142px;padding:7px 18px!important}
  .module-title-pill strong{font-size:17px!important}
 }
+
+
+/* Centered module + level pill in the exact top-center position previously used by LINGUA. */
+.platform-home-wrap.module-top-wrap{
+ position:sticky!important;
+ top:0!important;
+ z-index:300!important;
+ display:flex!important;
+ justify-content:center!important;
+ align-items:center!important;
+ width:100%!important;
+ min-height:76px;
+ margin:0 0 18px!important;
+ padding:8px 0!important;
+ background:linear-gradient(180deg,rgba(20,29,46,.98),rgba(20,29,46,.9))!important;
+ -webkit-backdrop-filter:blur(12px);
+ backdrop-filter:blur(12px);
+}
+.module-top-pill{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+ min-height:58px;
+ padding:8px 12px 8px 22px;
+ border:1px solid rgba(160,184,235,.5);
+ border-radius:999px;
+ background:linear-gradient(135deg,rgba(63,83,128,.92),rgba(31,43,66,.98));
+ color:#f5f7ff;
+ box-shadow:0 7px 20px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.1);
+}
+.module-top-title{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ padding:0!important;
+ margin:0!important;
+ border:0!important;
+ background:transparent!important;
+ color:#f5f7ff!important;
+ font:900 16px/1.1 system-ui!important;
+ letter-spacing:.14em!important;
+ white-space:nowrap;
+}
+button.module-top-title{cursor:pointer}
+.module-top-level{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ min-width:56px;
+ min-height:40px;
+ padding:6px 12px;
+ border:1px solid #8FA9D3;
+ border-radius:13px;
+ background:linear-gradient(145deg,#344C70,#243752);
+ color:#F5F8FF;
+ font-size:16px;
+ line-height:1;
+ font-weight:900;
+ box-shadow:0 0 0 2px rgba(143,169,211,.12);
+ white-space:nowrap;
+}
+.module-header-row,.module-name-wrap{display:none!important}
+@media(max-width:700px){
+ .platform-home-wrap.module-top-wrap{min-height:76px;padding:7px 0;margin-bottom:16px!important}
+ .module-top-pill{min-height:58px;padding:8px 11px 8px 20px;gap:11px}
+ .module-top-title{font-size:16px!important}
+ .module-top-level{min-width:56px;min-height:40px;font-size:16px}
+}
