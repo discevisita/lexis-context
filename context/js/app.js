@@ -173,3 +173,11 @@ $("prevReadTop").onclick=()=>navigateStory(-1);
 $("nextReadTop").onclick=()=>navigateStory(1);
 renderRead();renderProgress();
 })();
+
+
+// Register the platform-wide service worker when this module is opened directly.
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('../sw.js').catch(() => {});
+  }, { once: true });
+}
