@@ -817,7 +817,7 @@ window.TENSE_LESSONS = [
     "forms": "Olumlu: Özne + had + V3\nOlumsuz: Özne + had not + V3\nSoru: Had + özne + V3?",
     "markers": "before, after, by the time, already, never",
     "examples": "The train had left before we arrived. — Biz varmadan önce tren hareket etmişti.\nI hadn't booked a room. — Oda ayırtmamıştım.\nHad they eaten before the show? — Gösteriden önce yemek yemişler miydi?",
-    "note": "Bütün öznelerle had kullanılır. Daha önce gerçekleşen olay Past Perfect, sonraki olay çoğunlukla Simple Past olur.",
+    "note": "Had, have fiilinin geçmiş biçimidir. Past Perfect yapısında yardımcı fiil olarak kullanılır ve ardından ana fiilin V3 biçimi gelir: had + V3. Bütün öznelerle had kullanılır. Daha önce gerçekleşen olay Past Perfect, sonraki olay çoğunlukla Simple Past olur.",
     "contrast": "Simple Past geçmiş olayları anlatır; Past Perfect geçmişteki daha eski olayı işaretler."
   },
   {
