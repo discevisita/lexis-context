@@ -250,6 +250,7 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 <footer class="foot">PATHWAY · Özgün ders içeriği · CEFR hedefleriyle uyumlu tasarım</footer>
 </main>
 <script src="../shared-language-data.js?v=1"></script>
+<script src="../shared-learning-store.js?v=1"></script>
 <script>
 const lessons=[
 {id:"a1-01",level:"A1",title:"Present Simple: günlük rutinler",category:"grammar",minutes:25,goal:"Günlük alışkanlıklarını, rutinlerini ve genel gerçekleri doğru özne-fiil uyumuyla anlatabilmek.",topics:["I / you / we / they ve he / she / it","Olumlu cümlede -s / -es","Olumsuz ve soru cümlelerinde do / does"],explain:"Present Simple; alışkanlıkları, tekrar eden işleri ve genel gerçekleri anlatır. I, you, we, they ile fiilin yalın hâli kullanılır. He, she, it ile olumlu cümlede fiile genellikle -s veya -es eklenir. Olumsuz ve soru cümlelerinde does kullanıldığında ana fiil yalın hâle döner.",examples:[["I usually have breakfast at seven.","Genellikle saat yedide kahvaltı yaparım."],["My brother works in a hotel.","Erkek kardeşim bir otelde çalışıyor."],["She doesn't drive to work.","İşe arabayla gitmez."],["What time do you start work?","İşe saat kaçta başlarsın?"]],formula:"I / You / We / They + V1  ·  He / She / It + V-s  ·  Do / Does + subject + V1?",quiz:[{q:"My sister ___ English every evening.",opts:["study","studies","studying"],a:1,why:"My sister = she. Olumlu Present Simple cümlesinde fiile -ies gelir: studies."},{q:"___ your parents live in Ankara?",opts:["Do","Does","Are"],a:0,why:"Your parents çoğul özne olduğu için soru yardımcı fiili do kullanılır."},{q:"He doesn't ___ coffee.",opts:["drinks","drink","drinking"],a:1,why:"Doesn't sonrasında ana fiil yalın hâlde kullanılır: drink."}]},
@@ -282,12 +283,12 @@ const placementItems=[
 {area:"Dilbilgisi",q:"I'm going to ___ my hotel online.",o:["book","booking","booked"],a:0,why:"Be going to yapısından sonra fiilin yalın hâli gelir."}
 ];
 const labels={grammar:"Dilbilgisi",vocabulary:"Kelime",reading:"Okuma",listening:"Dinleme",speaking:"Konuşma",writing:"Yazma"};
-const key="pathway_progress_v1";let progress={};try{progress=JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
+const key="pathway_progress_v1";let progress={};try{progress=(window.LEARNING_PLATFORM_DB&&window.LEARNING_PLATFORM_DB.getModule("pathway"))||JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
  // Önceki test sürümlerinden kalan hatalı tamamlandı işaretini bir kez temizle.
  const progressFixKey="pathway_progress_fix_a1_01_v1";
  if(!localStorage.getItem(progressFixKey)){
   if(progress["a1-01"]){progress["a1-01"].completed=false;delete progress["a1-01"].score;}
-  localStorage.setItem(key,JSON.stringify(progress));
+  if(window.LEARNING_PLATFORM_DB)window.LEARNING_PLATFORM_DB.setModule("pathway",progress);else localStorage.setItem(key,JSON.stringify(progress));
   localStorage.setItem(progressFixKey,"1");
  }
  // Tamamlandı durumu yalnızca geçerli bir başarı puanıyla korunur.
@@ -1070,7 +1071,7 @@ const modelDialogues={
 
 let topicFilter="all",activeLesson=null;
 const $=id=>document.getElementById(id);
-function save(){localStorage.setItem(key,JSON.stringify(progress))}
+function save(){if(window.LEARNING_PLATFORM_DB)window.LEARNING_PLATFORM_DB.setModule("pathway",progress);else localStorage.setItem(key,JSON.stringify(progress))}
 function renderBars(){const skills=["grammar","vocabulary","reading","listening","speaking","writing"];const vals=skills.map(s=>{const done=Object.values(progress).filter(p=>p.completed&&p.skills&&p.skills.includes(s)).length;return Math.min(100,done*25)});$("skillBars").innerHTML=skills.map((s,i)=>'<div class="barline"><span>'+labels[s]+'</span><div class="track"><i style="width:'+vals[i]+'%"></i></div><b>'+vals[i]+'%</b></div>').join("");const levels=["A1","A2","B1","B2"];$("levelBars").innerHTML=levels.map(l=>{const total=lessons.filter(x=>x.level===l).length,done=lessons.filter(x=>x.level===l&&progress[x.id]?.completed).length;return '<div class="barline"><span>'+l+'</span><div class="track"><i style="width:'+(total?done/total*100:0)+'%"></i></div><b>'+done+'/'+total+'</b></div>'}).join("");const completed=lessons.filter(x=>progress[x.id]?.completed).length,pct=Math.round(completed/lessons.length*100),scores=Object.values(progress).filter(p=>typeof p.score==="number").map(p=>p.score);$("doneCount").textContent=completed;$("totalCount").textContent=lessons.length;$("overallScore").textContent=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length)+"%":"—";$("statusText").textContent=completed===0?"Başlangıç":completed===lessons.length?"Tamamlandı":"Devam ediyor";$("progressPct").textContent=pct+"%";$("progressRing").style.background="conic-gradient(var(--green) "+pct*3.6+"deg,#33445d 0deg)";$("progressCaption").textContent=completed+" / "+lessons.length+" ders tamamlandı. Küçük ama düzenli adımlarla ilerle."}
 let selectedLevel=null;
 function syncGlobalBack(){
