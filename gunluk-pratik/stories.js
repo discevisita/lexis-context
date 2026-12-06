@@ -2576,6 +2576,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Taze ekmek kokusu onu çay davetini kabul etmeye ikna ediyor."
+      },
+      {
+        "q": "Where did Mr Harris live?",
+        "a": [
+          "In a small house at the end of the road",
+          "In a large apartment",
+          "Above a bakery"
+        ],
+        "c": 0,
+        "why": "Mr Harris yolun sonundaki küçük bir evde tek başına yaşıyordu."
+      },
+      {
+        "q": "How often did he speak to his neighbours?",
+        "a": [
+          "Rarely",
+          "Every day",
+          "Only at weekends"
+        ],
+        "c": 0,
+        "why": "Komşularıyla nadiren konuşurdu ama onlara el sallardı."
+      },
+      {
+        "q": "What happened one cold afternoon?",
+        "a": [
+          "The electricity went off in several houses",
+          "The heating broke in one room",
+          "A storm damaged the roof"
+        ],
+        "c": 0,
+        "why": "Birçok evde elektrik kesildi."
+      },
+      {
+        "q": "Who noticed that Mr Harris's windows were dark?",
+        "a": [
+          "Amira",
+          "The electricity worker",
+          "A shopkeeper"
+        ],
+        "c": 0,
+        "why": "Genç komşusu Amira karanlık pencereleri fark etti."
+      },
+      {
+        "q": "What did Mr Harris say when he opened the door?",
+        "a": [
+          "He was perfectly fine",
+          "He needed a doctor",
+          "He was waiting for his family"
+        ],
+        "c": 0,
+        "why": "Kalın bir palto giymişti ve iyi olduğunu söyledi."
+      },
+      {
+        "q": "Why did Amira invite him inside?",
+        "a": [
+          "To keep him warm while the electricity was being repaired",
+          "To help him move house",
+          "To look at his photographs"
+        ],
+        "c": 0,
+        "why": "Elektrik şirketi sorunu çözerken onu sıcak mutfağında çaya davet etti."
+      },
+      {
+        "q": "What did Mr Harris talk about over tea?",
+        "a": [
+          "The town before the new buildings appeared",
+          "His job at the electricity company",
+          "His next holiday"
+        ],
+        "c": 0,
+        "why": "Çay içerken yeni binalar yapılmadan önceki kasabayı anlattı."
       }
     ],
     "prompt": "Birine küçük bir iyilik yaptığın veya birinden iyilik gördüğün bir olayı anlat.",
@@ -2634,6 +2704,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Dosyayı zamanında buldu ve sunumu sorunsuz geçti."
+      },
+      {
+        "q": "What was Priya preparing for?",
+        "a": [
+          "An important meeting",
+          "A job interview",
+          "A family celebration"
+        ],
+        "c": 0,
+        "why": "Priya önemli bir toplantı için sunumunu hazırlıyordu."
+      },
+      {
+        "q": "What equipment did she connect to her laptop?",
+        "a": [
+          "A screen",
+          "A printer",
+          "A camera"
+        ],
+        "c": 0,
+        "why": "Dizüstü bilgisayarını ekrana bağladı."
+      },
+      {
+        "q": "Where did Priya first look for the missing file?",
+        "a": [
+          "On her laptop",
+          "In the meeting room",
+          "On a colleague's desk"
+        ],
+        "c": 0,
+        "why": "Önce bilgisayarında dosyayı aradı."
+      },
+      {
+        "q": "Which two places did she check next?",
+        "a": [
+          "Her email and cloud folder",
+          "The printer and the office phone",
+          "Her calendar and browser"
+        ],
+        "c": 0,
+        "why": "E-postasını ve bulut klasörünü kontrol etti."
+      },
+      {
+        "q": "When had Priya sent a copy to her colleague?",
+        "a": [
+          "The previous evening",
+          "That morning",
+          "A week earlier"
+        ],
+        "c": 0,
+        "why": "Yedek kopyayı önceki akşam iş arkadaşına göndermişti."
+      },
+      {
+        "q": "Where did the colleague find the file?",
+        "a": [
+          "In his inbox",
+          "On a USB drive",
+          "In a shared office folder"
+        ],
+        "c": 0,
+        "why": "İş arkadaşı dosyayı gelen kutusunda buldu."
+      },
+      {
+        "q": "When did Priya download the file?",
+        "a": [
+          "Just before the meeting began",
+          "After the meeting",
+          "During her lunch break"
+        ],
+        "c": 0,
+        "why": "Dosyayı toplantı başlamadan hemen önce indirdi."
       }
     ],
     "prompt": "Bir sorunla karşılaştığında onu nasıl çözdüğünü anlat.",
@@ -2689,6 +2829,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Anna babasının bisiklete binmeyi sevdiğini bilmiyordu."
+      },
+      {
+        "q": "What was Anna doing when she found the photograph?",
+        "a": [
+          "Cleaning her parents' house",
+          "Moving into a new flat",
+          "Looking for a bicycle"
+        ],
+        "c": 0,
+        "why": "Anna ailesinin evini temizlerken fotoğrafı buldu."
+      },
+      {
+        "q": "Where was the photograph?",
+        "a": [
+          "Inside a wooden drawer",
+          "On a bookshelf",
+          "In a photo album"
+        ],
+        "c": 0,
+        "why": "Fotoğraf ahşap bir çekmecenin içindeydi."
+      },
+      {
+        "q": "Who was standing beside the bicycle?",
+        "a": [
+          "Anna's father",
+          "Her grandfather",
+          "Her brother"
+        ],
+        "c": 0,
+        "why": "Fotoğrafta babası bisikletin yanında duruyordu."
+      },
+      {
+        "q": "How did her father look in the photograph?",
+        "a": [
+          "Very young and happy",
+          "Tired and worried",
+          "Angry"
+        ],
+        "c": 0,
+        "why": "Babası fotoğrafta genç ve genişçe gülümsüyordu."
+      },
+      {
+        "q": "How long had he saved for the bicycle?",
+        "a": [
+          "Almost a year",
+          "A few weeks",
+          "Two years"
+        ],
+        "c": 0,
+        "why": "Bisikleti almak için neredeyse bir yıl para biriktirmişti."
+      },
+      {
+        "q": "How did he use the bicycle?",
+        "a": [
+          "He rode it to school every day",
+          "He used it only on holidays",
+          "He rented it to friends"
+        ],
+        "c": 0,
+        "why": "Kışın bile her gün okula bisikletle giderdi."
+      },
+      {
+        "q": "What did Anna learn about her father?",
+        "a": [
+          "He had enjoyed cycling when he was young",
+          "He had never owned a bicycle",
+          "He had worked in a bicycle shop"
+        ],
+        "c": 0,
+        "why": "Anna babasının bisiklete binmeyi sevdiğini öğrendi."
       }
     ],
     "prompt": "Ailenden birinin geçmişte yaptığı ama senin sonradan öğrendiğin bir şeyi anlat.",
@@ -2746,6 +2956,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Dükkân sahibi hatasını fark etmiş olabileceği için endişeliydi ve rahatladı."
+      },
+      {
+        "q": "What had Sam bought before noticing the mistake?",
+        "a": [
+          "A newspaper",
+          "A bus ticket",
+          "A sandwich"
+        ],
+        "c": 0,
+        "why": "Sam gazete aldıktan sonra fazla para üstü verildiğini fark etti."
+      },
+      {
+        "q": "Where did he count the coins again?",
+        "a": [
+          "Outside the shop",
+          "On the bus",
+          "At home"
+        ],
+        "c": 0,
+        "why": "Dükkânın dışında durup paraları yeniden saydı."
+      },
+      {
+        "q": "Why was Sam in a hurry?",
+        "a": [
+          "He wanted to catch the bus",
+          "He was late for work",
+          "He had an appointment"
+        ],
+        "c": 0,
+        "why": "Otobüse yetişmek için acele ediyordu."
+      },
+      {
+        "q": "What did Sam consider doing for a few seconds?",
+        "a": [
+          "Keeping the extra change",
+          "Buying another newspaper",
+          "Asking for a receipt"
+        ],
+        "c": 0,
+        "why": "Kısa bir süre fazla parayı tutmayı düşündü."
+      },
+      {
+        "q": "What reminded Sam of the shopkeeper's kindness?",
+        "a": [
+          "The way she had helped an elderly customer",
+          "The discount she had offered",
+          "A message on the door"
+        ],
+        "c": 0,
+        "why": "Dükkân sahibinin az önce yaşlı müşteriye dikkatle yardım ettiğini hatırladı."
+      },
+      {
+        "q": "What did Sam do with the extra coins?",
+        "a": [
+          "He returned them",
+          "He gave them to another customer",
+          "He left them on the pavement"
+        ],
+        "c": 0,
+        "why": "Fazla parayı dükkâna geri götürdü."
+      },
+      {
+        "q": "Why did the shopkeeper look relieved?",
+        "a": [
+          "She had been worried she made a mistake",
+          "She had lost her bus pass",
+          "She thought the shop was closing"
+        ],
+        "c": 0,
+        "why": "Yanlış para üstü vermiş olabileceğinden endişeleniyordu."
       }
     ],
     "prompt": "Doğru olanı yapmakla kolay olanı yapmak arasında kaldığın bir durumu anlat.",
@@ -2804,6 +3084,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Luis sipariş fişlerini düzenlemeyi gösterip yeniden denemesine izin veriyor."
+      },
+      {
+        "q": "What job was Isabel starting?",
+        "a": [
+          "Waitress",
+          "Receptionist",
+          "Shop assistant"
+        ],
+        "c": 0,
+        "why": "Isabel kafede garson olarak ilk gününe başlıyordu."
+      },
+      {
+        "q": "How early did she arrive?",
+        "a": [
+          "Twenty minutes",
+          "Ten minutes",
+          "Forty minutes"
+        ],
+        "c": 0,
+        "why": "İşe yirmi dakika erken geldi."
+      },
+      {
+        "q": "Where had Isabel practised carrying a tray?",
+        "a": [
+          "At home",
+          "At the café",
+          "At a training centre"
+        ],
+        "c": 0,
+        "why": "Gerçek işe başlamadan önce evde tepsi taşımayı çalışmıştı."
+      },
+      {
+        "q": "What happened during the breakfast rush?",
+        "a": [
+          "She mixed up two orders",
+          "She forgot to open the café",
+          "She dropped a tray of food"
+        ],
+        "c": 0,
+        "why": "Kahvaltı yoğunluğunda iki siparişi karıştırdı."
+      },
+      {
+        "q": "Who noticed Isabel was worried?",
+        "a": [
+          "Luis, an older waiter",
+          "The café manager",
+          "A customer"
+        ],
+        "c": 0,
+        "why": "Luis adlı deneyimli garson onun endişeli olduğunu fark etti."
+      },
+      {
+        "q": "What did Luis teach her?",
+        "a": [
+          "How to organise the tickets",
+          "How to cook the breakfast",
+          "How to clean the tables"
+        ],
+        "c": 0,
+        "why": "Sipariş fişlerini düzenlemeyi gösterdi."
+      },
+      {
+        "q": "Why was Isabel proud when she went home?",
+        "a": [
+          "She had not given up",
+          "She had served the most customers",
+          "She had finished work early"
+        ],
+        "c": 0,
+        "why": "Zorlanmasına rağmen pes etmediği için gurur duydu."
       }
     ],
     "prompt": "Yeni başladığın bir işte veya öğrenirken yaptığın ilk hatayı anlat.",
@@ -2859,6 +3209,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Otel rezervasyon onayını gösteriyor."
+      },
+      {
+        "q": "What does the border officer ask to see first?",
+        "a": [
+          "The traveller's passport",
+          "A hotel receipt",
+          "A driving licence"
+        ],
+        "c": 0,
+        "why": "Görevli ilk olarak pasaportu görmek istiyor."
+      },
+      {
+        "q": "What is the purpose of the traveller's visit?",
+        "a": [
+          "Tourism",
+          "Business",
+          "Study"
+        ],
+        "c": 0,
+        "why": "Yolcu turizm amacıyla geldiğini söylüyor."
+      },
+      {
+        "q": "Which city does the traveller plan to visit?",
+        "a": [
+          "London",
+          "Manchester",
+          "Edinburgh"
+        ],
+        "c": 0,
+        "why": "Londra'yı ve bazı müzeleri ziyaret etmeyi planlıyor."
+      },
+      {
+        "q": "How long will the traveller stay?",
+        "a": [
+          "Ten days",
+          "Seven days",
+          "Two weeks"
+        ],
+        "c": 0,
+        "why": "Yolcu on gün kalacağını belirtiyor."
+      },
+      {
+        "q": "When is the return ticket?",
+        "a": [
+          "Next Sunday",
+          "Tomorrow",
+          "Next Friday"
+        ],
+        "c": 0,
+        "why": "Dönüş bileti gelecek pazar için."
+      },
+      {
+        "q": "Who is travelling with the visitor?",
+        "a": [
+          "His wife",
+          "His brother",
+          "A colleague"
+        ],
+        "c": 0,
+        "why": "Yolcu eşiyle seyahat ettiğini söylüyor."
+      },
+      {
+        "q": "What does the traveller show as proof of accommodation?",
+        "a": [
+          "A hotel booking confirmation",
+          "A train timetable",
+          "A restaurant reservation"
+        ],
+        "c": 0,
+        "why": "King's Cross yakınındaki otel rezervasyon onayını gösteriyor."
       }
     ],
     "prompt": "Pasaport kontrolünde sorulabilecek üç soruya kendi seyahat bilgilerinle cevap ver."
@@ -2915,6 +3335,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Balığın patatessiz hazırlanmasını istiyor."
+      },
+      {
+        "q": "For how many people is the reservation?",
+        "a": [
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "c": 0,
+        "why": "Misafir Demir adına iki kişilik masa ayırttığını söylüyor."
+      },
+      {
+        "q": "What does the waiter recommend?",
+        "a": [
+          "Grilled fish with vegetables",
+          "Chicken soup",
+          "Mushroom pizza"
+        ],
+        "c": 0,
+        "why": "Garson sebzelerle servis edilen ızgara balığı öneriyor."
+      },
+      {
+        "q": "What does the guest ask about the fish?",
+        "a": [
+          "Whether it is spicy",
+          "Whether it contains cheese",
+          "Whether it is expensive"
+        ],
+        "c": 0,
+        "why": "Misafir balığın acı olup olmadığını soruyor."
+      },
+      {
+        "q": "What does the guest choose as a starter?",
+        "a": [
+          "Tomato soup",
+          "Green salad",
+          "Garlic bread"
+        ],
+        "c": 0,
+        "why": "Başlangıç olarak domates çorbası seçiyor."
+      },
+      {
+        "q": "What does the guest drink?",
+        "a": [
+          "Still water",
+          "Sparkling water",
+          "Orange juice"
+        ],
+        "c": 0,
+        "why": "Misafir durgun su istiyor."
+      },
+      {
+        "q": "How does the guest want the fish served?",
+        "a": [
+          "Without potatoes",
+          "Without vegetables",
+          "With extra rice"
+        ],
+        "c": 0,
+        "why": "Ana yemeğini patatessiz istiyor."
+      },
+      {
+        "q": "When does the guest ask for the bill?",
+        "a": [
+          "When they have finished",
+          "Before ordering",
+          "As soon as they sit down"
+        ],
+        "c": 0,
+        "why": "Yemeklerini bitirdiklerinde hesabı istemeyi söylüyor."
       }
     ],
     "prompt": "Restoranda sevmediğin bir malzemeyi söyleyerek sipariş ver."
@@ -2970,6 +3460,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Asansör köşeyi dönünce solda."
+      },
+      {
+        "q": "How long is the guest staying at the hotel?",
+        "a": [
+          "Three nights",
+          "Two nights",
+          "One week"
+        ],
+        "c": 0,
+        "why": "Misafirin üç gecelik rezervasyonu var."
+      },
+      {
+        "q": "What type of room has the guest booked?",
+        "a": [
+          "A double room with breakfast",
+          "A single room without breakfast",
+          "A family suite"
+        ],
+        "c": 0,
+        "why": "Çift kişilik oda ve kahvaltı rezervasyonu yapılmış."
+      },
+      {
+        "q": "What document does reception request?",
+        "a": [
+          "A passport",
+          "A driving licence",
+          "A credit card statement"
+        ],
+        "c": 0,
+        "why": "Resepsiyon görevlisi pasaportunu görmek istiyor."
+      },
+      {
+        "q": "Where is breakfast served?",
+        "a": [
+          "On the first floor",
+          "In the lobby",
+          "On the top floor"
+        ],
+        "c": 0,
+        "why": "Kahvaltı birinci katta servis ediliyor."
+      },
+      {
+        "q": "What time does breakfast begin?",
+        "a": [
+          "Seven",
+          "Six",
+          "Eight"
+        ],
+        "c": 0,
+        "why": "Kahvaltı sabah yedide başlıyor."
+      },
+      {
+        "q": "When is check-out?",
+        "a": [
+          "At eleven in the morning",
+          "At ten in the morning",
+          "At noon"
+        ],
+        "c": 0,
+        "why": "Çıkış saati sabah on bir."
+      },
+      {
+        "q": "Where can the guest find the Wi-Fi password?",
+        "a": [
+          "On the key card",
+          "On the room door",
+          "At the front desk"
+        ],
+        "c": 0,
+        "why": "Wi-Fi şifresi oda kartının üzerinde yazıyor."
       }
     ],
     "prompt": "Otel resepsiyonuna odandaki bir sorunla ilgili kibarca yardım iste."
@@ -3023,6 +3583,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Müze büyük kütüphanenin karşısında."
+      },
+      {
+        "q": "Which place is the tourist trying to find?",
+        "a": [
+          "The British Museum",
+          "The National Gallery",
+          "The Tower of London"
+        ],
+        "c": 0,
+        "why": "Turist British Museum'u bulmaya çalışıyor."
+      },
+      {
+        "q": "How far away is the museum on foot?",
+        "a": [
+          "About ten minutes",
+          "About twenty minutes",
+          "About half an hour"
+        ],
+        "c": 0,
+        "why": "Yerel kişi yaklaşık on dakikalık yürüyüş olduğunu söylüyor."
+      },
+      {
+        "q": "Which direction should the tourist go first?",
+        "a": [
+          "Straight ahead",
+          "Turn right immediately",
+          "Cross the park"
+        ],
+        "c": 0,
+        "why": "Önce yol boyunca dümdüz gitmesi gerekiyor."
+      },
+      {
+        "q": "Where should the tourist turn left?",
+        "a": [
+          "At the traffic lights",
+          "At the café",
+          "At the bus stop"
+        ],
+        "c": 0,
+        "why": "Trafik ışıklarında sola dönmesi söyleniyor."
+      },
+      {
+        "q": "What landmark is opposite the museum?",
+        "a": [
+          "A big library",
+          "A hotel",
+          "A railway station"
+        ],
+        "c": 0,
+        "why": "Müzenin karşısında büyük bir kütüphane var."
+      },
+      {
+        "q": "Does the tourist need to take a bus?",
+        "a": [
+          "No, walking is easy",
+          "Yes, for two stops",
+          "Yes, because it is far"
+        ],
+        "c": 0,
+        "why": "Yerel kişi otobüse gerek olmadığını söylüyor."
+      },
+      {
+        "q": "Where is the café?",
+        "a": [
+          "Beside the main entrance",
+          "Behind the library",
+          "Across the park"
+        ],
+        "c": 0,
+        "why": "Kafe müzenin ana girişinin yanında."
       }
     ],
     "prompt": "Bir turist olarak görmek istediğin bir yere yol tarifi sor."
@@ -3079,6 +3709,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Çıkışta kartı tekrar okuyucuya dokundurması gerekiyor."
+      },
+      {
+        "q": "What kind of ticket does the passenger ask for?",
+        "a": [
+          "A day travel card",
+          "A single bus ticket",
+          "A weekly train pass"
+        ],
+        "c": 0,
+        "why": "Yolcu günlük ulaşım kartı istiyor."
+      },
+      {
+        "q": "Which area is the passenger staying in?",
+        "a": [
+          "Central London",
+          "North London",
+          "Outside London"
+        ],
+        "c": 0,
+        "why": "Yolcu Londra merkezinde kaldığını söylüyor."
+      },
+      {
+        "q": "Which zones are enough for the passenger?",
+        "a": [
+          "Zones one and two",
+          "Zones two and three",
+          "All zones"
+        ],
+        "c": 0,
+        "why": "Görevli birinci ve ikinci bölgelerin yeterli olacağını söylüyor."
+      },
+      {
+        "q": "How much does the ticket cost?",
+        "a": [
+          "Fifteen pounds",
+          "Ten pounds",
+          "Twenty pounds"
+        ],
+        "c": 0,
+        "why": "Günlük kartın ücreti on beş pound."
+      },
+      {
+        "q": "Which transport can the card be used on?",
+        "a": [
+          "Buses and the Underground",
+          "Taxis and trains",
+          "Only the Underground"
+        ],
+        "c": 0,
+        "why": "Kart otobüslerde ve metroda geçerli."
+      },
+      {
+        "q": "How many journeys can the passenger make that day?",
+        "a": [
+          "As many as they like",
+          "Only two",
+          "Only five"
+        ],
+        "c": 0,
+        "why": "Kartla o gün istenildiği kadar yolculuk yapılabiliyor."
+      },
+      {
+        "q": "What should the passenger do when entering?",
+        "a": [
+          "Touch in on the yellow reader",
+          "Show the card to the driver",
+          "Buy another ticket"
+        ],
+        "c": 0,
+        "why": "Girişte sarı okuyucuya kartı dokundurması gerekiyor."
       }
     ],
     "prompt": "Bir şehirde toplu taşıma bileti alırken soracağın iki soruyu İngilizce yaz."
