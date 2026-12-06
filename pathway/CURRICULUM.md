@@ -76,9 +76,9 @@ Every complete lesson should contain:
 
 ## Verified implementation status
 
-The active `lessons` array is assembled from 11 core lessons plus 25 records in `expandedCourse`, for **36 implemented lesson records**: 9 A1, 11 A2, 9 B1 and 7 B2. The roadmap and active application data are therefore aligned at the lesson-count level. Each lesson is shown with a level-specific CEFR communicative outcome in the lesson view.
+The runtime course is assembled from 11 core lesson records and 25 records in `expandedCourse`. The application inserts those expansion records into the active lesson list before rendering: **36 active lessons** in total — **9 A1, 11 A2, 9 B1 and 7 B2**. These are implemented lesson records, not proof that each CEFR level has been fully mastered or independently validated.
 
-Implementation is not the same as full four-skill assessment: the current lesson bank is still primarily lesson/topic practice with selected listening and speaking supports. The dashboard must not imply that unassessed skills have been measured. Level completion requires a mixed-skills checkpoint.
+The current lesson bank includes topic explanations, examples and formative quizzes. It also contains selected listening and speaking supports. It is not yet a balanced four-skill course or a validated CEFR placement/certification instrument. Do not imply that reading, listening, speaking and writing have all been assessed when they have not.
 
 ## Reference framework
 - Council of Europe, CEFR Companion Volume (2020): https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions
@@ -87,24 +87,26 @@ Implementation is not the same as full four-skill assessment: the current lesson
 - Cambridge English, A2 Key preparation resources: https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/
 
 
-## First CEFR content audit — 6 December 2026
+## Follow-up CEFR content audit — 6 December 2026
 
-### Verified implementation scope
-The current `const lessons` array in `pathway/js/app.js` contains **11 implemented lesson records**: 4 A1, 6 A2 and 1 B1. There are no B2 lesson records in this array. The broader curriculum sequence above is a roadmap, not an implemented course. The previous initial-status note saying 11 lessons remains the accurate implementation count; do not describe the broader roadmap or other question banks as completed lessons.
+### Scope verified in source
+The audit checked both the core `lessons` array and the later `expandedCourse` records that are inserted into the runtime lesson list. Counting only the initial array understates the actual course: the runtime list contains 36 lessons (9 A1, 11 A2, 9 B1, 7 B2).
 
-### Findings from the first pass
-1. **A2 modal lesson scope mismatch:** lesson `a2-04` is titled “can, could, should, must” but its topics and examples do not adequately teach `have to`, despite the curriculum title listing it. Either teach and contrast `have to / don't have to` explicitly or remove it from the lesson title and stated scope. Recommended: teach it, including the contrast between `mustn't` (prohibition) and `don't have to` (no obligation).
-2. **A1 Past Simple pronunciation gap:** lesson `a1-04` introduces regular `-ed` spelling but its core lesson does not yet teach the three common `-ed` pronunciations (/t/, /d/, /ɪd/) as a listening/speaking objective.
-3. **A2 quantifier rule needs a usage caveat:** lesson `a2-03` presents `some` mainly in affirmative sentences and `any` mainly in questions/negatives. Add the common offer/request use of `some` in questions (e.g. “Would you like some tea?” / “Could I have some water?”), and avoid presenting the pattern as an absolute rule.
-4. **A2 future-form contrast needs context:** lesson `a2-01` gives a useful initial contrast between `be going to` and `will`, but the explanation should state that these are tendencies shaped by speaker intention and context, not a rigid one-to-one rule.
-5. **Skill coverage is incomplete:** the current lesson records are grammar lessons with multiple-choice quizzes. The curriculum blueprint correctly says that reading, listening, speaking and writing must be assessed separately; these 11 lesson records do not by themselves demonstrate balanced four-skill assessment.
-6. **B1/B2 coverage is not yet a complete progression:** one B1 lesson cannot represent B1, and B2 has no implemented lesson record. The roadmap must not be presented as a completed A1–B2 course.
+### Earlier editorial findings — current code rechecked
+The following issues raised in the first pass are now corrected in the current source:
 
-### First-pass correction priorities
-- P0: resolve the `have to` scope mismatch in `a2-04` and correct the curriculum implementation-status wording wherever it implies full course completion.
-- P1: add `-ed` pronunciation practice to `a1-04` and contextual `some` question forms to `a2-03`.
-- P1: refine `will / be going to` explanation in `a2-01` so it is not taught as an absolute rule.
-- P1: add level-appropriate reading/listening/speaking/writing tasks and assess each skill separately before claiming a CEFR level outcome.
-- P2: build the missing A1/A2 consolidation and B1/B2 course content against CEFR can-do descriptors, with prerequisite sequencing and cumulative checkpoints.
+1. **A2 modal verbs (`a2-04`): resolved.** The lesson now includes `have to / don't have to`, and explicitly contrasts `mustn't` (prohibition) with `don't have to` (no obligation). Examples and quiz items test the distinction.
+2. **A1 regular -ed pronunciation (`a1-04`): resolved in lesson scope.** The lesson names and explains /t/, /d/ and /ɪd/, and includes a recognition question contrasting watched, played and visited. A dedicated audio/listening drill would still strengthen productive pronunciation.
+3. **A2 quantifiers (`a2-03`): resolved.** The explanation includes `some` in offers/requests and avoids treating the some/any distribution as an absolute rule; “Would you like some tea?” is included.
+4. **A2 future forms (`a2-01`): resolved.** The explanation presents `will` and `be going to` as context-sensitive tendencies, not a rigid rule.
 
-This is a first-pass editorial and structural audit of the implemented lesson data, not a complete independent review of every question, translation or spoken performance. Grammar topics are not assigned to CEFR levels by themselves; level decisions must be justified by the communicative task and overall language demand.
+These corrections are verified in the current source code; the original first-pass notes should not be read as outstanding defects.
+
+### Remaining priorities
+1. **P1 — four-skill assessment:** The course still needs a systematic, level-appropriate sequence of reading, listening, speaking and writing tasks. Record each skill separately and distinguish assessed results from unassessed skills.
+2. **P1 — pronunciation and listening evidence:** Add actual audio or repeatable listening tasks where pronunciation/listening outcomes are claimed. Text-only recognition questions are not a substitute for listening or spoken production.
+3. **P1 — assessment validity:** Lesson multiple-choice quizzes are formative checks. Build cumulative, mixed-skill checkpoints before making level-completion claims.
+4. **P2 — B1/B2 progression review:** The active list contains B1 and B2 lesson records, but counts alone do not prove CEFR coverage. Review each lesson's communicative task, text complexity, vocabulary range, interaction demand and prerequisite sequence against CEFR can-do descriptors.
+5. **P2 — full content QA:** Run a lesson-by-lesson review of every example, Turkish equivalent, quiz distractor, answer key and feedback explanation. This follow-up check is targeted; it is not a complete independent review of all 36 lessons.
+
+Grammar topics alone do not determine CEFR level. Level decisions must be justified by the communicative task and overall language demand.
