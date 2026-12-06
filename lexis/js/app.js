@@ -34,9 +34,7 @@
   // Yeni konuşma kelimeleri, eski kart indekslerini ve öğrenme ilerlemesini bozmadan sona eklenir.
   const spokenSupplement=Array.isArray(window.SPOKEN_SUPPLEMENT)?window.SPOKEN_SUPPLEMENT:[];
   spokenSupplement.forEach((c,i)=>addCard(c,'words',originalWords.length+i));
-  // Okuma bölümünün kelimeleri aynı merkezi kaynaktan gelir; tek sözcükler kelime destesine eklenir.
-  const contextVocabulary=Array.isArray(window.CONTEXT_VOCABULARY)?window.CONTEXT_VOCABULARY:[];
-  contextVocabulary.filter(c=>!String(c.front||'').trim().includes(' ')).forEach((c,i)=>addCard(c,'words',originalWords.length+spokenSupplement.length+i));
+  // CONTEXT_VOCABULARY yalnızca Context okuma desteğidir. Bu kayıtlar örnek cümle ve Türkçe cümle çevirisi içermediğinden LEXIS kartlarına aktarılmaz.
   // Önceki sürümdeki iki bölümlü sayaçları doğru eşlemek için eski kart sırası korunur.
   const legacyNormalize=s=>String(s||'').trim().toLocaleLowerCase('en');
   const legacyDailyFronts=new Set(dailyPhraseCards.slice(0,321).map(c=>legacyNormalize(c.front)));
@@ -45,9 +43,7 @@
    const key=legacyNormalize(c.front);if(!legacySeen.has(key)){legacySeen.add(key);legacyCombined.push(key);}
   });
   const phraseCards=dailyPhraseCards.map(c=>({...c}));
-  // Çok sözcüklü Context ifadeleri ayrı ifade destesine alınır; var olan kartlar tekrarlanmaz.
-  const contextPhraseSeen=new Set([...dailyPhraseCards,...basicStructureCards,...(Array.isArray(window.PRONOUN_CARDS)?window.PRONOUN_CARDS:[])].map(c=>normalize(c.front)));
-  contextVocabulary.filter(c=>String(c.front||'').trim().includes(' ')).forEach(c=>{const key=normalize(c.front);if(key&&!contextPhraseSeen.has(key)){contextPhraseSeen.add(key);phraseCards.push({...c,category:'Sabit İfadeler ve Edat Kalıpları',level:c.level||'A2–B1'});}});
+  // Kalıp destesine yalnızca örnek cümlesi ve çevirisi bulunan, bağımsız ifade kartları eklenir. Context'in ham kelime havuzu burada gösterilmez.
   // Cümle kurma yapıları ve zamirler ayrı ana çalışma desteleridir.
   const phraseFrontSet=new Set(phraseCards.map(c=>normalize(c.front)));
   const structureCards=basicStructureCards.filter(c=>!phraseFrontSet.has(normalize(c.front))).map(c=>({...c,structureCategory:c.category,category:"Cümle Kurma Yapıları"}));
