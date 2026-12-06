@@ -956,7 +956,7 @@ const phraseBankHtml=phraseBank.length
    '<h3>4. Örnekler ve Türkçe karşılıkları</h3>'+examples.map(e=>'<div class="example sentence-example"><b class="sentence-en">'+e[0]+' <button type="button" class="speak-button" data-speak="'+e[0].replace(/"/g,'&quot;')+'" aria-label="Örnek cümleyi dinle">▶ Dinle</button></b><span class="sentence-tr">'+e[1]+'</span></div>').join("")+
    '<h3>5. Sık yapılan hata</h3><div class="example"><p>'+(coaching[1]||"Yardımcı fiil ile ana fiilin görevlerini karıştırma; her ikisinin de biçimini ayrı ayrı kontrol et.")+'</p></div>'+
    '<h3>6. Öğretmen notu</h3><div class="example"><p>'+clarity+'</p><p>Bu kuralı yalnızca örnekte tanımak yeterli değil. Kendi cümleni kurarken de aynı seçimi gerekçelendirebilmelisin.</p></div>'+
-   '<h3>7. Konuşma pratiği</h3><div class="example"><p>'+(coaching[2]||"Bu yapıyı kullanarak kendi hayatından sözlü örnekler ver.")+'</p><p class="meta">Cümleleri sesli kur ve örnek seslendirmeyi dinleyerek telaffuzunu kontrol et.</p></div>'+
+   '<h3>7. Konuşma pratiği</h3><div class="example"><p>'+(coaching[2]||"Bu yapıyı kullanarak kendi hayatından sözlü örnekler ver.")+'</p></div>'+
    "";
  } showTopic(0);
  $("lessonTopicFilters").onclick=e=>{const btn=e.target.closest("[data-lesson-topic]");if(btn)showTopic(Number(btn.dataset.lessonTopic));};
