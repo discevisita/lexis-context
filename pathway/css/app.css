@@ -322,3 +322,26 @@ main{max-width:620px;width:100%;margin-left:auto;margin-right:auto}
 .platform-home-link strong{font-size:11px;letter-spacing:.14em;font-weight:850}
 .platform-home-link small{margin-top:3px;color:#c4d0e5;font-size:10px;font-weight:550;letter-spacing:.01em}
 @media(prefers-reduced-motion:reduce){.platform-home-link{transition:none}}
+
+
+
+/* Mobile typography aligned with the shared Lingua module scale. */
+@media(max-width:700px){
+ body{font-size:17px}
+ .head>div:first-child>strong,.head .home-nav strong{font-size:24px}
+ .head>div:first-child .muted,.head .home-nav .muted{font-size:15px}
+ .head>span.muted,.head .location-badge{font-size:17px;min-width:64px;min-height:44px}
+ .platform-home-link{min-height:48px;padding:7px 19px 7px 9px}
+ .platform-home-mark{width:31px;height:31px;font-size:17px}
+ .platform-home-link strong{font-size:13px}
+ .platform-home-link small{font-size:12px}
+ .lesson h2{font-size:22px}
+ .lesson h3{font-size:16px}
+ .lesson p,.lesson pre{font-size:17px;line-height:1.7}
+ .detail,.panel{font-size:17px}
+ .q>p{font-size:17px!important}
+ .option,.topic-button,.filters button{font-size:16px}
+ button,select,input,textarea{font-size:17px}
+ .course-grid .lesson-button h3{font-size:18px}
+ .course-grid .lesson-button p{font-size:15px}
+}
