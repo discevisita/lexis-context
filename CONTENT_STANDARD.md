@@ -104,7 +104,7 @@ For every content release:
 - Verb and verb-pattern records: 570, including a dedicated **had** card that explains its past-simple, past-participle and auxiliary uses.
 - Source sentence records: 1,356.
 - Daily-expression records: 474 across eight categories; all have a front, meaning, natural example and Turkish translation.
-- Reusable sentence-building structures: 52; pronoun cards: 35.
+- Reusable sentence-building structures: 53; pronoun cards: 35.
 - Duplicate fronts: zero within the word, verb, sentence and daily-expression source collections. Pronoun fronts may repeat intentionally when the grammatical function differs.
 - Missing required fields: zero in the checked source collections.
 - All 13 tense/aspect filters remain intact: 50 examples in 12 groups and 30 in Past Perfect Continuous.
@@ -152,7 +152,7 @@ A model-assisted semantic review has been conducted across the four source colle
 
 
 ### App runtime deck totals — refreshed 6 December 2026
-The current LEXIS interface contains six separate decks: 1,769 word/verb cards, 35 pronoun cards, 49 sentence-building structure cards, 630 tense cards (50 in 12 groups and 30 in Past Perfect Continuous), 474 daily expression cards and 721 complete non-tense sentence cards. The 52 source structure records include three fronts already represented in the expression deck; those are excluded from the structure deck. The 1,260-record CONTEXT_VOCABULARY bank is reserved for Context: its entries contain a front and Turkish gloss but no example sentence or example translation, so they are deliberately not imported into LEXIS until they are fully authored. The word display-order array contains exactly 1,769 unique entries and covers every card in the runtime word/verb deck.
+The current LEXIS interface contains six separate decks: 1,769 word/verb cards, 35 pronoun cards, 50 sentence-building structure cards, 630 tense cards (50 in 12 groups and 30 in Past Perfect Continuous), 474 daily expression cards and 721 complete non-tense sentence cards. The 53 source structure records include three fronts already represented in the expression deck; those are excluded from the structure deck. The 1,260-record CONTEXT_VOCABULARY bank is reserved for Context: its entries contain a front and Turkish gloss but no example sentence or example translation, so they are deliberately not imported into LEXIS until they are fully authored. The word display-order array contains exactly 1,769 unique entries and covers every card in the runtime word/verb deck.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
