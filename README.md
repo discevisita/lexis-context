@@ -4,9 +4,9 @@
 
 ## Uygulamalar
 
-- [Lexis — Kelime ve dil kalıpları](https://discevisita.github.io/lexis-context/lexis/)
-- [Context — Okuma ve bağlam içinde öğrenme](https://discevisita.github.io/lexis-context/context/)
-- [Pathway — Seviyeli ders programı ve ilerleme](https://discevisita.github.io/lexis-context/pathway/)
+- [Lexis — Kelime ve dil kalıpları](https://discevisita.github.io/lingua/lexis/)
+- [Context — Okuma ve bağlam içinde öğrenme](https://discevisita.github.io/lingua/context/)
+- [Pathway — Seviyeli ders programı ve ilerleme](https://discevisita.github.io/lingua/pathway/)
 
 Her uygulama aynı klasör standardını kullanır: `<uygulama-adı>/index.html`. Kök dizindeki `index.html` yalnızca üç uygulamaya eşit erişim sağlayan platform giriş sayfasıdır; uygulamalardan hiçbiri ana uygulama değildir.
 
