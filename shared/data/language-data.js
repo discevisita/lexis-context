@@ -388,7 +388,7 @@ window.BASIC_STRUCTURES = [
     "front": "I believe (that)...",
     "meaning": "... olduğuna inanıyorum.",
     "example": "I believe the train is delayed.",
-    "translation": "Trenin geciktiğine inanıyorum.",
+    "translation": "Sanırım tren gecikti.",
     "level": "B1",
     "category": "Düşünce ve iletişim"
   },
