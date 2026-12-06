@@ -162,16 +162,14 @@
   // Kelime kartları, fiil destesindeki aynı kelime yüzünden gizlenmez. İki deste ayrı çalışma hedefidir.
   function setup(){
    document.body.classList.add('card-style-standard');
-   const f=$('tenseFilter'),q=$('cardSearch'),a=$('alphaFilter'),cat=$('categoryFilter'),lv=$('dailyLevelFilter'),pc=$('phraseCategoryFilter'),sc=$('structureCategoryFilter'),pn=$('pronounTypeFilter');
+   const f=$('tenseFilter'),q=$('cardSearch'),a=$('alphaFilter'),cat=$('categoryFilter'),pc=$('phraseCategoryFilter'),sc=$('structureCategoryFilter'),pn=$('pronounTypeFilter');
    const sentenceTopicSelect=$('sentenceTopicFilter');
    f.innerHTML='<option value="all">Tüm zamanlar</option>';names.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;f.appendChild(o)});
    f.style.display=deck==='tenses'?'block':'none';
-   lv.style.display='none';lv.value='all';pc.style.display=deck==='phrases'?'block':'none';
+   pc.style.display=deck==='phrases'?'block':'none';
    sc.style.display=deck==='structures'?'block':'none';
    pn.style.display=deck==='pronouns'?'block':'none';
    const phraseCategories=['Sohbet ve Günlük İletişim','Rica ve Nezaket','Anlama ve İletişim','Fikirler ve Tepkiler','Planlar ve Zaman','Seyahat ve Günlük İhtiyaçlar','Bağlaçlar ve Bağlayıcı Yapılar','Sabit İfadeler ve Edat Kalıpları'];
-   lv.innerHTML='<option value="all">Tüm seviyeler</option>';
-   [...new Set(dailyPhraseCards.map(c=>c.level).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en')).forEach(level=>{const o=document.createElement('option');o.value=level;o.textContent=level;lv.appendChild(o)});
    pc.innerHTML='<option value="all">Tüm başlıklar</option>';
    phraseCategories.forEach(category=>{const o=document.createElement('option');o.value=category;o.textContent=category;pc.appendChild(o)});
    sc.innerHTML='<option value="all">Tüm yapı türleri</option>';
@@ -184,7 +182,7 @@
    q.value='';cat.value='all';a.innerHTML='<option value="all">Tüm harfler (A–Z)</option>';
    const letters=[...new Set(decks.words.map(c=>norm((c.front||'').trim()).charAt(0).toUpperCase()).filter(ch=>/^[A-Z]$/.test(ch)))].sort();
    letters.forEach(ch=>{const o=document.createElement('option');o.value=ch;o.textContent=ch;a.appendChild(o)});
-   a.value='all';lv.value='all';pc.value='all';sc.value='all';pn.value='all';
+   a.value='all';pc.value='all';sc.value='all';pn.value='all';
   }
   
   function renderPronounLesson(){
@@ -272,8 +270,8 @@
     return rows.map(x=>x.i);
    }
    if(deck==='phrases'){
-    const category=$('phraseCategoryFilter').value,level=$('dailyLevelFilter').value;
-    return base.map((c,i)=>({c,i})).filter(x=>(category==='all'||x.c.category===category)&&(level==='all'||x.c.level===level))
+    const category=$('phraseCategoryFilter').value;
+    return base.map((c,i)=>({c,i})).filter(x=>category==='all'||x.c.category===category)
      .sort((a,b)=>window.LEXIS_SHARED_DB.levelRank(a.c.level)-window.LEXIS_SHARED_DB.levelRank(b.c.level)||a.i-b.i).map(x=>x.i);
    }
    if(deck==='structures'){
@@ -300,7 +298,7 @@
   $('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-deck]');if(!b)return;deck=b.dataset.deck;idx=null;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('active',x===b));setup();render()});
   $('next').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(1)});$('prev').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();move(-1)});
   $('picker').addEventListener('change',()=>{idx=Number($('picker').value);render()});
-  $('tenseFilter').addEventListener('change',()=>{idx=null;render()});$('dailyLevelFilter').addEventListener('change',()=>{idx=null;render()});$('phraseCategoryFilter').addEventListener('change',()=>{idx=null;render()});$('structureCategoryFilter').addEventListener('change',()=>{idx=null;render()});$('pronounTypeFilter').addEventListener('change',()=>{idx=null;render()});$('categoryFilter').addEventListener('change',()=>{idx=null;render()});$('cardSearch').addEventListener('input',()=>{idx=null;render()});$('alphaFilter').addEventListener('change',()=>{idx=null;render()});$('sentenceTopicFilter').addEventListener('change',()=>{idx=null;render()});$('sentenceSearch').addEventListener('input',()=>{idx=null;render()});
+  $('tenseFilter').addEventListener('change',()=>{idx=null;render()});$('phraseCategoryFilter').addEventListener('change',()=>{idx=null;render()});$('structureCategoryFilter').addEventListener('change',()=>{idx=null;render()});$('pronounTypeFilter').addEventListener('change',()=>{idx=null;render()});$('categoryFilter').addEventListener('change',()=>{idx=null;render()});$('cardSearch').addEventListener('input',()=>{idx=null;render()});$('alphaFilter').addEventListener('change',()=>{idx=null;render()});$('sentenceTopicFilter').addEventListener('change',()=>{idx=null;render()});$('sentenceSearch').addEventListener('input',()=>{idx=null;render()});
   let suppressCardClickUntil=0;
   $('card').addEventListener('click',e=>{
    if(Date.now()<suppressCardClickUntil)return;
