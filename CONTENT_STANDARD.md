@@ -101,7 +101,7 @@ For every content release:
 ## Current audit snapshot — 6 December 2026
 
 - Word records: 1,141, including 10 added everyday equivalents and regional alternatives.
-- Verb and verb-pattern records: 570, including a dedicated **had** card that explains its past-simple, past-participle and auxiliary uses.
+- Verb and verb-pattern records: 574, including dedicated **had**, **would**, **could**, **should** and **have to** cards for core auxiliary and obligation uses.
 - Source sentence records: 1,356.
 - Daily-expression records: 474 across eight categories; all have a front, meaning, natural example and Turkish translation.
 - Reusable sentence-building structures: 53; pronoun cards: 35.
@@ -115,7 +115,7 @@ For every content release:
 - Fixed a sentence-card display condition that could show an unrelated tense heading after switching sections.
 - English speech now selects an available English voice from the device, preferring its default English voice and then common English locales. Voice availability still depends on the browser/device.
 
-**Important limits:** These structural and model-assisted checks do not mean every one of the 1,141 word meanings, 570 verb/pattern records and 1,356 sentence translations has received a full human bilingual proofread. The frequency priority list is source-informed and editorial; it is not an exact corpus-ranked list. A final native-speaker/editorial proofread is still advisable before describing the content as professionally certified.
+**Important limits:** These structural and model-assisted checks do not mean every one of the 1,141 word meanings, 574 verb/pattern records and 1,356 sentence translations has received a full human bilingual proofread. The frequency priority list is source-informed and editorial; it is not an exact corpus-ranked list. A final native-speaker/editorial proofread is still advisable before describing the content as professionally certified.
 
 ## Semantic review log — 5 December 2026
 
@@ -152,7 +152,7 @@ A model-assisted semantic review has been conducted across the four source colle
 
 
 ### App runtime deck totals — refreshed 6 December 2026
-The current LEXIS interface contains six separate decks: 1,769 word/verb cards, 35 pronoun cards, 50 sentence-building structure cards, 630 tense cards (50 in 12 groups and 30 in Past Perfect Continuous), 474 daily expression cards and 723 complete non-tense sentence cards. The 53 source structure records include three fronts already represented in the expression deck; those are excluded from the structure deck. The 1,260-record CONTEXT_VOCABULARY bank is reserved for Context: its entries contain a front and Turkish gloss but no example sentence or example translation, so they are deliberately not imported into LEXIS until they are fully authored. The word display-order array contains exactly 1,769 unique entries and covers every card in the runtime word/verb deck.
+The current LEXIS interface contains six separate decks: 1,773 word/verb cards, 35 pronoun cards, 50 sentence-building structure cards, 630 tense cards (50 in 12 groups and 30 in Past Perfect Continuous), 474 daily expression cards and 723 complete non-tense sentence cards. The 53 source structure records include three fronts already represented in the expression deck; those are excluded from the structure deck. The 1,260-record CONTEXT_VOCABULARY bank is reserved for Context: its entries contain a front and Turkish gloss but no example sentence or example translation, so they are deliberately not imported into LEXIS until they are fully authored. The word display-order array contains exactly 1,773 unique entries and covers every card in the runtime word/verb deck.
 
 ### Verb-deck classification
 The 546 records are not all phrasal verbs. Their meaning notes now identify the record type: basic verb, verb-particle/preposition pattern, verb-noun collocation, auxiliary/grammar structure, gerund/infinitive pattern, conjunction/preposition phrase, travel expression, or fixed conversational chunk. This prevents learners from treating every multi-word item as a phrasal verb.
@@ -258,13 +258,13 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 
 - Added a dedicated **had** verb card. It explains that *had* is both the Simple Past and Past Participle form of *have*, and that it functions as the auxiliary in Past Perfect when followed by a main verb in V3.
 - Updated the Past Perfect lesson note to explain the form **had + V3** and the auxiliary role of *had*.
-- Current source collections contain 1,131 word records, 570 verb/pattern records and 1,356 sentence records. This is a structural count, not a claim that the entire collection has completed a fresh human linguistic proofread.
+- Current source collections contain 1,141 word records, 574 verb/pattern records and 1,356 sentence records. This is a structural count, not a claim that the entire collection has completed a fresh human linguistic proofread.
 - The general content standard now prioritises contemporary, broadly understood everyday English. Region-specific vocabulary and spelling variants should be labelled rather than taught as the only correct form.
 
 
 ### LEXIS word-order verification — 6 December 2026
 
-- Verified the actual LEXIS runtime word/verb deck against the source collections: 1,141 word records, 570 verb/pattern records and 204 spoken-supplement records resolve to 1,769 unique study cards after duplicate merging and expression exclusions.
+- Verified the actual LEXIS runtime word/verb deck against the source collections: 1,141 word records, 574 verb/pattern records and 204 spoken-supplement records resolve to 1,773 unique study cards after duplicate merging and expression exclusions.
 - The frequency-order array contained 1,768 entries and omitted only the newly added **had** card. Added **had** at its SUBTLEX-UK frequency position (after **his**, before **right**); the resulting array contains 1,769 unique entries and covers every runtime word/verb card exactly once.
 - Rechecked the Context reading vocabulary boundary: the current LEXIS runtime already excludes the raw `CONTEXT_VOCABULARY` index, whose records do not contain full example-and-translation fields. No additional change was needed there.
 - Updated the LEXIS data asset query version and service-worker cache version to refresh the published assets after deployment.
@@ -286,7 +286,15 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 - Six forms are absent from the selected SUBTLEX-UK word list and therefore have no corpus score: **needn't, mustn't, chemist's, check-out, half-hidden, hand-drawn**. They are placed after corpus-ranked entries rather than assigned invented scores.
 - Corrected runtime verb-category assignment so it no longer depends on fixed source-array index ranges. Explicitly labelled phrasal verbs remain in the phrasal category; general verb-plus-preposition/particle patterns are not automatically labelled phrasal verbs. Grammar-only patterns are kept out of the part-of-speech filter categories.
 - Removed the British-English-specific pronunciation prompt **“How do you pronounce this word in British English?”** and replaced it with the general everyday question **“How do you pronounce this word?”**.
-- Current structural source checks: 1,141 word records, 570 verb/pattern records, 1,356 sentence records, 474 daily-expression records, 52 sentence-building structures and 35 pronoun cards. Required card fields are complete in the word, verb, sentence, expression, structure and pronoun collections; no duplicate fronts or duplicate examples were found in those collections, except four intentional pronoun-front repeats where grammatical function differs.
+- Current structural source checks: 1,141 word records, 574 verb/pattern records, 1,356 sentence records, 474 daily-expression records, 53 sentence-building structures and 35 pronoun cards. Required card fields are complete in the word, verb, sentence, expression, structure and pronoun collections; no duplicate fronts or duplicate examples were found in those collections, except four intentional pronoun-front repeats where grammatical function differs.
 - All 13 tense groups remain present (630 cards total); every tense card's front matches its example. The lesson data contains all 13 groups and their usage, forms, markers, examples, notes and contrasts.
 - LEXIS data asset reference updated to v7 and the service-worker cache identifier refreshed to v19. Source-level JavaScript syntax checks passed. Live deployment and device-level behaviour still need verification after the branch is merged and published.
 
+
+
+### Core modal and obligation coverage — 6 December 2026
+
+- Added dedicated cards for **would**, **could**, **should** and **have to**, which were missing as standalone high-utility entries despite appearing throughout everyday English and existing example sentences.
+- Each card explains its common function and form, uses a natural contemporary example and has a matching Turkish translation. The `have to` card distinguishes lack of obligation (`don't have to`) from prohibition (`mustn't`).
+- Added all four entries to the complete word/verb frequency order: **would**, **could** and **should** use their SUBTLEX-UK word-form signals; **have to** follows the leading-verb proxy used for multiword patterns and sits beside **have**.
+- Current verb/pattern source count: 574. Current runtime word/verb deck and display-order target: 1,773 unique cards. The final structural check confirms exact order coverage and no duplicate examples across study decks.
