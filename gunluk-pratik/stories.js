@@ -2433,115 +2433,167 @@ window.A2_STORIES = [
     "unit": "Travel",
     "type": "Hikâye",
     "title": "A Room with a View",
-    "text": "Maya wanted to see the sea from her hotel room. She booked a small hotel by the sea and asked for a room with a view. The hotel was very busy. When Maya opened her room door, she saw a wall outside the window. She was not happy. She went to the desk and spoke to the receptionist. He checked her booking and saw a mistake. He found another room for her on the top floor. Maya opened the window. She could see the sea. It was beautiful.",
-    "tr": "Maya otel odasından denizi görmek istiyordu. Deniz kenarında küçük bir otel ayırttı ve manzaralı bir oda istedi. Otel çok yoğundu. Maya oda kapısını açınca pencerenin dışında bir duvar gördü. Mutlu olmadı. Resepsiyona gidip görevliyle konuştu. Görevli rezervasyonunu kontrol etti ve bir hata olduğunu gördü. Üst katta onun için başka bir oda buldu. Maya pencereyi açtı. Denizi görebiliyordu. Çok güzeldi.",
+    "text": "Maya had booked a small hotel on the coast because she wanted to wake up to the sound of the sea. In her reservation, she had specifically requested a room overlooking the water. When she opened the door, however, the only view was a blank wall barely a metre from the window. She returned to reception with her booking confirmation. The receptionist checked the system and apologised: a room change had been entered incorrectly that morning. The hotel was nearly full, but he called the manager and found a solution. A guest on the top floor had agreed to move to a quieter room facing the garden. Half an hour later, Maya carried her bag upstairs. The new room was smaller, but the sea stretched across the whole window. She thanked the receptionist, who was glad they had been able to put things right.",
+    "tr": "Maya, denizin sesini duyarak uyanmak istediği için sahil kenarında küçük bir otel ayırtmıştı. Rezervasyonunda özellikle denize bakan bir oda istemişti. Ancak kapıyı açtığında gördüğü tek şey, pencereden bir metre bile uzakta olmayan boş bir duvardı. Rezervasyon onayıyla resepsiyona geri döndü. Görevli sistemi kontrol edip özür diledi: O sabah oda değişikliği yanlış girilmişti. Otel neredeyse tamamen doluydu ama müdürü arayıp bir çözüm buldu. Üst kattaki bir konuk, bahçeye bakan daha sessiz bir odaya geçmeyi kabul etmişti. Yarım saat sonra Maya çantasını alıp yukarı çıktı. Yeni oda daha küçüktü ama penceresinin tamamından deniz görünüyordu. Resepsiyon görevlisine teşekkür etti; görevli de sorunu çözebildikleri için memnundu.",
     "words": [
       [
-        "receptionist",
-        "resepsiyon görevlisi"
+        "on the coast",
+        "sahil kıyısında"
+      ],
+      [
+        "wake up to",
+        "... sesiyle uyanmak"
+      ],
+      [
+        "specifically requested",
+        "özellikle talep etti"
+      ],
+      [
+        "overlooking the water",
+        "denize bakan"
+      ],
+      [
+        "booking confirmation",
+        "rezervasyon onayı"
+      ],
+      [
+        "barely",
+        "zar zor; ancak"
+      ],
+      [
+        "apologised",
+        "özür diledi"
+      ],
+      [
+        "entered incorrectly",
+        "yanlış girildi"
+      ],
+      [
+        "nearly full",
+        "neredeyse tamamen dolu"
+      ],
+      [
+        "found a solution",
+        "bir çözüm buldu"
+      ],
+      [
+        "agreed to move",
+        "taşınmayı kabul etti"
+      ],
+      [
+        "facing the garden",
+        "bahçeye bakan"
+      ],
+      [
+        "stretched across",
+        "boydan boya uzanıyordu"
+      ],
+      [
+        "put things right",
+        "sorunu düzeltmek"
       ]
     ],
     "focus": "Simple Past · hotel requests",
     "questions": [
       {
-        "q": "What kind of room did Maya want?",
+        "q": "Why did Maya choose the hotel?",
         "a": [
-          "A room near the kitchen",
-          "A room with a sea view",
-          "A room on the ground floor"
+          "To be near the sea",
+          "To be near the airport",
+          "To visit a friend"
         ],
-        "c": 1,
-        "why": "Maya özellikle penceresinden denizi görebileceği bir oda istemişti."
+        "c": 0,
+        "why": "Denizi görmek istediği için sahil kenarında bir otel seçmişti."
       },
       {
-        "q": "What did she see when she opened the first room?",
+        "q": "What did she see from the first room?",
         "a": [
-          "A brick wall",
+          "A blank wall",
           "A garden",
-          "The sea"
+          "The harbour"
         ],
         "c": 0,
-        "why": "İlk odanın penceresinin önünde bir tuğla duvar vardı."
+        "why": "İlk odanın penceresinin hemen önünde boş bir duvar vardı."
       },
       {
-        "q": "Where was the second room?",
+        "q": "What had she requested?",
         "a": [
-          "On the top floor",
-          "In another hotel",
-          "Next to reception"
+          "A room overlooking the water",
+          "A room beside the lift",
+          "A room with two beds"
         ],
         "c": 0,
-        "why": "Resepsiyon görevlisi ona üst katta başka bir oda buldu."
+        "why": "Rezervasyonda denize bakan oda istemişti."
       },
       {
-        "q": "What had Maya dreamed of for years?",
+        "q": "What was wrong in the hotel system?",
         "a": [
-          "Seeing the sea from her bedroom window",
-          "Living in a large city",
-          "Working in a hotel"
+          "A room change was entered incorrectly",
+          "The dates were wrong",
+          "Her payment was missing"
         ],
         "c": 0,
-        "why": "Maya yıllardır yatak odasının penceresinden denizi görmeyi hayal ediyordu."
+        "why": "Oda değişikliği sisteme yanlış girilmişti."
       },
       {
-        "q": "What did she request when booking?",
+        "q": "Why was another room difficult to find?",
         "a": [
-          "A room with a view",
-          "A room near reception",
-          "A room with a balcony"
-        ],
-        "c": 0,
-        "why": "Rezervasyon sırasında manzaralı bir oda istedi."
-      },
-      {
-        "q": "Why couldn't the receptionist promise the room immediately?",
-        "a": [
-          "The hotel was almost full",
-          "The receptionist was new",
-          "The sea was too far away"
+          "The hotel was nearly full",
+          "The manager was away",
+          "The lift was broken"
         ],
         "c": 0,
         "why": "Otel neredeyse tamamen doluydu."
       },
       {
-        "q": "What was outside Maya's first room?",
+        "q": "Who helped find a solution?",
         "a": [
-          "A brick wall",
-          "A garden",
-          "A swimming pool"
+          "The manager and another guest",
+          "A taxi driver",
+          "Maya's friend"
         ],
         "c": 0,
-        "why": "İlk odanın penceresinden birkaç metre ötede tuğla duvar görünüyordu."
+        "why": "Müdür ve oda değiştirmeyi kabul eden başka bir konuk çözümün parçası oldu."
       },
       {
-        "q": "How did Maya respond to the problem?",
+        "q": "Where did the other guest's new room face?",
         "a": [
-          "She went downstairs and spoke to reception",
-          "She left the hotel",
-          "She opened another guest's room"
+          "The garden",
+          "The sea",
+          "The car park"
         ],
         "c": 0,
-        "why": "Hayal kırıklığı yaşayınca aşağı inip resepsiyonla konuştu."
+        "why": "Diğer konuk bahçeye bakan odaya geçmeyi kabul etti."
       },
       {
-        "q": "What caused the problem?",
+        "q": "How long did Maya wait?",
         "a": [
-          "Her room had been changed that morning by mistake",
-          "The hotel had no sea-view rooms",
-          "Maya had booked the wrong hotel"
+          "About half an hour",
+          "A whole day",
+          "Two minutes"
         ],
         "c": 0,
-        "why": "Rezervasyonda hata yapılmış ve odası o sabah değiştirilmişti."
+        "why": "Yaklaşık yarım saat sonra yeni odasına çıktı."
       },
       {
-        "q": "What was special about the second room?",
+        "q": "What was the best feature of the new room?",
         "a": [
-          "It was on the top floor and had a sea view",
-          "It was beside the restaurant",
-          "It had two balconies"
+          "The sea filled the window view",
+          "It was much larger",
+          "It had a private pool"
         ],
         "c": 0,
-        "why": "Resepsiyon görevlisi üst katta denizi gören başka bir oda buldu."
+        "why": "Penceresinden deniz boydan boya görünüyordu."
+      },
+      {
+        "q": "What does 'put things right' mean?",
+        "a": [
+          "Correct a problem",
+          "Decorate a room",
+          "Explain a rule"
+        ],
+        "c": 0,
+        "why": "Burada yapılan hatayı düzeltip sorunu çözmek anlamındadır."
       }
     ],
     "prompt": "Bir otelde yaşadığın güzel veya sorunlu bir deneyimi anlat.",
@@ -2551,119 +2603,167 @@ window.A2_STORIES = [
     "unit": "Courage",
     "type": "Hikâye",
     "title": "The First Question",
-    "text": "Leo studied English for two years. He was still shy when he spoke. One day in London, he went to a bookshop. He found a book he wanted, but there was no price on it. He went to the shop assistant. He felt nervous and forgot his words. The assistant smiled. Leo took a breath and asked, “How much is this book, please?” The assistant told him the price. The talk was very short. Leo left the shop with the book and a big smile. He knew he could speak English.",
-    "tr": "Leo iki yıl İngilizce çalıştı. Konuşurken hâlâ utangaçtı. Bir gün Londra'da bir kitapçıya gitti. İstediği bir kitabı buldu ama üzerinde fiyat yoktu. Mağaza görevlisinin yanına gitti. Heyecanlandı ve söyleyeceği kelimeleri unuttu. Görevli gülümsedi. Leo derin bir nefes aldı ve “Bu kitap ne kadar, lütfen?” diye sordu. Görevli ona fiyatı söyledi. Konuşma çok kısa sürdü. Leo kitapla ve büyük bir gülümsemeyle dükkândan çıktı. İngilizce konuşabildiğini biliyordu.",
+    "text": "Leo had studied English for two years, but he still avoided speaking whenever he could. During a weekend in London, he found a second-hand bookshop and spotted a novel he had wanted to read for months. There was no price on the cover, so he would have to ask someone. At the counter, the shop assistant was helping another customer. Leo rehearsed the question silently, then worried that his pronunciation would sound strange. When the assistant turned to him, he almost changed his mind. Instead, he took a breath and asked, “Could you tell me how much this book is?” The assistant checked the label on the back and gave him the price. Leo understood the answer first time. The exchange lasted less than a minute, yet he walked out feeling as if he had crossed a bridge. He had not spoken perfectly; he had simply made himself understood.",
+    "tr": "Leo iki yıldır İngilizce öğreniyordu ama fırsat buldukça konuşmaktan kaçınıyordu. Londra'da geçirdiği bir hafta sonunda ikinci el bir kitapçı buldu ve aylardır okumak istediği bir romanı fark etti. Kapağında fiyat yoktu; bu yüzden birine sorması gerekiyordu. Kasada mağaza görevlisi başka bir müşteriye yardım ediyordu. Leo soruyu sessizce prova etti, sonra telaffuzunun kulağa tuhaf geleceğinden endişelendi. Görevli ona dönünce neredeyse vazgeçiyordu. Bunun yerine derin bir nefes alıp, “Bu kitabın fiyatını söyleyebilir misiniz?” diye sordu. Görevli arka kapaktaki etiketi kontrol edip fiyatı söyledi. Leo cevabı ilk seferde anladı. Konuşma bir dakikadan kısa sürdü ama Leo oradan sanki bir eşiği aşmış gibi çıktı. Kusursuz konuşmamıştı; yalnızca kendini anlatmayı başarmıştı.",
     "words": [
       [
-        "shop assistant",
-        "mağaza görevlisi"
+        "avoided speaking",
+        "konuşmaktan kaçındı"
       ],
       [
-        "nervous",
-        "gergin; heyecanlı"
+        "second-hand bookshop",
+        "ikinci el kitapçı"
+      ],
+      [
+        "spotted",
+        "gözüne çarptı; fark etti"
+      ],
+      [
+        "for months",
+        "aylardır"
+      ],
+      [
+        "at the counter",
+        "kasada"
+      ],
+      [
+        "rehearsed",
+        "prova etti"
+      ],
+      [
+        "silently",
+        "sessizce"
+      ],
+      [
+        "pronunciation",
+        "telaffuz"
+      ],
+      [
+        "changed his mind",
+        "fikrini değiştirdi; vazgeçti"
+      ],
+      [
+        "took a breath",
+        "nefes aldı"
+      ],
+      [
+        "checked the label",
+        "etiketi kontrol etti"
+      ],
+      [
+        "the exchange",
+        "kısa konuşma"
+      ],
+      [
+        "less than a minute",
+        "bir dakikadan kısa"
+      ],
+      [
+        "made himself understood",
+        "kendini anlatmayı başardı"
       ]
     ],
     "focus": "Simple Past · asking about prices",
     "questions": [
       {
-        "q": "How long had Leo studied English?",
+        "q": "Where did Leo find the novel?",
         "a": [
-          "Two years",
-          "Two months",
-          "Five years"
+          "In a second-hand bookshop",
+          "At a library",
+          "In a supermarket"
         ],
         "c": 0,
-        "why": "İlk cümlede iki yıldır İngilizce çalıştığı belirtiliyor."
+        "why": "Londra'da ikinci el kitapçıya girmişti."
       },
       {
-        "q": "Why did he speak to the assistant?",
+        "q": "Why did he need help?",
         "a": [
-          "He wanted the book's price.",
-          "He lost his phone.",
-          "He needed directions."
+          "There was no price on the cover",
+          "He wanted a recommendation",
+          "He had lost his wallet"
         ],
         "c": 0,
-        "why": "Kitabın fiyatını göremediği için görevliye soruyor."
+        "why": "Kitabın kapağında fiyat yoktu."
       },
       {
-        "q": "What did Leo learn?",
+        "q": "What worried Leo?",
         "a": [
-          "He must never make mistakes.",
-          "Speaking must be perfect.",
-          "Speaking can be useful without being perfect."
-        ],
-        "c": 2,
-        "why": "Son cümle, kusursuz konuşmanın şart olmadığını vurguluyor."
-      },
-      {
-        "q": "What made Leo nervous?",
-        "a": [
-          "Having to speak English",
-          "Reading a long book",
-          "Travelling by train"
+          "His pronunciation",
+          "The shop closing",
+          "The book being damaged"
         ],
         "c": 0,
-        "why": "İki yıldır İngilizce çalışsa da konuşması gerektiğinde heyecanlanıyordu."
+        "why": "Telaffuzunun tuhaf duyulacağından endişelendi."
       },
       {
-        "q": "Where did Leo want to buy a book?",
+        "q": "What did he do while waiting?",
         "a": [
-          "In a bookshop in London",
-          "At an airport shop",
-          "In a library"
+          "Rehearsed the question silently",
+          "Searched online",
+          "Left the shop"
         ],
         "c": 0,
-        "why": "Londra'daki bir kitapçıdaydı."
+        "why": "Soruyu içinden prova etti."
       },
       {
-        "q": "What information could Leo not find?",
+        "q": "How did he ask politely?",
         "a": [
-          "The price of the book",
-          "The author's name",
-          "The book's title"
+          "Could you tell me how much this book is?",
+          "Give me the price now",
+          "Sell this cheaper"
         ],
         "c": 0,
-        "why": "Kitabın fiyatını göremediği için asistana sordu."
+        "why": "Kibarca fiyat sormak için bu kalıbı kullandı."
       },
       {
-        "q": "What happened when Leo prepared his sentence?",
+        "q": "Where did the assistant check the price?",
         "a": [
-          "He forgot every word",
-          "He spoke too quickly",
-          "He walked out of the shop"
+          "On the label at the back",
+          "In a computer elsewhere",
+          "Inside the first chapter"
         ],
         "c": 0,
-        "why": "Asistana yaklaşınca hazırladığı cümledeki kelimeleri unuttu."
+        "why": "Görevli arka kapaktaki etiketi kontrol etti."
       },
       {
-        "q": "How did the assistant behave?",
+        "q": "How well did Leo understand the answer?",
         "a": [
-          "She smiled and waited",
-          "She became impatient",
-          "She left the counter"
+          "The first time",
+          "After three attempts",
+          "He did not understand"
         ],
         "c": 0,
-        "why": "Asistan gülümsedi ve Leo'nun konuşmasını bekledi."
+        "why": "Cevabı ilk seferde anladı."
       },
       {
-        "q": "How long did the conversation last?",
+        "q": "How long did the exchange last?",
         "a": [
           "Less than a minute",
-          "About ten minutes",
-          "Half an hour"
+          "Half an hour",
+          "Several hours"
         ],
         "c": 0,
         "why": "Konuşma bir dakikadan kısa sürdü."
       },
       {
-        "q": "What is the main lesson of the story?",
+        "q": "Why did he feel he had crossed a bridge?",
         "a": [
-          "You can communicate usefully without speaking perfectly",
-          "You should avoid speaking until you are fluent",
-          "You must memorise every sentence"
+          "He had overcome a fear",
+          "He found a rare book",
+          "He made a new friend"
         ],
         "c": 0,
-        "why": "Leo, konuşmanın işe yaraması için kusursuz olmasının gerekmediğini öğrendi."
+        "why": "Konuşma korkusunu aşmıştı."
+      },
+      {
+        "q": "What is the main message?",
+        "a": [
+          "Being understood matters more than perfection",
+          "Wait until grammar is perfect",
+          "Short talks are useless"
+        ],
+        "c": 0,
+        "why": "Kusursuz konuşmaktan önce iletişim kurmanın önemli olduğunu anlatıyor."
       }
     ],
     "prompt": "İngilizce konuşurken çekindiğin bir durumu ve bunu nasıl aşabileceğini yaz.",
@@ -2673,119 +2773,175 @@ window.A2_STORIES = [
     "unit": "Community",
     "type": "Hikâye",
     "title": "The Garden Behind the Wall",
-    "text": "There was an empty place behind a wall on Green Street. People walked past it every day. One spring, Mrs Green asked her neighbours to help clean it. She was a retired teacher. At first, only two people came. They took away old boxes and broken chairs. Children picked up stones. The next week, more people came. One person brought seeds. Another brought benches. A shop gave them tools. In summer, the empty place was a garden. People met there after work.",
-    "tr": "Green Street'te bir duvarın arkasında boş bir alan vardı. İnsanlar her gün oradan geçiyordu. Bir ilkbahar günü Mrs Green komşularından alanı temizlemeye yardım etmelerini istedi. Emekli bir öğretmendi. İlk başta yalnızca iki kişi geldi. Eski kutuları ve kırık sandalyeleri kaldırdılar. Çocuklar taşları topladı. Ertesi hafta daha fazla insan geldi. Biri tohum getirdi. Başka biri bank getirdi. Bir dükkân onlara alet verdi. Yazın boş alan bir bahçeye dönüştü. İnsanlar işten sonra orada buluştu.",
+    "text": "For years, the narrow strip of land behind the wall on Green Street had been used as an unofficial dumping place. Broken chairs, cardboard boxes and plastic bags collected there, while neighbours hurried past without looking. One spring, Mrs Green, a retired teacher who had lived on the street for thirty years, decided to ask the council what could be done. She learned that the land belonged to the local community but had simply been neglected. Rather than wait for a formal clean-up, she put a notice in the corner shop and invited residents to meet on Saturday. Only three people came at first. They cleared the rubbish and uncovered a patch of good soil. The following weekend, more neighbours joined them, bringing seeds, tools and two wooden benches. By early summer, the neglected strip had become a small shared garden. People who had barely exchanged greetings began watering the plants together and stopping for a chat.",
+    "tr": "Green Street'teki duvarın arkasında kalan dar arazi şeridi yıllardır izinsiz çöp bırakılan bir yer olarak kullanılıyordu. Kırık sandalyeler, karton kutular ve plastik poşetler orada birikiyor, komşular ise bakmadan yanından geçip gidiyordu. Bir ilkbahar günü, otuz yıldır bu sokakta yaşayan emekli öğretmen Mrs Green, belediyeye ne yapılabileceğini sormaya karar verdi. Arazinin mahalleye ait olduğunu ama ihmal edildiğini öğrendi. Resmî bir temizlik çalışmasını beklemek yerine köşe dükkânına bir duyuru astı ve sakinleri cumartesi günü buluşmaya çağırdı. İlk başta yalnızca üç kişi geldi. Çöpleri temizleyip verimli bir toprak parçasını ortaya çıkardılar. Ertesi hafta sonu daha fazla komşu onlara katıldı; tohumlar, aletler ve iki ahşap bank getirdiler. Yaz başında bakımsız arazi küçük bir ortak bahçeye dönüşmüştü. Daha önce zar zor selamlaşan insanlar birlikte bitkileri sulamaya ve sohbet etmek için durmaya başladı.",
     "words": [
+      [
+        "strip of land",
+        "arazi şeridi"
+      ],
+      [
+        "unofficial dumping place",
+        "izinsiz çöplük"
+      ],
+      [
+        "collected",
+        "birikti"
+      ],
+      [
+        "hurried past",
+        "aceleyle yanından geçip gitti"
+      ],
       [
         "retired teacher",
         "emekli öğretmen"
       ],
       [
-        "retired",
-        "emekli"
+        "the council",
+        "belediye"
+      ],
+      [
+        "belonged to",
+        "aitti"
+      ],
+      [
+        "neglected",
+        "ihmal edilmiş"
+      ],
+      [
+        "formal clean-up",
+        "resmî temizlik çalışması"
+      ],
+      [
+        "put a notice",
+        "duyuru astı"
+      ],
+      [
+        "residents",
+        "mahalle sakinleri"
+      ],
+      [
+        "cleared the rubbish",
+        "çöpleri temizledi"
+      ],
+      [
+        "uncovered",
+        "ortaya çıkardı"
+      ],
+      [
+        "shared garden",
+        "ortak bahçe"
+      ],
+      [
+        "barely exchanged greetings",
+        "zar zor selamlaşıyordu"
+      ],
+      [
+        "stopping for a chat",
+        "sohbet etmek için durmak"
       ]
     ],
     "focus": "Simple Past · neighbours and community",
     "questions": [
       {
-        "q": "Who suggested cleaning the land?",
+        "q": "What had the land been used for?",
         "a": [
-          "A shop owner",
-          "Mrs Green",
-          "A child"
-        ],
-        "c": 1,
-        "why": "Temizlik fikrini emekli öğretmen Mrs Green ortaya atıyor."
-      },
-      {
-        "q": "What did the neighbours find or bring?",
-        "a": [
-          "Seeds, benches and tools",
-          "A car and a tent",
-          "Books and computers"
-        ],
-        "c": 0,
-        "why": "Komşular tohum, bank ve alet getiriyor."
-      },
-      {
-        "q": "What did the empty space become?",
-        "a": [
-          "A car park",
-          "A private house",
-          "A shared garden"
-        ],
-        "c": 2,
-        "why": "Yazın alan ortak bir bahçeye dönüşüyor."
-      },
-      {
-        "q": "What was behind the high wall?",
-        "a": [
-          "An empty piece of land",
-          "A school playground",
+          "An unofficial dumping place",
+          "A playground",
           "A car park"
         ],
         "c": 0,
-        "why": "Green Street'in sonunda duvarın arkasında boş bir arazi vardı."
+        "why": "Arazi izinsiz çöp bırakılan bir yer olmuştu."
       },
       {
-        "q": "Why did people know little about the land?",
+        "q": "How long had Mrs Green lived there?",
         "a": [
-          "Nobody knew who owned it",
-          "It was always locked",
-          "It was far from the street"
+          "Thirty years",
+          "Three years",
+          "One year"
         ],
         "c": 0,
-        "why": "İnsanlar arazinin sahibini bilmiyordu."
+        "why": "Sokakta otuz yıldır yaşıyordu."
       },
       {
-        "q": "What was Mrs Green's former job?",
+        "q": "What did she ask the council?",
         "a": [
-          "Teacher",
-          "Shop assistant",
-          "Doctor"
+          "What could be done with the land",
+          "How to build a road",
+          "Where to open a shop"
         ],
         "c": 0,
-        "why": "Mrs Green emekli bir öğretmendi."
+        "why": "Arazinin nasıl değerlendirilebileceğini sordu."
       },
       {
-        "q": "How many neighbours came at first?",
+        "q": "Who owned the land?",
         "a": [
+          "The local community",
+          "Mrs Green",
+          "The shop owner"
+        ],
+        "c": 0,
+        "why": "Arazi mahalle topluluğuna aitti."
+      },
+      {
+        "q": "Why did she organise a meeting?",
+        "a": [
+          "She did not want to wait for official action",
+          "She wanted to sell it",
+          "The council ordered her"
+        ],
+        "c": 0,
+        "why": "Resmî temizlik çalışmasını beklemek istemedi."
+      },
+      {
+        "q": "How many came at first?",
+        "a": [
+          "Three",
           "Two",
-          "Five",
           "Ten"
         ],
         "c": 0,
-        "why": "İlk başta yalnızca iki kişi yardıma geldi."
+        "why": "İlk buluşmaya üç kişi geldi."
       },
       {
-        "q": "What did the children collect?",
+        "q": "What did they uncover?",
         "a": [
-          "Small stones",
-          "Old books",
-          "Wooden chairs"
+          "A patch of good soil",
+          "An old well",
+          "A stone path"
         ],
         "c": 0,
-        "why": "Çocuklar küçük taşları bir yığına taşıdı."
+        "why": "Çöpleri kaldırınca verimli bir toprak ortaya çıktı."
       },
       {
-        "q": "What did the local shop contribute?",
+        "q": "What did neighbours bring later?",
         "a": [
-          "Tools",
-          "Seeds",
-          "Food"
+          "Seeds, tools and benches",
+          "Paint and books",
+          "Food and instruments"
         ],
         "c": 0,
-        "why": "Mahalledeki dükkân onlara alet verdi."
+        "why": "Tohum, alet ve iki ahşap bank getirdiler."
       },
       {
-        "q": "What happened to the land by summer?",
+        "q": "What changed besides the land?",
         "a": [
-          "It became a shared garden",
-          "It became a private car park",
-          "It was sold"
+          "Neighbours began spending time together",
+          "The street became quieter",
+          "The land was sold"
         ],
         "c": 0,
-        "why": "Yaz geldiğinde unutulmuş alan ortak bahçeye dönüşmüştü."
+        "why": "Bahçe komşuları bir araya getirdi."
+      },
+      {
+        "q": "What does 'neglected' mean?",
+        "a": [
+          "Not cared for properly",
+          "Recently built",
+          "Privately owned"
+        ],
+        "c": 0,
+        "why": "Uzun süre bakımsız bırakılmış demektir."
       }
     ],
     "prompt": "Mahallende insanların birlikte yapabileceği faydalı bir işi anlat.",
@@ -2795,115 +2951,171 @@ window.A2_STORIES = [
     "unit": "Mistakes",
     "type": "Hikâye",
     "title": "The Wrong Birthday Cake",
-    "text": "Oliver wanted to buy a chocolate cake for his sister. He ordered one at a shop near his office. He was busy and did not check the message. On Saturday, he took the cake home. His sister opened the box. The cake said, “Happy Birthday, Olivia.” But his sister’s name was Sophie. Oliver felt bad. Sophie started to laugh. The shop had used the wrong name. Oliver called the shop. They made a new cake for the evening. The family ate both cakes and laughed together.",
-    "tr": "Oliver kız kardeşi için çikolatalı pasta almak istedi. Ofisinin yakınındaki bir dükkândan pasta sipariş etti. Yoğundu ve mesajı kontrol etmedi. Cumartesi günü pastayı eve götürdü. Kız kardeşi kutuyu açtı. Pastanın üzerinde “İyi ki doğdun, Olivia” yazıyordu. Ama kız kardeşinin adı Sophie'ydi. Oliver kötü hissetti. Sophie gülmeye başladı. Dükkân yanlış ismi kullanmıştı. Oliver dükkânı aradı. Akşam için yeni bir pasta yaptılar. Aile iki pastayı da yedi ve birlikte güldü.",
+    "text": "Oliver ordered a chocolate cake for his sister Sophie from a bakery near his office. The assistant asked him to confirm the spelling of the name, and Oliver replied to the message while walking into a meeting. He thought he had typed “Sophie”, but the message had corrected it to “Olivia”. On Saturday, he collected the cake without checking the writing. At home, Sophie lifted the lid and stared at the words on the icing. For a moment Oliver wished the floor would open beneath him. Then Sophie burst out laughing. “Who is Olivia, and why is she getting my cake?” she asked. Oliver rang the bakery and explained what had happened. The baker apologised and offered to prepare a replacement that evening. Sophie insisted they keep the first cake too. By the end of the night, the family had eaten both cakes and turned the mistake into a running joke.",
+    "tr": "Oliver, ofisinin yakınındaki bir pastaneden kız kardeşi Sophie için çikolatalı pasta sipariş etti. Görevli, ismin yazılışını doğrulamasını istedi. Oliver bir toplantıya girerken mesaja cevap verdi. “Sophie” yazdığını sanıyordu ama telefon mesajı “Olivia” olarak düzeltmişti. Cumartesi günü pastayı üzerindeki yazıyı kontrol etmeden aldı. Evde Sophie kutunun kapağını kaldırıp kremanın üzerindeki yazıya baktı. Oliver bir an yerin yarılmasını istedi. Sonra Sophie kahkahaya boğuldu. “Olivia kim ve benim pastamı neden o alıyor?” diye sordu. Oliver pastaneyi arayıp ne olduğunu açıkladı. Pastacı özür diledi ve akşam için yenisini hazırlamayı teklif etti. Sophie ilk pastayı da saklamaları konusunda ısrar etti. Gecenin sonunda aile iki pastayı da yemiş, hatayı sürekli anlatılan bir şakaya dönüştürmüştü.",
     "words": [
       [
-        "wrong name",
-        "yanlış isim"
+        "confirm the spelling",
+        "yazılışı doğrulamak"
+      ],
+      [
+        "replied to the message",
+        "mesaja cevap verdi"
+      ],
+      [
+        "walking into a meeting",
+        "toplantıya girerken"
+      ],
+      [
+        "typed",
+        "yazdı"
+      ],
+      [
+        "corrected it to",
+        "... olarak düzeltti"
+      ],
+      [
+        "collected",
+        "teslim aldı"
+      ],
+      [
+        "without checking",
+        "kontrol etmeden"
+      ],
+      [
+        "lifted the lid",
+        "kapağı kaldırdı"
+      ],
+      [
+        "icing",
+        "pasta kreması"
+      ],
+      [
+        "burst out laughing",
+        "kahkahaya boğuldu"
+      ],
+      [
+        "rang the bakery",
+        "pastaneyi aradı"
+      ],
+      [
+        "explained what had happened",
+        "ne olduğunu açıkladı"
+      ],
+      [
+        "replacement",
+        "yenisi; yedek ürün"
+      ],
+      [
+        "insisted",
+        "ısrar etti"
+      ],
+      [
+        "running joke",
+        "sürekli tekrarlanan şaka"
       ]
     ],
     "focus": "Simple Past · mistakes and solutions",
     "questions": [
       {
-        "q": "Why did Oliver order a cake?",
+        "q": "Who was the cake for?",
         "a": [
-          "For his sister's birthday",
-          "For his manager",
-          "For a wedding"
+          "Oliver's sister Sophie",
+          "His colleague Olivia",
+          "The bakery assistant"
         ],
         "c": 0,
-        "why": "Oliver kız kardeşine sürpriz yapmak istiyor."
+        "why": "Pasta kız kardeşi Sophie içindi."
       },
       {
-        "q": "What was wrong with the cake?",
+        "q": "What did the assistant ask him to do?",
         "a": [
-          "It was too small.",
-          "It had the wrong name.",
-          "It was not chocolate."
-        ],
-        "c": 1,
-        "why": "Pastanın üzerinde Olivia yazıyordu; kız kardeşinin adı Sophie'ydi."
-      },
-      {
-        "q": "How did the family react in the end?",
-        "a": [
-          "They threw both cakes away.",
-          "They became angry.",
-          "They ate both cakes and laughed."
-        ],
-        "c": 2,
-        "why": "Aile iki pastayı da yiyor ve hataya gülüyor."
-      },
-      {
-        "q": "What kind of cake did Oliver order?",
-        "a": [
-          "His sister's favourite chocolate cake",
-          "A vanilla wedding cake",
-          "A fruit cake"
+          "Confirm the spelling",
+          "Choose another flavour",
+          "Pay for delivery"
         ],
         "c": 0,
-        "why": "Oliver kız kardeşinin en sevdiği çikolatalı pastayı sipariş etti."
+        "why": "İsmin yazılışını doğrulamasını istedi."
       },
       {
-        "q": "Why didn't Oliver notice the mistake earlier?",
+        "q": "Why was the wrong name printed?",
         "a": [
-          "He was busy and did not check the message carefully",
-          "The bakery was closed",
-          "His sister changed her name"
+          "His phone corrected the message",
+          "The baker used an old order",
+          "He changed his sister's name"
         ],
         "c": 0,
-        "why": "O hafta meşguldü ve mesajı dikkatlice kontrol etmedi."
+        "why": "Telefon mesajdaki ismi otomatik düzeltti."
       },
       {
-        "q": "When did Oliver collect the cake?",
+        "q": "When did he collect the cake?",
         "a": [
-          "On Saturday",
-          "On Friday",
-          "On Sunday"
+          "Saturday",
+          "Friday",
+          "Sunday"
         ],
         "c": 0,
-        "why": "Pastayı cumartesi günü aldı."
+        "why": "Pastayı cumartesi aldı."
       },
       {
-        "q": "What name was written on the cake?",
+        "q": "What did Oliver forget to do?",
         "a": [
-          "Olivia",
-          "Sophie",
-          "Oliver"
+          "Check the writing",
+          "Pay for the cake",
+          "Bring a box"
         ],
         "c": 0,
-        "why": "Pastada Happy Birthday, Olivia yazıyordu."
+        "why": "Üzerindeki yazıyı kontrol etmedi."
       },
       {
-        "q": "What was his sister's real name?",
+        "q": "What did Sophie do at first?",
         "a": [
-          "Sophie",
-          "Olivia",
-          "Anna"
+          "Stared at the words",
+          "Started crying",
+          "Left the room"
         ],
         "c": 0,
-        "why": "Oliver'ın kız kardeşinin adı Sophie'ydi."
+        "why": "Kutuyu açınca yazıya baktı."
       },
       {
-        "q": "Why had the baker written the wrong name?",
+        "q": "How did she react moments later?",
         "a": [
-          "The baker copied it from an old order",
-          "Oliver gave the wrong address",
-          "The box belonged to someone else"
+          "Burst out laughing",
+          "Threw the cake away",
+          "Called the bakery"
         ],
         "c": 0,
-        "why": "Fırıncı ismi eski bir siparişten kopyalamıştı."
+        "why": "Biraz sonra kahkahaya boğuldu."
       },
       {
-        "q": "What did the bakery offer?",
+        "q": "What did the baker offer?",
         "a": [
-          "A new cake for the evening",
-          "A full refund only",
-          "A free dinner"
+          "A replacement that evening",
+          "A free holiday",
+          "No refund"
         ],
         "c": 0,
-        "why": "Dükkân akşam için yeni bir pasta teklif etti."
+        "why": "Aynı akşam yenisini hazırlamayı teklif etti."
+      },
+      {
+        "q": "Why keep the first cake?",
+        "a": [
+          "She found the mistake funny",
+          "She preferred the name",
+          "She wanted to return it"
+        ],
+        "c": 0,
+        "why": "Hata ona komik geldi."
+      },
+      {
+        "q": "What became a running joke?",
+        "a": [
+          "The cake with Olivia's name",
+          "The bakery's address",
+          "Oliver's meeting"
+        ],
+        "c": 0,
+        "why": "Yanlış isimli pasta aile içinde sürekli anlatılan şakaya dönüştü."
       }
     ],
     "prompt": "Yanlışlıkla yaptığın bir hatayı ve sonrasında neler olduğunu anlat.",
@@ -2913,127 +3125,179 @@ window.A2_STORIES = [
     "unit": "Nature",
     "type": "Hikâye",
     "title": "A Walk in the Fog",
-    "text": "Ben and his daughter Ruby went for a walk in the hills on Sunday. The weather was good when they left the village. Then they came to a forest, and it became foggy. Ruby wanted to keep walking. Ben looked at the map on his phone. They were on the wrong path. He asked Ruby to wait by a big tree. He looked for the right path and found it a few minutes later. They walked back to the village. They were safe. They decided to come back another day.",
-    "tr": "Ben ve kızı Ruby pazar günü tepelerde yürüyüşe çıktı. Köyden ayrıldıklarında hava güzeldi. Sonra bir ormana geldiler ve hava sisli oldu. Ruby yürümeye devam etmek istedi. Ben telefonundaki haritaya baktı. Yanlış yoldaydılar. Ruby'den büyük bir ağacın yanında beklemesini istedi. Doğru yolu aradı ve birkaç dakika sonra buldu. Köye geri yürüdüler. Güvendeydiler. Başka bir gün yeniden gelmeye karar verdiler.",
+    "text": "Ben and his daughter Ruby set out for a walk in the hills after breakfast. The forecast had promised clear skies, so they left their raincoats at the cottage. By the time they reached the forest, however, a thick fog had settled over the path. Ruby wanted to continue because she could hear a stream somewhere ahead. Ben checked the map on his phone and realised they had taken a turning that was not on the marked route. He asked Ruby to stay beside a large tree while he compared the map with the trail signs. A few minutes later, he spotted a wooden post half-hidden in the mist, showing the way back to the village. They followed the marked path slowly and reached the cottage before the afternoon grew dark. Ruby was disappointed about missing the stream, but Ben explained that turning back had been the sensible choice. They agreed to return on a clear day, with their raincoats and a paper map as well.",
+    "tr": "Ben ve kızı Ruby kahvaltıdan sonra tepelerde yürüyüşe çıktı. Hava tahmini gökyüzünün açık olacağını söylemişti, bu yüzden yağmurluklarını kulübede bıraktılar. Ancak ormana ulaştıklarında patikaya yoğun sis çökmüştü. Ruby ileride bir yerde derenin sesini duyduğu için yürümeye devam etmek istedi. Ben telefonundaki haritayı kontrol etti ve işaretli güzergâhta olmayan bir patikaya saptıklarını fark etti. Haritayı patika işaretleriyle karşılaştırırken Ruby'den büyük bir ağacın yanında beklemesini istedi. Birkaç dakika sonra sisin yarı gizlediği ahşap bir yön levhası gördü; levha köye dönüş yolunu gösteriyordu. İşaretli patikayı yavaşça takip edip hava kararmadan kulübeye ulaştılar. Ruby dereye ulaşamadıkları için hayal kırıklığına uğramıştı ama Ben geri dönmenin akıllıca bir karar olduğunu açıkladı. Yağmurluklarını ve kâğıt haritayı da yanlarına alarak açık bir günde tekrar gelmeye karar verdiler.",
     "words": [
       [
-        "forest",
-        "orman"
+        "set out",
+        "yola koyulmak"
       ],
       [
-        "foggy",
-        "sisli"
+        "forecast",
+        "hava tahmini"
       ],
       [
-        "wrong path",
-        "yanlış patika"
+        "cottage",
+        "kır evi; kulübe"
       ],
       [
-        "looked for",
-        "aradığı"
+        "thick fog",
+        "yoğun sis"
+      ],
+      [
+        "had settled over",
+        "üzerine çökmüştü"
+      ],
+      [
+        "stream",
+        "dere"
+      ],
+      [
+        "realised",
+        "fark etti"
+      ],
+      [
+        "turning",
+        "sapak"
+      ],
+      [
+        "marked route",
+        "işaretli güzergâh"
+      ],
+      [
+        "trail signs",
+        "patika işaretleri"
+      ],
+      [
+        "half-hidden",
+        "yarı gizlenmiş"
+      ],
+      [
+        "mist",
+        "sis; pus"
+      ],
+      [
+        "followed the marked path",
+        "işaretli patikayı takip etti"
+      ],
+      [
+        "disappointed",
+        "hayal kırıklığına uğramış"
+      ],
+      [
+        "sensible choice",
+        "akıllıca karar"
+      ],
+      [
+        "turning back",
+        "geri dönmek"
+      ],
+      [
+        "paper map",
+        "kâğıt harita"
       ]
     ],
     "focus": "Simple Past · directions and safety",
     "questions": [
       {
-        "q": "Who went for a walk together?",
+        "q": "When did they start walking?",
         "a": [
-          "Ben and Ruby",
-          "Ben and his brother",
-          "Ruby and her friend"
+          "After breakfast",
+          "Before sunrise",
+          "After lunch"
         ],
         "c": 0,
-        "why": "Öykünün ilk cümlesinde Ben ve kızı Ruby yürüyüşe çıkıyor."
+        "why": "Kahvaltıdan sonra yürüyüşe çıktılar."
       },
       {
-        "q": "Why did Ben stop and check his phone?",
+        "q": "Why did they leave raincoats behind?",
         "a": [
-          "He had lost his keys.",
-          "They had taken the wrong turn.",
-          "Ruby was tired."
-        ],
-        "c": 1,
-        "why": "Sis içinde yanlış yola saptıklarını fark ediyor."
-      },
-      {
-        "q": "What did they decide about the stream?",
-        "a": [
-          "To find it that day",
-          "To cross it",
-          "To visit it another day"
-        ],
-        "c": 2,
-        "why": "Güvenli biçimde köye dönüp dereyi başka güne bırakıyorlar."
-      },
-      {
-        "q": "Where did Ben and Ruby go for a walk?",
-        "a": [
-          "In the hills",
-          "Along the beach",
-          "Through the city"
+          "The forecast promised clear skies",
+          "They had lost them",
+          "They were too heavy"
         ],
         "c": 0,
-        "why": "Baba ve kızı tepelerde yürüyüşe çıktı."
+        "why": "Hava tahmini açık hava vaat ediyordu."
       },
       {
-        "q": "What was the weather like when they left the village?",
+        "q": "What happened near the forest?",
         "a": [
-          "Clear",
-          "Rainy",
-          "Snowy"
+          "Thick fog covered the path",
+          "It began to snow",
+          "The stream flooded"
         ],
         "c": 0,
-        "why": "Köyden ayrıldıklarında hava açıktı."
-      },
-      {
-        "q": "When did the fog appear?",
-        "a": [
-          "When they reached the forest",
-          "Before they left home",
-          "After they returned"
-        ],
-        "c": 0,
-        "why": "Ormana ulaştıklarında yoğun sis çıktı."
+        "why": "Patikaya yoğun sis çökmüştü."
       },
       {
         "q": "Why did Ruby want to continue?",
         "a": [
-          "She could hear a nearby stream",
-          "She wanted to find a shop",
-          "She was looking for a friend"
+          "She could hear a stream",
+          "She saw a shop",
+          "She wanted to meet a friend"
         ],
         "c": 0,
-        "why": "Yakındaki derenin sesini duyduğu için yürümeye devam etmek istedi."
+        "why": "İleriden dere sesi duyduğunu düşünüyordu."
       },
       {
-        "q": "What did Ben discover on his phone?",
+        "q": "What did Ben realise?",
         "a": [
-          "They had taken the wrong turn",
-          "The weather would improve",
-          "The stream was closed"
+          "They had left the marked route",
+          "The cottage was nearby",
+          "The stream was behind them"
         ],
         "c": 0,
-        "why": "Telefondaki patikayı kontrol edince yanlış yola saptıklarını fark etti."
+        "why": "İşaretli güzergâhtan ayrıldıklarını fark etti."
       },
       {
-        "q": "Where did Ben ask Ruby to wait?",
+        "q": "Where did he ask Ruby to wait?",
         "a": [
           "Beside a large tree",
-          "Near the stream",
-          "At the village entrance"
+          "At the cottage",
+          "Near the stream"
         ],
         "c": 0,
-        "why": "İşaretli yolu ararken Ruby'den büyük bir ağacın yanında beklemesini istedi."
+        "why": "Büyük bir ağacın yanında beklemesini istedi."
       },
       {
-        "q": "Why did they return to the village?",
+        "q": "What helped them find the way back?",
         "a": [
-          "To stay safe rather than continue in the fog",
-          "Because the stream had dried up",
-          "Because it was getting dark"
+          "A wooden route post",
+          "A passing cyclist",
+          "A phone call"
         ],
         "c": 0,
-        "why": "İşaretli patikayı bulduktan sonra güvenli biçimde köye dönüp dere ziyaretini ertelediler."
+        "why": "Ahşap yön levhası köye dönüşü gösterdi."
+      },
+      {
+        "q": "How did they return?",
+        "a": [
+          "They followed the marked path slowly",
+          "They crossed the stream",
+          "They took a shortcut"
+        ],
+        "c": 0,
+        "why": "İşaretli patikayı yavaşça takip ettiler."
+      },
+      {
+        "q": "Why was Ruby disappointed?",
+        "a": [
+          "They did not reach the stream",
+          "She forgot lunch",
+          "The walk was too short"
+        ],
+        "c": 0,
+        "why": "Dereye ulaşamadıkları için hayal kırıklığına uğradı."
+      },
+      {
+        "q": "What would they take next time?",
+        "a": [
+          "Raincoats and a paper map",
+          "A bicycle",
+          "A tent"
+        ],
+        "c": 0,
+        "why": "Bir sonraki sefer yağmurluk ve kâğıt harita götürecekler."
       }
     ],
     "prompt": "Bir gezi sırasında planını değiştirmek zorunda kaldığın bir durumu anlat.",
