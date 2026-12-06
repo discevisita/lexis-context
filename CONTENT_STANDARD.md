@@ -98,23 +98,22 @@ For every content release:
 7. Run a JavaScript syntax check and verify the published cache version.
 8. Manually review translations in batches; automated checks cannot prove semantic accuracy.
 
-## Current audit snapshot
+## Current audit snapshot — 6 December 2026
 
-- Word records: 1,131; all are now loaded rather than silently limiting the app to the first 1,000.
-- Verb and verb-pattern records: 546.
-- Source sentence records: 1,266.
-- Daily-expression records: 355, now displayed in a dedicated third deck.
-- Duplicate English fronts: none within the 355-card expression collection; exact overlaps are removed between the visible decks.
-- Missing required fields: none at the last structural check.
-- The 13 tense filters remain intact: 50 examples in each group except Past Perfect Continuous, which has 30.
-- A first 280-example tense-content pass replaced mechanical or incomplete constructions with fuller contexts and corresponding Turkish translations.
+- Word records: 1,141, including 10 added everyday equivalents and regional alternatives.
+- Verb and verb-pattern records: 570, including a dedicated **had** card that explains its past-simple, past-participle and auxiliary uses.
+- Source sentence records: 1,356.
+- Daily-expression records: 474 across eight categories; all have a front, meaning, natural example and Turkish translation.
+- Reusable sentence-building structures: 52; pronoun cards: 35.
+- Duplicate fronts: zero within the word, verb, sentence and daily-expression source collections. Pronoun fronts may repeat intentionally when the grammatical function differs.
+- Missing required fields: zero in the checked source collections.
+- All 13 tense/aspect filters remain intact: 50 examples in 12 groups and 30 in Past Perfect Continuous.
+- Reworked the repetitive example sets in Present Perfect, Past Perfect, Present Perfect Continuous, Past Perfect Continuous, Future Perfect and Future Perfect Continuous. The source sentence-array positions and card counts were preserved so existing learned-card indices remain aligned.
+- Added common international alternatives alongside regional terms (for example, holiday/vacation, queue/line, lift/elevator, rubbish/trash, takeaway/takeout, petrol/gas and postcode/ZIP code).
+- Fixed a sentence-card display condition that could show an unrelated tense heading after switching sections.
+- English speech now selects an available English voice from the device, preferring its default English voice and then common English locales. Voice availability still depends on the browser/device.
 
-**Important remaining work:** the structural checks above do not mean every one of the 1,131 word meanings and 1,266 sentence translations has already received a full human bilingual review. The full frequency ranking also remains a separate verification task; until the ranked corpus data is checked item by item, the collection should be described as a source-informed core plus practical supplement, not an exact corpus-ranked top-1,000 list.
-
-## Pronunciation and accent setting
-
-Card audio currently requests the `en-US` locale as a default voice setting; it does not define the vocabulary or grammar standard. There is no accent selector. Actual voice quality and available voice names depend on the voices installed and exposed by the learner's browser or iOS device. The app requests the `en-US` locale, but cannot guarantee that every device provides the same native voice.
-
+**Important limits:** These structural and model-assisted checks do not mean every one of the 1,141 word meanings, 570 verb/pattern records and 1,356 sentence translations has received a full human bilingual proofread. The frequency priority list is source-informed and editorial; it is not an exact corpus-ranked list. A final native-speaker/editorial proofread is still advisable before describing the content as professionally certified.
 
 ## Semantic review log — 5 December 2026
 
