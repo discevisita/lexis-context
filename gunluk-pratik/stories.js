@@ -3307,167 +3307,167 @@ window.A2_STORIES = [
     "unit": "Kindness",
     "type": "Hikâye",
     "title": "A Cup of Tea for Mr Harris",
-    "text": "Mr Harris lived alone in a small house at the end of the road. He rarely spoke to his neighbours, although he always waved when they passed. One cold afternoon, the electricity went off in several houses. A young neighbour, Amira, noticed that Mr Harris's windows were dark and knocked on his door. He opened it wearing a thick coat and said that he was perfectly fine. Amira invited him to her warm kitchen for tea while the electricity company repaired the problem. At first he refused, but the smell of fresh bread changed his mind. Over tea, he told her stories about the town before the new buildings appeared.",
-    "tr": "Mr Harris yolun sonundaki küçük bir evde yalnız yaşıyordu. Komşularıyla nadiren konuşurdu ama yanından geçenlere her zaman el sallardı. Soğuk bir öğleden sonra birkaç evde elektrik kesildi. Genç komşusu Amira, Mr Harris'in pencerelerinin karanlık olduğunu fark edip kapısını çaldı. Adam kalın bir paltoyla kapıyı açtı ve gayet iyi olduğunu söyledi. Elektrik şirketi sorunu giderene kadar Amira onu sıcak mutfağında çay içmeye davet etti. Önce reddetti ama taze ekmek kokusu fikrini değiştirdi. Çay içerken yeni binalar yapılmadan önce kasabanın nasıl olduğunu anlatmaya başladı.",
+    "text": "Mr Harris had lived at the end of Willow Road for nearly forty years. Most neighbours knew him only as the quiet man who raised a hand when they passed. One winter afternoon, a power cut left several houses in darkness. Amira, who lived next door, noticed that his usual reading lamp was off and went to check on him. He opened the door wearing his coat and insisted he was managing perfectly well. Yet the rooms behind him were cold, and his mobile phone had almost run out of battery. Amira invited him to wait in her kitchen until the electricity came back. He hesitated, then accepted when he smelled the bread she had just taken from the oven. Over tea, he began describing the old town: the market that used to fill the square, the cinema that had closed, and the river path before the new road was built. Amira listened carefully. By the time the lights came on, Mr Harris had promised to show her some photographs the following weekend.",
+    "tr": "Mr Harris yaklaşık kırk yıldır Willow Road'un sonundaki evde yaşıyordu. Komşuların çoğu onu yalnızca yanlarından geçerken elini kaldıran sessiz adam olarak tanıyordu. Kışın bir öğleden sonra elektrik kesintisi birkaç evi karanlıkta bıraktı. Yan komşusu Amira, onun her zamanki okuma lambasının yanmadığını fark edip kontrol etmeye gitti. Adam paltosuyla kapıyı açtı ve gayet iyi idare ettiğinde ısrar etti. Ancak arkasındaki odalar soğuktu ve cep telefonunun şarjı bitmek üzereydi. Amira elektrik gelene kadar mutfağında beklemesini teklif etti. Önce tereddüt etti ama Amira'nın fırından yeni çıkardığı ekmeğin kokusunu alınca kabul etti. Çay içerken eski kasabayı anlatmaya başladı: meydanı dolduran pazarı, kapanan sinemayı ve yeni yol yapılmadan önceki nehir yolunu. Amira dikkatle dinledi. Elektrik geldiğinde Mr Harris, ertesi hafta sonu ona birkaç fotoğraf göstereceğine söz vermişti.",
     "words": [
       [
-        "rarely",
-        "nadiren"
+        "for nearly forty years",
+        "yaklaşık kırk yıldır"
       ],
       [
-        "neighbour",
-        "komşu"
+        "raised a hand",
+        "elini kaldırdı"
       ],
       [
-        "although",
-        "-e rağmen"
-      ],
-      [
-        "electricity went off",
-        "elektrik kesildi"
-      ],
-      [
-        "electricity",
-        "elektrik"
-      ],
-      [
-        "several",
-        "birkaç"
+        "power cut",
+        "elektrik kesintisi"
       ],
       [
         "noticed",
         "fark etti"
       ],
       [
-        "notice",
-        "fark etmek"
+        "went to check on",
+        "durumunu kontrol etmeye gitti"
       ],
       [
-        "knocked",
-        "kapıyı çaldı"
+        "insisted",
+        "ısrar etti"
       ],
       [
-        "perfectly fine",
-        "gayet iyi"
+        "managing perfectly well",
+        "gayet iyi idare etmek"
       ],
       [
-        "perfectly",
-        "kusursuz biçimde"
+        "run out of battery",
+        "şarjı bitmek"
       ],
       [
-        "electricity company",
-        "elektrik şirketi"
+        "hesitated",
+        "tereddüt etti"
       ],
       [
-        "repaired",
-        "tamir etti"
+        "taken from the oven",
+        "fırından çıkarmış"
       ],
       [
-        "refused",
-        "reddetti"
+        "used to fill",
+        "eskiden doldururdu"
+      ],
+      [
+        "had closed",
+        "kapanmıştı"
+      ],
+      [
+        "listened carefully",
+        "dikkatle dinledi"
+      ],
+      [
+        "promised to show",
+        "göstermeye söz verdi"
       ]
     ],
     "focus": "Simple Past · although / while · nazik davet",
     "questions": [
       {
-        "q": "How did Mr Harris usually greet his neighbours?",
+        "q": "How long had Mr Harris lived on Willow Road?",
         "a": [
-          "He waved to them.",
-          "He invited them inside.",
-          "He ignored them."
+          "Nearly forty years",
+          "Four months",
+          "Since the previous winter"
         ],
         "c": 0,
-        "why": "Komşularıyla az konuşsa da onlara el sallardı."
+        "why": "Öyküde Willow Road'da yaklaşık kırk yıldır yaşadığı belirtiliyor."
       },
       {
-        "q": "Why did Amira knock on his door?",
+        "q": "What happened one winter afternoon?",
         "a": [
-          "She needed sugar.",
-          "His windows were dark during the power cut.",
-          "She wanted to borrow a book."
-        ],
-        "c": 1,
-        "why": "Elektrik kesintisinde pencerelerinin karanlık olduğunu fark ediyor."
-      },
-      {
-        "q": "What changed Mr Harris's mind?",
-        "a": [
-          "The smell of fresh bread",
-          "The sound of music",
-          "A phone call"
+          "A power cut affected several houses",
+          "A storm flooded the road",
+          "The heating was replaced"
         ],
         "c": 0,
-        "why": "Taze ekmek kokusu onu çay davetini kabul etmeye ikna ediyor."
+        "why": "Elektrik kesintisi birkaç evi karanlıkta bıraktı."
       },
       {
-        "q": "Where did Mr Harris live?",
+        "q": "Why did Amira visit him?",
         "a": [
-          "In a small house at the end of the road",
-          "In a large apartment",
-          "Above a bakery"
+          "His usual reading lamp was off",
+          "He had asked to borrow money",
+          "She wanted to use his phone"
         ],
         "c": 0,
-        "why": "Mr Harris yolun sonundaki küçük bir evde tek başına yaşıyordu."
+        "why": "Her zamanki lambasının yanmadığını fark edip durumunu kontrol etti."
       },
       {
-        "q": "How often did he speak to his neighbours?",
+        "q": "What suggested he might need help?",
         "a": [
-          "Rarely",
-          "Every day",
-          "Only at weekends"
+          "His rooms were cold and his phone battery was low",
+          "He had lost his house keys",
+          "He was waiting outside"
         ],
         "c": 0,
-        "why": "Komşularıyla nadiren konuşurdu ama onlara el sallardı."
+        "why": "Odalar soğuktu ve telefonunun şarjı bitmek üzereydi."
       },
       {
-        "q": "What happened one cold afternoon?",
+        "q": "Why did he first hesitate?",
         "a": [
-          "The electricity went off in several houses",
-          "The heating broke in one room",
-          "A storm damaged the roof"
+          "He was used to managing on his own",
+          "He disliked tea",
+          "He did not know Amira"
         ],
         "c": 0,
-        "why": "Birçok evde elektrik kesildi."
+        "why": "Amira'nın teklifini hemen kabul etmeyip önce tereddüt etti."
       },
       {
-        "q": "Who noticed that Mr Harris's windows were dark?",
+        "q": "What changed his mind?",
         "a": [
-          "Amira",
-          "The electricity worker",
-          "A shopkeeper"
+          "The smell of freshly baked bread",
+          "The sound of the television",
+          "A message from the electricity company"
         ],
         "c": 0,
-        "why": "Genç komşusu Amira karanlık pencereleri fark etti."
+        "why": "Fırından yeni çıkan ekmeğin kokusu fikrini değiştirdi."
       },
       {
-        "q": "What did Mr Harris say when he opened the door?",
+        "q": "What did he describe over tea?",
         "a": [
-          "He was perfectly fine",
-          "He needed a doctor",
-          "He was waiting for his family"
+          "How the town had changed",
+          "His years at university",
+          "A journey abroad"
         ],
         "c": 0,
-        "why": "Kalın bir palto giymişti ve iyi olduğunu söyledi."
+        "why": "Eski pazar, kapanan sinema ve nehir yolunu anlattı."
       },
       {
-        "q": "Why did Amira invite him inside?",
+        "q": "What does 'used to fill the square' tell us?",
         "a": [
-          "To keep him warm while the electricity was being repaired",
-          "To help him move house",
-          "To look at his photographs"
+          "The market was there regularly in the past",
+          "The market is still there every day",
+          "The square was always empty"
         ],
         "c": 0,
-        "why": "Elektrik şirketi sorunu çözerken onu sıcak mutfağında çaya davet etti."
+        "why": "Pazarın geçmişte meydanı düzenli olarak doldurduğunu anlatır."
       },
       {
-        "q": "What did Mr Harris talk about over tea?",
+        "q": "What did Amira do while he spoke?",
         "a": [
-          "The town before the new buildings appeared",
-          "His job at the electricity company",
-          "His next holiday"
+          "She listened carefully",
+          "She interrupted him",
+          "She took notes for work"
         ],
         "c": 0,
-        "why": "Çay içerken yeni binalar yapılmadan önceki kasabayı anlattı."
+        "why": "Amira onu dikkatle dinledi."
+      },
+      {
+        "q": "What did Mr Harris promise?",
+        "a": [
+          "To show her some photographs the next weekend",
+          "To repair her kitchen light",
+          "To invite the whole street for dinner"
+        ],
+        "c": 0,
+        "why": "Ertesi hafta sonu ona fotoğraflarını göstermeye söz verdi."
       }
     ],
     "prompt": "Birine küçük bir iyilik yaptığın veya birinden iyilik gördüğün bir olayı anlat.",
@@ -3477,167 +3477,171 @@ window.A2_STORIES = [
     "unit": "Work",
     "type": "Hikâye",
     "title": "The Missing Presentation",
-    "text": "On the morning of an important meeting, Priya arrived at the office early to prepare her presentation. She opened her laptop, connected it to the screen and searched for the file. It was not there. She checked her email and then her cloud folder, but the latest version seemed to have disappeared. For a moment, she felt panic rising. Then she remembered that she had sent a copy to her colleague the previous evening. She called him, and he found the file in his inbox. Priya downloaded it just before the meeting began. Her hands were still shaking, but her presentation went smoothly.",
-    "tr": "Önemli bir toplantının sabahında Priya sunumunu hazırlamak için ofise erken geldi. Dizüstü bilgisayarını açtı, ekrana bağladı ve dosyayı aradı. Dosya orada değildi. E-postasını ve bulut klasörünü kontrol etti ama en son sürüm kaybolmuş gibiydi. Bir an paniklemeye başladı. Sonra önceki akşam bir kopyasını iş arkadaşına gönderdiğini hatırladı. Onu aradı ve arkadaşı dosyayı gelen kutusunda buldu. Priya toplantı başlamadan hemen önce dosyayı indirdi. Elleri hâlâ titriyordu ama sunumu sorunsuz geçti.",
+    "text": "Priya arrived early for a meeting with the regional team. She had spent the previous week preparing a presentation about a new service, and the latest version included figures that had changed the night before. When she connected her laptop to the meeting-room screen, the folder was empty. She checked the desktop, searched her email and opened the cloud folder, but could find only an older draft. Panic began to rise; presenting the wrong figures could damage the team's proposal. Then she remembered sending a copy to Daniel, a colleague who had asked to review one slide the previous evening. She called him and explained the situation. Daniel found the attachment in his inbox and sent it back immediately. Priya checked the file name and the date before opening it. The meeting started two minutes later. Her hands were still shaking, but the figures were correct and the discussion went smoothly. Afterwards, she set up an automatic backup so the same problem would be less likely to happen again.",
+    "tr": "Priya, bölge ekibiyle yapacağı toplantı için erkenden geldi. Yeni bir hizmet hakkındaki sunumu önceki hafta boyunca hazırlamıştı ve en son sürümde bir önceki gece değişen rakamlar vardı. Dizüstü bilgisayarını toplantı odasındaki ekrana bağladığında klasör boştu. Masaüstünü kontrol etti, e-postasında arama yaptı ve bulut klasörünü açtı ama yalnızca eski bir taslak bulabildi. Paniklemeye başladı; yanlış rakamları sunmak ekibin teklifine zarar verebilirdi. Sonra, önceki akşam bir slaytı incelemek isteyen iş arkadaşı Daniel'e bir kopya gönderdiğini hatırladı. Onu arayıp durumu açıkladı. Daniel eki gelen kutusunda bulup hemen geri gönderdi. Priya dosyayı açmadan önce adını ve tarihini kontrol etti. Toplantı iki dakika sonra başladı. Elleri hâlâ titriyordu ama rakamlar doğruydu ve görüşme sorunsuz ilerledi. Sonrasında aynı sorunun yeniden yaşanma ihtimalini azaltmak için otomatik yedekleme kurdu.",
     "words": [
       [
-        "prepare",
-        "hazırlamak"
+        "regional team",
+        "bölge ekibi"
       ],
       [
-        "presentation",
-        "sunum"
-      ],
-      [
-        "cloud folder",
-        "bulut klasörü"
-      ],
-      [
-        "cloud",
-        "bulut"
+        "previous week",
+        "önceki hafta"
       ],
       [
         "latest version",
         "en son sürüm"
       ],
       [
-        "disappeared",
-        "ortadan kayboldu"
+        "figures",
+        "rakamlar; veriler"
       ],
       [
-        "panic",
-        "panik"
+        "connected ... to",
+        "...e bağladı"
+      ],
+      [
+        "meeting-room screen",
+        "toplantı odası ekranı"
+      ],
+      [
+        "older draft",
+        "eski taslak"
+      ],
+      [
+        "panic began to rise",
+        "paniğe kapılmaya başladı"
+      ],
+      [
+        "damage the proposal",
+        "teklife zarar vermek"
       ],
       [
         "colleague",
         "iş arkadaşı"
       ],
       [
-        "previous evening",
-        "önceki akşam"
+        "review",
+        "gözden geçirmek"
+      ],
+      [
+        "attachment",
+        "e-posta eki"
       ],
       [
         "inbox",
         "gelen kutusu"
       ],
       [
-        "downloaded",
-        "indirdi"
+        "automatic backup",
+        "otomatik yedekleme"
       ],
       [
-        "shaking",
-        "titreyen"
-      ],
-      [
-        "went smoothly",
-        "sorunsuz ilerledi"
-      ],
-      [
-        "smoothly",
-        "sorunsuz şekilde"
+        "less likely",
+        "daha düşük ihtimalli"
       ]
     ],
     "focus": "Past Perfect · Simple Past · problem çözme",
     "questions": [
       {
-        "q": "Why did Priya arrive early?",
+        "q": "Why had Priya arrived early?",
         "a": [
-          "To prepare her presentation",
-          "To meet a friend",
-          "To clean the office"
+          "She had a meeting with the regional team",
+          "She wanted to repair the screen",
+          "She was meeting a new client at a café"
         ],
         "c": 0,
-        "why": "Toplantı öncesinde sunumunu hazırlamak istiyordu."
+        "why": "Bölge ekibiyle toplantısı olduğu için erkenden gelmişti."
       },
       {
-        "q": "Where was the backup copy?",
+        "q": "What had changed in the latest version?",
         "a": [
-          "On a USB stick",
-          "In her colleague's inbox",
-          "At home"
-        ],
-        "c": 1,
-        "why": "Önceki akşam iş arkadaşına bir kopya göndermişti."
-      },
-      {
-        "q": "How did the presentation go?",
-        "a": [
-          "It was cancelled.",
-          "It went smoothly.",
-          "The screen did not work."
-        ],
-        "c": 1,
-        "why": "Dosyayı zamanında buldu ve sunumu sorunsuz geçti."
-      },
-      {
-        "q": "What was Priya preparing for?",
-        "a": [
-          "An important meeting",
-          "A job interview",
-          "A family celebration"
+          "Some figures",
+          "The presentation title",
+          "The meeting time"
         ],
         "c": 0,
-        "why": "Priya önemli bir toplantı için sunumunu hazırlıyordu."
+        "why": "En son sürümde bir önceki gece değişen rakamlar vardı."
       },
       {
-        "q": "What equipment did she connect to her laptop?",
+        "q": "What did Priya find in the cloud folder?",
         "a": [
-          "A screen",
-          "A printer",
-          "A camera"
+          "Only an older draft",
+          "The latest presentation",
+          "A blank email"
         ],
         "c": 0,
-        "why": "Dizüstü bilgisayarını ekrana bağladı."
+        "why": "Bulut klasöründe yalnızca eski bir taslak buldu."
       },
       {
-        "q": "Where did Priya first look for the missing file?",
+        "q": "Why would the wrong figures be serious?",
         "a": [
-          "On her laptop",
-          "In the meeting room",
-          "On a colleague's desk"
+          "They could damage the team's proposal",
+          "They would make the meeting longer",
+          "They would change the room booking"
         ],
         "c": 0,
-        "why": "Önce bilgisayarında dosyayı aradı."
+        "why": "Yanlış rakamlar ekibin teklifine zarar verebilirdi."
       },
       {
-        "q": "Which two places did she check next?",
+        "q": "Who had received a copy the previous evening?",
         "a": [
-          "Her email and cloud folder",
-          "The printer and the office phone",
-          "Her calendar and browser"
+          "Daniel",
+          "The regional manager",
+          "A customer"
         ],
         "c": 0,
-        "why": "E-postasını ve bulut klasörünü kontrol etti."
+        "why": "Bir slaytı incelemesi için Daniel'e kopya göndermişti."
       },
       {
-        "q": "When had Priya sent a copy to her colleague?",
-        "a": [
-          "The previous evening",
-          "That morning",
-          "A week earlier"
-        ],
-        "c": 0,
-        "why": "Yedek kopyayı önceki akşam iş arkadaşına göndermişti."
-      },
-      {
-        "q": "Where did the colleague find the file?",
+        "q": "Where did Daniel find the file?",
         "a": [
           "In his inbox",
-          "On a USB drive",
-          "In a shared office folder"
+          "On Priya's desktop",
+          "In the meeting room"
         ],
         "c": 0,
-        "why": "İş arkadaşı dosyayı gelen kutusunda buldu."
+        "why": "Dosyayı gelen kutusundaki ekte buldu."
       },
       {
-        "q": "When did Priya download the file?",
+        "q": "What did Priya check before opening the file?",
         "a": [
-          "Just before the meeting began",
-          "After the meeting",
-          "During her lunch break"
+          "The file name and date",
+          "The font and colour",
+          "The number of slides only"
         ],
         "c": 0,
-        "why": "Dosyayı toplantı başlamadan hemen önce indirdi."
+        "why": "Dosya adını ve tarihini kontrol etti."
+      },
+      {
+        "q": "How much time remained before the meeting?",
+        "a": [
+          "Two minutes",
+          "Twenty minutes",
+          "One hour"
+        ],
+        "c": 0,
+        "why": "Toplantı dosyayı bulduktan iki dakika sonra başladı."
+      },
+      {
+        "q": "How did the discussion go?",
+        "a": [
+          "Smoothly",
+          "It was cancelled",
+          "The team rejected the figures"
+        ],
+        "c": 0,
+        "why": "Rakamlar doğru olduğu için görüşme sorunsuz ilerledi."
+      },
+      {
+        "q": "What did Priya do afterwards?",
+        "a": [
+          "Set up an automatic backup",
+          "Bought a new laptop",
+          "Deleted the cloud folder"
+        ],
+        "c": 0,
+        "why": "Aynı sorunu önlemek için otomatik yedekleme kurdu."
       }
     ],
     "prompt": "Bir sorunla karşılaştığında onu nasıl çözdüğünü anlat.",
@@ -3647,135 +3651,171 @@ window.A2_STORIES = [
     "unit": "Growing up",
     "type": "Hikâye",
     "title": "The Photograph in the Drawer",
-    "text": "While cleaning her parents' house, Anna found an old photograph inside a wooden drawer. It showed her father standing beside a bicycle, with a wide smile on his face. She had never seen him look so young. When he came into the room, she asked about the picture. He laughed and explained that the bicycle was his first one, bought after he had saved money for almost a year. He used to ride it to school every day, even in winter. Anna had always thought her father disliked cycling. That evening, they looked through more photographs and discovered how many stories a small picture could hold.",
-    "tr": "Anna, anne babasının evini temizlerken ahşap bir çekmecenin içinde eski bir fotoğraf buldu. Fotoğrafta babası bir bisikletin yanında, yüzünde kocaman bir gülümsemeyle duruyordu. Anna onu hiç bu kadar genç görmemişti. Babası odaya girince fotoğrafı sordu. Adam gülerek bisikletin ilk bisikleti olduğunu, parasını neredeyse bir yıl biriktirdikten sonra aldığını anlattı. Kışın bile her gün okula onunla giderdi. Anna babasının bisiklete binmekten hoşlanmadığını sanırdı. O akşam başka fotoğraflara da baktılar ve küçük bir fotoğrafın ne kadar çok hikâye taşıyabildiğini keşfettiler.",
+    "text": "Anna was helping her parents clear a cupboard before they moved to a smaller flat. At the back of a wooden drawer, she found a photograph that had slipped behind a stack of old envelopes. It showed her father as a teenager, standing beside a bicycle with a smile she hardly recognised. When she asked about it, he laughed and said it was the first bicycle he had ever owned. He had saved his pocket money for almost a year to buy it second-hand. Every morning, he rode it several kilometres to school, even through the winter rain. Anna was surprised. She had always assumed he disliked cycling because he never joined her on weekend rides. Her father explained that he had stopped after an accident on a wet road, not because he had lost his interest. They spent the rest of the afternoon sorting through the photographs. By the time the cupboard was empty, Anna had learned more about her father's younger years than she had in many long conversations.",
+    "tr": "Anna, ailesi daha küçük bir daireye taşınmadan önce dolabı boşaltmalarına yardım ediyordu. Ahşap çekmecenin arkasında, eski zarfların arasına kaymış bir fotoğraf buldu. Fotoğrafta babası ergenlik çağındaydı; yanında, Anna'nın neredeyse tanıyamadığı bir gülümsemeyle bisikletinin önünde duruyordu. Anna fotoğrafı sorunca babası güldü ve bunun sahip olduğu ilk bisiklet olduğunu söyledi. İkinci el bisikleti alabilmek için harçlığını neredeyse bir yıl biriktirmişti. Kış yağmurunda bile her sabah bisikletle okula birkaç kilometre giderdi. Anna şaşırmıştı. Babasının hafta sonu gezilerine hiç katılmadığı için bisiklete binmekten hoşlanmadığını sanıyordu. Babası ilgisini kaybettiği için değil, ıslak bir yolda kaza geçirdikten sonra bisikleti bıraktığını açıkladı. Öğleden sonranın geri kalanını fotoğrafları ayırarak geçirdiler. Dolap boşaldığında Anna, babasının gençlik yılları hakkında uzun sohbetlerde öğrendiğinden çok daha fazlasını öğrenmişti.",
     "words": [
       [
-        "drawer",
-        "çekmece"
+        "clear a cupboard",
+        "dolabı boşaltmak"
       ],
       [
-        "wide smile",
-        "geniş bir gülümseme"
+        "smaller flat",
+        "daha küçük daire"
       ],
       [
-        "saved",
-        "biriktirdi"
+        "at the back of",
+        "...nın arkasında"
       ],
       [
-        "used to",
-        "eskiden ... yapardı"
+        "slipped behind",
+        "arkasına kaymış"
       ],
       [
-        "disliked",
-        "hoşlanmadı"
+        "hardly recognised",
+        "neredeyse tanıyamadı"
       ],
       [
-        "cycling",
-        "bisiklet sürme"
+        "second-hand",
+        "ikinci el"
+      ],
+      [
+        "saved his pocket money",
+        "harçlığını biriktirdi"
+      ],
+      [
+        "several kilometres",
+        "birkaç kilometre"
+      ],
+      [
+        "winter rain",
+        "kış yağmuru"
+      ],
+      [
+        "assumed",
+        "varsaydı; sanıyordu"
+      ],
+      [
+        "weekend rides",
+        "hafta sonu bisiklet gezileri"
+      ],
+      [
+        "wet road",
+        "ıslak yol"
+      ],
+      [
+        "lost his interest",
+        "ilgisini kaybetti"
+      ],
+      [
+        "sorting through",
+        "ayıklayıp gözden geçirmek"
+      ],
+      [
+        "younger years",
+        "gençlik yılları"
       ]
     ],
     "focus": "Used to · Past Continuous · geçmiş alışkanlıklar",
     "questions": [
       {
-        "q": "Where did Anna find the photograph?",
+        "q": "Why were Anna and her parents clearing the cupboard?",
         "a": [
-          "In a wooden drawer",
-          "In a suitcase",
-          "On the wall"
+          "They were moving to a smaller flat",
+          "They were selling the house",
+          "They were looking for a new bicycle"
         ],
         "c": 0,
-        "why": "Fotoğraf ahşap çekmecenin içindeydi."
-      },
-      {
-        "q": "How long had her father saved money for the bicycle?",
-        "a": [
-          "A week",
-          "Almost a year",
-          "Two days"
-        ],
-        "c": 1,
-        "why": "Babası bisiklet için neredeyse bir yıl para biriktirmişti."
-      },
-      {
-        "q": "What surprised Anna?",
-        "a": [
-          "Her father had enjoyed cycling.",
-          "Her father had never gone to school.",
-          "The bicycle was new."
-        ],
-        "c": 0,
-        "why": "Anna babasının bisiklete binmeyi sevdiğini bilmiyordu."
-      },
-      {
-        "q": "What was Anna doing when she found the photograph?",
-        "a": [
-          "Cleaning her parents' house",
-          "Moving into a new flat",
-          "Looking for a bicycle"
-        ],
-        "c": 0,
-        "why": "Anna ailesinin evini temizlerken fotoğrafı buldu."
+        "why": "Daha küçük bir daireye taşınacakları için dolabı boşaltıyorlardı."
       },
       {
         "q": "Where was the photograph?",
         "a": [
-          "Inside a wooden drawer",
-          "On a bookshelf",
-          "In a photo album"
+          "Behind old envelopes in a drawer",
+          "On the kitchen wall",
+          "Inside a suitcase"
         ],
         "c": 0,
-        "why": "Fotoğraf ahşap bir çekmecenin içindeydi."
+        "why": "Fotoğraf çekmecede eski zarfların arkasına kaymıştı."
       },
       {
-        "q": "Who was standing beside the bicycle?",
+        "q": "What did the photograph show?",
         "a": [
-          "Anna's father",
-          "Her grandfather",
-          "Her brother"
+          "Her father as a teenager with a bicycle",
+          "Her parents on holiday",
+          "Anna at school"
         ],
         "c": 0,
-        "why": "Fotoğrafta babası bisikletin yanında duruyordu."
+        "why": "Babası gençken bisikletinin yanında duruyordu."
       },
       {
-        "q": "How did her father look in the photograph?",
+        "q": "How had her father bought the bicycle?",
         "a": [
-          "Very young and happy",
-          "Tired and worried",
-          "Angry"
+          "He saved his pocket money for almost a year",
+          "He won it in a race",
+          "His school gave it to him"
         ],
         "c": 0,
-        "why": "Babası fotoğrafta genç ve genişçe gülümsüyordu."
+        "why": "İkinci el bisikleti almak için harçlığını neredeyse bir yıl biriktirmişti."
       },
       {
-        "q": "How long had he saved for the bicycle?",
+        "q": "How far did he ride to school?",
         "a": [
-          "Almost a year",
-          "A few weeks",
-          "Two years"
+          "Several kilometres",
+          "A few metres",
+          "More than fifty kilometres"
         ],
         "c": 0,
-        "why": "Bisikleti almak için neredeyse bir yıl para biriktirmişti."
+        "why": "Her sabah okula birkaç kilometre bisiklet sürerdi."
       },
       {
-        "q": "How did he use the bicycle?",
+        "q": "Why was Anna surprised?",
         "a": [
-          "He rode it to school every day",
-          "He used it only on holidays",
-          "He rented it to friends"
+          "She thought her father disliked cycling",
+          "She thought he had never owned a bicycle",
+          "She believed he had taught cycling"
         ],
         "c": 0,
-        "why": "Kışın bile her gün okula bisikletle giderdi."
+        "why": "Babası hafta sonu gezilerine katılmadığı için bisikleti sevmediğini sanıyordu."
       },
       {
-        "q": "What did Anna learn about her father?",
+        "q": "Why had her father stopped cycling?",
         "a": [
-          "He had enjoyed cycling when he was young",
-          "He had never owned a bicycle",
-          "He had worked in a bicycle shop"
+          "He had an accident on a wet road",
+          "He had moved too far away",
+          "His bicycle had been stolen"
         ],
         "c": 0,
-        "why": "Anna babasının bisiklete binmeyi sevdiğini öğrendi."
+        "why": "Islak yolda kaza geçirdikten sonra bisikleti bırakmıştı."
+      },
+      {
+        "q": "What had Anna misunderstood?",
+        "a": [
+          "She thought he had lost interest in cycling",
+          "She thought he had bought a new bicycle",
+          "She thought he disliked old photographs"
+        ],
+        "c": 0,
+        "why": "Bisikleti bırakmasının nedenini yanlış yorumlamıştı."
+      },
+      {
+        "q": "What did they do for the rest of the afternoon?",
+        "a": [
+          "Sorted through photographs",
+          "Repaired the cupboard",
+          "Went for a bike ride"
+        ],
+        "c": 0,
+        "why": "Öğleden sonranın geri kalanında fotoğrafları ayırdılar."
+      },
+      {
+        "q": "What did Anna gain from the discovery?",
+        "a": [
+          "A better understanding of her father's younger years",
+          "A new bicycle",
+          "A reason to move house"
+        ],
+        "c": 0,
+        "why": "Babasının gençlik yılları hakkında daha fazla şey öğrendi."
       }
     ],
     "prompt": "Ailenden birinin geçmişte yaptığı ama senin sonradan öğrendiğin bir şeyi anlat.",
@@ -3785,163 +3825,171 @@ window.A2_STORIES = [
     "unit": "Honesty",
     "type": "Hikâye",
     "title": "The Extra Change",
-    "text": "After buying a newspaper, Sam noticed that the shopkeeper had given him too much change. He counted the coins again while standing outside the shop. It was only a small amount, and he was in a hurry to catch the bus. For a few seconds, he considered keeping it. Then he remembered how carefully the shopkeeper had helped an elderly customer moments earlier. Sam went back inside and returned the extra coins. The shopkeeper looked surprised, then smiled with relief. 'Thank you,' she said. 'I was worried I had made a mistake.' Sam left the shop feeling lighter, although his wallet was a little heavier a moment before.",
-    "tr": "Bir gazete aldıktan sonra Sam dükkân sahibinin kendisine fazla para üstü verdiğini fark etti. Dükkânın dışında dururken madeni paraları yeniden saydı. Miktar çok küçük değildi ve otobüse yetişmek için acele ediyordu. Birkaç saniyeliğine parayı tutmayı düşündü. Sonra dükkân sahibinin az önce yaşlı bir müşteriye nasıl özenle yardım ettiğini hatırladı. Sam içeri dönüp fazla parayı iade etti. Dükkân sahibi şaşırdı, sonra rahatlamış bir şekilde gülümsedi. 'Teşekkür ederim,' dedi. 'Bir hata yaptım diye endişelenmiştim.' Sam dükkândan daha hafiflemiş hissederek çıktı; oysa az önce cüzdanı biraz daha ağırdı.",
+    "text": "Sam bought a newspaper from the corner shop and hurried towards the bus stop. As he reached the pavement, he counted his change and realised the shopkeeper had given him two extra coins. The amount was small, and the bus was already turning into the street. For a moment, he considered keeping the money. Then he remembered the shopkeeper patiently helping an elderly customer who had struggled to count her coins. Sam looked at the bus, then back at the shop. He decided to return the money, even if it meant waiting for the next bus. When he went inside, the shopkeeper checked the till and let out a quiet breath. She had been worried that the day's takings would not balance. She thanked him and offered him a fresh newspaper for the journey. Sam declined the offer but left with a lighter feeling than he had expected. The delay had cost him ten minutes; keeping the coins might have cost him his trust in himself.",
+    "tr": "Sam köşe dükkânından bir gazete alıp otobüs durağına doğru aceleyle yürüdü. Kaldırıma vardığında para üstünü saydı ve dükkân sahibinin kendisine iki bozuk para fazla verdiğini fark etti. Miktar küçüktü ve otobüs çoktan sokağa dönüyordu. Bir an parayı alıkoymayı düşündü. Sonra dükkân sahibinin bozuk paralarını saymakta zorlanan yaşlı bir müşteriye sabırla yardım ettiğini hatırladı. Sam önce otobüse, sonra dükkâna baktı. Bir sonraki otobüsü beklemesi gerekse bile parayı geri vermeye karar verdi. İçeri girdiğinde dükkân sahibi kasayı kontrol edip sessizce rahat bir nefes aldı. Günlük hasılatın tutmayacağından endişelenmişti. Sam'e teşekkür etti ve yolculuk için yeni bir gazete teklif etti. Sam teklifi kibarca reddetti ama beklediğinden daha huzurlu bir hisle dükkândan ayrıldı. Gecikme ona on dakikaya mal olmuştu; parayı alıkoymak ise kendine duyduğu güvene mal olabilirdi.",
     "words": [
       [
-        "noticed",
+        "hurried towards",
+        "...e doğru aceleyle ilerledi"
+      ],
+      [
+        "pavement",
+        "kaldırım"
+      ],
+      [
+        "realised",
         "fark etti"
       ],
       [
-        "notice",
-        "fark etmek"
+        "extra coins",
+        "fazladan bozuk paralar"
       ],
       [
-        "shopkeeper",
-        "dükkân sahibi"
-      ],
-      [
-        "in a hurry",
-        "aceleyle"
+        "turning into the street",
+        "sokağa dönüyordu"
       ],
       [
         "considered keeping",
         "alıkoymayı düşündü"
       ],
       [
-        "considered",
-        "değerlendirdi; düşündü"
+        "patiently",
+        "sabırla"
       ],
       [
-        "carefully",
-        "dikkatlice"
+        "struggled to count",
+        "saymakta zorlandı"
       ],
       [
-        "elderly",
-        "yaşlı"
+        "return the money",
+        "parayı geri vermek"
       ],
       [
-        "moments earlier",
-        "birkaç dakika önce"
+        "checked the till",
+        "kasayı kontrol etti"
       ],
       [
-        "extra coins",
-        "fazladan bozuk para"
+        "let out a quiet breath",
+        "sessizce rahat bir nefes aldı"
       ],
       [
-        "surprised",
-        "şaşırmış"
+        "takings",
+        "günlük hasılat"
       ],
       [
-        "relief",
-        "rahatlama"
+        "balance",
+        "denk gelmek; tutmak"
       ],
       [
-        "although",
-        "-e rağmen"
+        "declined the offer",
+        "teklifi reddetti"
+      ],
+      [
+        "cost him",
+        "ona mal oldu"
       ]
     ],
     "focus": "Simple Past · although · ahlaki seçim",
     "questions": [
       {
-        "q": "What did Sam notice?",
-        "a": [
-          "He had lost his newspaper.",
-          "He had received too much change.",
-          "The shop was closed."
-        ],
-        "c": 1,
-        "why": "Dükkân sahibi Sam'e fazla para üstü vermişti."
-      },
-      {
-        "q": "Why was Sam in a hurry?",
-        "a": [
-          "He wanted to catch the bus.",
-          "He had a meeting.",
-          "It was raining."
-        ],
-        "c": 0,
-        "why": "Otobüse yetişmek için acele ediyordu."
-      },
-      {
-        "q": "How did the shopkeeper feel after he returned the coins?",
-        "a": [
-          "Angry",
-          "Confused",
-          "Relieved"
-        ],
-        "c": 2,
-        "why": "Dükkân sahibi hatasını fark etmiş olabileceği için endişeliydi ve rahatladı."
-      },
-      {
-        "q": "What had Sam bought before noticing the mistake?",
+        "q": "What had Sam bought?",
         "a": [
           "A newspaper",
           "A bus ticket",
           "A sandwich"
         ],
         "c": 0,
-        "why": "Sam gazete aldıktan sonra fazla para üstü verildiğini fark etti."
+        "why": "Köşe dükkânından gazete almıştı."
       },
       {
-        "q": "Where did he count the coins again?",
+        "q": "Where did he notice the mistake?",
         "a": [
-          "Outside the shop",
+          "On the pavement",
           "On the bus",
           "At home"
         ],
         "c": 0,
-        "why": "Dükkânın dışında durup paraları yeniden saydı."
+        "why": "Kaldırıma vardığında para üstünü sayıp fark etti."
       },
       {
-        "q": "What did Sam buy at the shop?",
+        "q": "How much extra money had he received?",
         "a": [
-          "A newspaper",
-          "A bus ticket",
-          "A sandwich"
+          "Two extra coins",
+          "A banknote",
+          "A handful of notes"
         ],
         "c": 0,
-        "why": "Sam, dükkândan bir gazete satın almıştı."
+        "why": "Dükkân sahibi iki bozuk para fazla vermişti."
       },
       {
-        "q": "What did Sam consider doing for a few seconds?",
+        "q": "Why was Sam tempted to keep it?",
         "a": [
-          "Keeping the extra change",
-          "Buying another newspaper",
-          "Asking for a receipt"
+          "The amount was small and the bus was arriving",
+          "He needed money for lunch",
+          "The shopkeeper had told him to keep it"
         ],
         "c": 0,
-        "why": "Kısa bir süre fazla parayı tutmayı düşündü."
+        "why": "Miktar küçüktü ve otobüs geliyordu."
       },
       {
-        "q": "What reminded Sam of the shopkeeper's kindness?",
+        "q": "What reminded him of the shopkeeper's patience?",
         "a": [
-          "The way she had helped an elderly customer",
-          "The discount she had offered",
-          "A message on the door"
+          "Her helping an elderly customer count coins",
+          "Her giving him a discount",
+          "Her closing the shop early"
         ],
         "c": 0,
-        "why": "Dükkân sahibinin az önce yaşlı müşteriye dikkatle yardım ettiğini hatırladı."
+        "why": "Yaşlı müşterinin bozuk paralarını saymasına sabırla yardım ettiğini hatırladı."
       },
       {
-        "q": "What did Sam do with the extra coins?",
+        "q": "What did Sam decide to do?",
         "a": [
-          "He returned them",
-          "He gave them to another customer",
-          "He left them on the pavement"
+          "Return the extra money",
+          "Catch the bus and forget it",
+          "Give the coins to another customer"
         ],
         "c": 0,
-        "why": "Fazla parayı dükkâna geri götürdü."
+        "why": "Bir sonraki otobüsü bekleme pahasına parayı geri vermeye karar verdi."
       },
       {
-        "q": "Why did the shopkeeper look relieved?",
+        "q": "Why did the shopkeeper check the till?",
         "a": [
-          "She had been worried she made a mistake",
-          "She had lost her bus pass",
-          "She thought the shop was closing"
+          "She wanted to see whether the takings balanced",
+          "She was looking for a receipt",
+          "She needed to close the shop"
         ],
         "c": 0,
-        "why": "Yanlış para üstü vermiş olabileceğinden endişeleniyordu."
+        "why": "Günlük hasılatın tutup tutmadığını kontrol etmek istedi."
+      },
+      {
+        "q": "What does 'takings' mean here?",
+        "a": [
+          "Money received by the shop",
+          "Money spent on repairs",
+          "The shop's opening hours"
+        ],
+        "c": 0,
+        "why": "Burada dükkânın gün içinde kazandığı para anlamındadır."
+      },
+      {
+        "q": "What did Sam do with the fresh newspaper offer?",
+        "a": [
+          "He politely declined it",
+          "He accepted two copies",
+          "He asked for a refund"
+        ],
+        "c": 0,
+        "why": "Dükkân sahibinin yeni gazete teklifini kibarca reddetti."
+      },
+      {
+        "q": "What might keeping the coins have cost him?",
+        "a": [
+          "His trust in himself",
+          "His bus ticket",
+          "His newspaper"
+        ],
+        "c": 0,
+        "why": "Parayı alıkoymak kendine duyduğu güveni zedeleyebilirdi."
       }
     ],
     "prompt": "Doğru olanı yapmakla kolay olanı yapmak arasında kaldığın bir durumu anlat.",
@@ -3951,167 +3999,179 @@ window.A2_STORIES = [
     "unit": "New beginnings",
     "type": "Hikâye",
     "title": "The First Day at the Café",
-    "text": "On her first day as a waitress, Isabel arrived at the café twenty minutes early. She had practised carrying a tray at home, but the real room was busier and noisier than she had imagined. During the breakfast rush, she mixed up two orders and nearly dropped a glass of water. An older waiter named Luis noticed her worried face and quietly showed her how to organise the tickets. He did not take over; he let her try again while he stayed nearby. By lunchtime, Isabel was moving more confidently between the tables. She went home tired, but proud that she had not given up.",
-    "tr": "Garson olarak ilk gününde Isabel kafeye yirmi dakika erken geldi. Evde tepsi taşımayı çalışmıştı ama gerçek salon hayal ettiğinden daha kalabalık ve gürültülüydü. Kahvaltı yoğunluğunda iki siparişi karıştırdı ve bir bardak suyu neredeyse düşürüyordu. Luis adında deneyimli bir garson endişeli yüzünü fark edip sipariş fişlerini nasıl düzenleyeceğini sessizce gösterdi. İşi onun elinden almadı; yanında beklerken yeniden denemesine izin verdi. Öğleye doğru Isabel masalar arasında daha özgüvenli hareket ediyordu. Eve yorgun ama vazgeçmediği için gururlu döndü.",
+    "text": "Isabel had practised carrying a tray at home, balancing empty cups along the narrow hallway. Even so, she arrived twenty minutes early for her first shift at the café and felt her confidence disappear when she saw the breakfast crowd. Orders were arriving faster than she could read them. She mixed up two tables and nearly spilled a glass of water across a customer's newspaper. Luis, an experienced waiter, noticed her hands trembling. Instead of taking over, he showed her how to group the order slips by table number and asked her to repeat the process with the next two customers. The method seemed simple, but it helped her keep track of each request. When a customer changed an order, Isabel checked it back rather than guessing. By lunchtime, she was moving between the tables with fewer pauses. Luis told her that speed would come with practice; accuracy mattered first. She went home tired, but pleased that she had learned something useful instead of giving up.",
+    "tr": "Isabel evde dar koridorda boş fincanları dengede tutarak tepsi taşımayı çalışmıştı. Buna rağmen kafedeki ilk vardiyası için yirmi dakika erken geldi; kahvaltı kalabalığını görünce kendine güveni kayboldu. Siparişler okuyabileceğinden daha hızlı geliyordu. İki masanın siparişlerini karıştırdı ve bir müşterinin gazetesine bir bardak su dökmekten son anda kurtuldu. Deneyimli garson Luis, ellerinin titrediğini fark etti. İşi elinden almak yerine sipariş fişlerini masa numarasına göre nasıl gruplayacağını gösterdi ve sonraki iki müşteride aynı yöntemi tekrarlamasını istedi. Yöntem basit görünüyordu ama her isteği takip etmesine yardımcı oldu. Bir müşteri siparişini değiştirdiğinde Isabel tahmin yürütmek yerine değişikliği tekrar ederek doğruladı. Öğleye doğru masalar arasında daha az duraksayarak hareket ediyordu. Luis hızın pratikle geleceğini, önce doğruluğun önemli olduğunu söyledi. Isabel eve yorgun ama vazgeçmek yerine işe yarar bir şey öğrenmiş olmanın memnuniyetiyle döndü.",
     "words": [
       [
-        "waitress",
-        "garson"
+        "practised carrying",
+        "taşımayı çalıştı"
       ],
       [
-        "carrying",
-        "taşıyan"
+        "balancing",
+        "dengede tutarak"
       ],
       [
-        "tray",
-        "tepsi"
+        "first shift",
+        "ilk vardiya"
       ],
       [
-        "breakfast rush",
-        "kahvaltı yoğunluğu"
+        "breakfast crowd",
+        "kahvaltı kalabalığı"
+      ],
+      [
+        "confidence disappear",
+        "özgüveninin kaybolması"
+      ],
+      [
+        "arriving faster than",
+        "...den daha hızlı gelmek"
       ],
       [
         "mixed up",
         "karıştırdı"
       ],
       [
-        "nearly dropped",
-        "neredeyse düşürdü"
+        "nearly spilled",
+        "neredeyse döküyordu"
       ],
       [
-        "nearly",
-        "neredeyse"
+        "experienced waiter",
+        "deneyimli garson"
       ],
       [
-        "noticed",
-        "fark etti"
+        "hands trembling",
+        "elleri titrerken"
       ],
       [
-        "notice",
-        "fark etmek"
+        "taking over",
+        "işi devralmak"
       ],
       [
-        "quietly",
-        "sessizce"
+        "order slips",
+        "sipariş fişleri"
       ],
       [
-        "organise the tickets",
-        "sipariş fişlerini düzenlemek"
+        "group ... by",
+        "...e göre gruplamak"
       ],
       [
-        "organise",
-        "düzenlemek"
+        "keep track of",
+        "takip etmek"
       ],
       [
-        "take over",
-        "kontrolü devralmak"
+        "checked it back",
+        "tekrar ederek doğruladı"
       ],
       [
-        "confidently",
-        "kendinden emin şekilde"
+        "fewer pauses",
+        "daha az duraksama"
+      ],
+      [
+        "accuracy",
+        "doğruluk; hatasızlık"
       ]
     ],
     "focus": "Past Simple · Past Continuous · phrasal verb: give up",
     "questions": [
       {
-        "q": "How early did Isabel arrive?",
+        "q": "How had Isabel practised before her first shift?",
         "a": [
-          "Ten minutes",
-          "Twenty minutes",
-          "An hour"
-        ],
-        "c": 1,
-        "why": "İlk cümlede yirmi dakika erken geldiği söyleniyor."
-      },
-      {
-        "q": "What problem did she have during breakfast?",
-        "a": [
-          "She mixed up two orders.",
-          "She forgot the address.",
-          "She broke a chair."
+          "By carrying a tray with empty cups at home",
+          "By serving customers in another café",
+          "By memorising the menu only"
         ],
         "c": 0,
-        "why": "Kahvaltı yoğunluğunda iki siparişi karıştırıyor."
-      },
-      {
-        "q": "How did Luis help her?",
-        "a": [
-          "He sent her home.",
-          "He took over all her work.",
-          "He showed her how to organise the tickets."
-        ],
-        "c": 2,
-        "why": "Luis sipariş fişlerini düzenlemeyi gösterip yeniden denemesine izin veriyor."
-      },
-      {
-        "q": "What job was Isabel starting?",
-        "a": [
-          "Waitress",
-          "Receptionist",
-          "Shop assistant"
-        ],
-        "c": 0,
-        "why": "Isabel kafede garson olarak ilk gününe başlıyordu."
+        "why": "Evde boş fincanlarla tepsi taşıma alıştırması yapmıştı."
       },
       {
         "q": "How early did she arrive?",
         "a": [
           "Twenty minutes",
           "Ten minutes",
-          "Forty minutes"
+          "An hour"
         ],
         "c": 0,
-        "why": "İşe yirmi dakika erken geldi."
+        "why": "İlk vardiyasına yirmi dakika erken geldi."
       },
       {
-        "q": "Where had Isabel practised carrying a tray?",
+        "q": "What made her lose confidence?",
         "a": [
-          "At home",
-          "At the café",
-          "At a training centre"
+          "Seeing the breakfast crowd",
+          "Finding the café closed",
+          "Meeting the manager"
         ],
         "c": 0,
-        "why": "Gerçek işe başlamadan önce evde tepsi taşımayı çalışmıştı."
+        "why": "Kahvaltı kalabalığını görünce kendine güveni azaldı."
       },
       {
-        "q": "What happened during the breakfast rush?",
+        "q": "What mistake did she make?",
         "a": [
-          "She mixed up two orders",
-          "She forgot to open the café",
-          "She dropped a tray of food"
+          "She mixed up two tables",
+          "She forgot the café address",
+          "She lost the cash box"
         ],
         "c": 0,
-        "why": "Kahvaltı yoğunluğunda iki siparişi karıştırdı."
+        "why": "İki masanın siparişlerini karıştırdı."
       },
       {
-        "q": "Who noticed Isabel was worried?",
+        "q": "What did Luis notice?",
         "a": [
-          "Luis, an older waiter",
-          "The café manager",
-          "A customer"
+          "Her hands were trembling",
+          "She had forgotten her uniform",
+          "She was leaving early"
         ],
         "c": 0,
-        "why": "Luis adlı deneyimli garson onun endişeli olduğunu fark etti."
+        "why": "Luis ellerinin titrediğini fark etti."
       },
       {
-        "q": "What did Luis teach her?",
+        "q": "How did Luis help her?",
         "a": [
-          "How to organise the tickets",
-          "How to cook the breakfast",
-          "How to clean the tables"
+          "He showed her how to group order slips by table number",
+          "He completed every order for her",
+          "He told her to stop working"
         ],
         "c": 0,
-        "why": "Sipariş fişlerini düzenlemeyi gösterdi."
+        "why": "Sipariş fişlerini masa numarasına göre gruplamayı gösterdi."
       },
       {
-        "q": "Why was Isabel proud when she went home?",
+        "q": "Why was the method useful?",
         "a": [
-          "She had not given up",
-          "She had served the most customers",
-          "She had finished work early"
+          "It helped her keep track of each request",
+          "It made the menu shorter",
+          "It allowed her to avoid customers"
         ],
         "c": 0,
-        "why": "Zorlanmasına rağmen pes etmediği için gurur duydu."
+        "why": "Her müşterinin isteğini takip etmesini sağladı."
+      },
+      {
+        "q": "What did Isabel do when a customer changed an order?",
+        "a": [
+          "She repeated it back to check",
+          "She guessed what they wanted",
+          "She ignored the change"
+        ],
+        "c": 0,
+        "why": "Tahmin etmek yerine değişikliği tekrar ederek doğruladı."
+      },
+      {
+        "q": "According to Luis, what mattered first?",
+        "a": [
+          "Accuracy",
+          "Speed",
+          "Table decoration"
+        ],
+        "c": 0,
+        "why": "Luis'e göre önce doğruluk önemliydi."
+      },
+      {
+        "q": "How did Isabel feel at the end of the day?",
+        "a": [
+          "Tired but pleased with what she had learned",
+          "Angry and ready to quit",
+          "Disappointed because she had been sent home"
+        ],
+        "c": 0,
+        "why": "Yorgundu ama vazgeçmeyip faydalı bir şey öğrendiği için memnundu."
       }
     ],
     "prompt": "Yeni başladığın bir işte veya öğrenirken yaptığın ilk hatayı anlat.",
