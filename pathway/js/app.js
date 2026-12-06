@@ -57,15 +57,19 @@ function evaluatePlacementTest(){
  const result=$("placementResult");if(!result)return;
  const selected=placementItems.map((q,i)=>document.querySelector('[data-placement-question="'+i+'"] .placement-option.selected'));
  const answered=selected.filter(Boolean).length;
- if(answered!==placementItems.length){result.textContent="Sınav tamamlanmadı: "+answered+"/"+placementItems.length+" soru yanıtlandı. Lütfen boş soruları tamamla.";return;}
- const scores={A1:{correct:0,total:0},A2:{correct:0,total:0},B1:{correct:0,total:0},B2:{correct:0,total:0}};
- placementItems.forEach((q,i)=>{scores[q.level].total++;if(Number(selected[i].dataset.placementA)===q.a)scores[q.level].correct++;});
+ const skipped=placementItems.length-answered;
+ const scores={A1:{correct:0,total:0,answered:0},A2:{correct:0,total:0,answered:0},B1:{correct:0,total:0,answered:0},B2:{correct:0,total:0,answered:0}};
+ placementItems.forEach((q,i)=>{
+  const score=scores[q.level];score.total++;
+  if(selected[i]){score.answered++;if(Number(selected[i].dataset.placementA)===q.a)score.correct++;}
+ });
  let recommendation="A1";
- if(scores.A1.correct/scores.A1.total>=0.7)recommendation="A2";
- if(scores.A2.correct/scores.A2.total>=0.7)recommendation="B1";
- if(scores.B1.correct/scores.B1.total>=0.7)recommendation="B2";
- const detail=Object.entries(scores).map(([level,x])=>level+": "+x.correct+"/"+x.total).join(" · ");
- result.innerHTML='<h3>Önerilen başlangıç: '+recommendation+'</h3><p>'+detail+'</p><p>Bu sonuç yalnızca yazılı ön değerlendirmedir. Kesin seviye kararı için konuşma, dinleme ve yazma görevleri de yapılmalıdır.</p>';
+ if(scores.A1.total&&scores.A1.correct/scores.A1.total>=0.7)recommendation="A2";
+ if(scores.A2.total&&scores.A2.correct/scores.A2.total>=0.7)recommendation="B1";
+ if(scores.B1.total&&scores.B1.correct/scores.B1.total>=0.7)recommendation="B2";
+ const detail=Object.entries(scores).map(([level,x])=>level+": "+x.correct+"/"+x.total+" doğru ("+x.answered+" yanıtlandı)").join(" · ");
+ const coverage=Math.round(answered/placementItems.length*100);
+ result.innerHTML='<h3>Önerilen başlangıç: '+recommendation+'</h3><p>'+detail+'</p><p>Yanıtlanan: '+answered+'/'+placementItems.length+' · Boş bırakılan: '+skipped+' · Yanıt kapsamı: %'+coverage+'</p><p>Boş bırakılan sorular değerlendirmeyi engellemez; ancak doğru sayısına eklenmez ve toplam soru sayısı üzerinden puanlanır.</p><p>Bu sonuç mevcut soru havuzuna dayalı yazılı bir ön değerlendirmedir; resmî CEFR seviye tespiti değildir. Özellikle üst seviyelerde güvenilir karar için her beceride daha fazla ve dengeli görev gerekir.</p>';
 }
 
 const key="pathway_progress_v1";let progress={};try{progress=(window.LEARNING_PLATFORM_DB&&window.LEARNING_PLATFORM_DB.getModule("pathway"))||JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
