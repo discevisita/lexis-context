@@ -927,36 +927,114 @@ const listeningPractice={"a2-int-01":[{"title":"Tren duyurusu","text":"Attention
 
 // Konuşma dersleri için yüksek frekanslı, doğrudan kullanılabilir ifade kalıpları.
 const phraseBanks={
- "a1-09":[
-  ["Hi, I'm ...","Merhaba, ben ...","Tanışmayı başlatma"],
-  ["What's your name?","Adın ne?","Karşı tarafın adını sorma"],
-  ["Nice to meet you.","Tanıştığımıza memnun oldum.","İlk tanışmada doğal karşılık"],
-  ["Where are you from?","Nerelisin?","Ülke veya şehir sorma"],
-  ["I live in ...","...'da yaşıyorum.","Yaşadığın yeri söyleme"],
-  ["What do you do?","Ne iş yapıyorsun?","Meslek sorma"],
-  ["Could you say that again, please?","Tekrar söyler misiniz, lütfen?","Anlamadığında nazikçe tekrar isteme"],
-  ["How do you spell that?","Onu nasıl heceliyorsunuz?","İsim veya soyadı yazımını sorma"],
-  ["What time is it?","Saat kaç?","Saat öğrenme"],
-  ["See you later.","Sonra görüşürüz.","Gündelik vedalaşma"]
- ],
- "a2-09":[
-  ["I'm here to check in.","Check-in yapmak için geldim.","Havaalanında kontuara yaklaşma"],
-  ["I'm travelling for five days.","Beş günlüğüne seyahat ediyorum.","Seyahat süresini açıklama"],
-  ["I'm here on holiday.","Tatil için buradayım.","Seyahat amacını açıklama; yalnızca doğruysa kullan"],
-  ["I'm staying at the ... Hotel.","... Otelinde kalıyorum.","Konaklama bilgisini verme"],
-  ["Where can I collect my luggage?","Bagajımı nereden alabilirim?","Bagaj teslim alanını sorma"],
-  ["Could you tell me where the gate is?","Kapının nerede olduğunu söyler misiniz?","Yön ve kapı sorma"],
-  ["I have a reservation under the name ...","... adına rezervasyonum var.","Otel girişinde rezervasyonu buldurma"],
-  ["Could I leave my bags here?","Çantalarımı burada bırakabilir miyim?","Erken varış/geç çıkışta rica"],
-  ["The key card doesn't seem to work.","Oda kartı çalışmıyor gibi görünüyor.","Otel sorununu nazikçe bildirme"],
-  ["Could you check that for me, please?","Benim için kontrol edebilir misiniz, lütfen?","Bir sorunun kontrol edilmesini isteme"],
-  ["Could I have this without onions?","Bunu soğansız alabilir miyim?","Yemek üzerinde değişiklik isteme"],
-  ["I'm allergic to nuts.","Kuruyemişe alerjim var.","Alerjiyi açık ve doğrudan bildirme"],
-  ["Could we have the bill, please?","Hesabı alabilir miyiz, lütfen?","Restoranda hesap isteme"],
-  ["Is service included?","Servis ücreti dâhil mi?","Hesapla ilgili bilgi sorma"],
-  ["Sorry, I didn't catch that.","Pardon, anlayamadım / duyamadım.","Konuşmayı nazikçe onarma"],
-  ["Could you speak a little more slowly, please?","Biraz daha yavaş konuşabilir misiniz, lütfen?","Konuşma hızını ayarlatma"]
- ]
+  "a1-09": [
+    [
+      "Hi, I'm ...",
+      "Tanışmayı başlatma"
+    ],
+    [
+      "What's your name?",
+      "Karşı tarafın adını sorma"
+    ],
+    [
+      "Nice to meet you.",
+      "İlk tanışmada doğal karşılık"
+    ],
+    [
+      "Where are you from?",
+      "Ülke veya şehir sorma"
+    ],
+    [
+      "I live in ...",
+      "Yaşadığın yeri söyleme"
+    ],
+    [
+      "What do you do?",
+      "Meslek sorma"
+    ],
+    [
+      "Could you say that again, please?",
+      "Anlamadığında nazikçe tekrar isteme"
+    ],
+    [
+      "How do you spell that?",
+      "İsim veya soyadı yazımını sorma"
+    ],
+    [
+      "What time is it?",
+      "Saat öğrenme"
+    ],
+    [
+      "See you later.",
+      "Gündelik vedalaşma"
+    ]
+  ],
+  "a2-09": [
+    [
+      "I'm here to check in.",
+      "Havaalanında kontuara yaklaşma"
+    ],
+    [
+      "I'm travelling for five days.",
+      "Seyahat süresini açıklama"
+    ],
+    [
+      "I'm here on holiday.",
+      "Seyahat amacını açıklama; yalnızca doğruysa kullan"
+    ],
+    [
+      "I'm staying at the ... Hotel.",
+      "Konaklama bilgisini verme"
+    ],
+    [
+      "Where can I collect my luggage?",
+      "Bagaj teslim alanını sorma"
+    ],
+    [
+      "Could you tell me where the gate is?",
+      "Yön ve kapı sorma"
+    ],
+    [
+      "I have a reservation under the name ...",
+      "Otel girişinde rezervasyonu buldurma"
+    ],
+    [
+      "Could I leave my bags here?",
+      "Erken varış/geç çıkışta rica"
+    ],
+    [
+      "The key card doesn't seem to work.",
+      "Otel sorununu nazikçe bildirme"
+    ],
+    [
+      "Could you check that for me, please?",
+      "Bir sorunun kontrol edilmesini isteme"
+    ],
+    [
+      "Could I have this without onions?",
+      "Yemek üzerinde değişiklik isteme"
+    ],
+    [
+      "I'm allergic to nuts.",
+      "Alerjiyi açık ve doğrudan bildirme"
+    ],
+    [
+      "Could we have the bill, please?",
+      "Restoranda hesap isteme"
+    ],
+    [
+      "Is service included?",
+      "Hesapla ilgili bilgi sorma"
+    ],
+    [
+      "Sorry, I didn't catch that.",
+      "Konuşmayı nazikçe onarma"
+    ],
+    [
+      "Could you speak a little more slowly, please?",
+      "Konuşma hızını ayarlatma"
+    ]
+  ]
 };
 
 const modelDialogues={
@@ -1083,10 +1161,10 @@ function openLesson(id){
   ? '<section class="model-dialogues"><h3>Örnek diyaloglar</h3><p class="phrase-intro">Önce rolleri sırayla sesli oku. İkinci turda Türkçe satırları kapatıp konuşmayı kendin tamamla.</p>'+dialogues.map(d=>'<div class="model-dialogue"><h4>'+d.title+'</h4>'+d.turns.map(t=>'<div class="dialogue-turn"><div class="phrase-en">'+t[0]+' <button type="button" class="speak-button" data-speak="'+t[0].replace(/"/g,'&quot;')+'" aria-label="Diyaloğu dinle">▶ Dinle</button></div><div class="phrase-tr">'+t[1]+'</div></div>').join("")+'</div>').join("")+'</section>'
   : "";
 
- function getPathwayPhraseMeaning(phrase,fallback){const entry=window.LEXIS_SHARED_DB&&window.LEXIS_SHARED_DB.getVocabulary(phrase);return entry&&entry.meaning?entry.meaning:fallback;}
+ function getPathwayPhraseMeaning(phrase){const entry=window.LEXIS_SHARED_DB&&window.LEXIS_SHARED_DB.getVocabulary(phrase);return entry&&entry.meaning?entry.meaning:"Türkçe karşılık merkezî sözlükte bulunamadı";}
 
 const phraseBankHtml=phraseBank.length
-  ? '<section class="phrase-bank"><h3>Gerçek konuşmada kullanacağın kalıplar</h3><p class="phrase-intro">Tek tek kelime ezberlemek yerine bu ifadeleri bir bütün olarak öğren. Önce İngilizcesini sesli söyle, sonra Türkçesini kontrol et.</p>'+phraseBank.map((p,i)=>'<article class="phrase-item"><div class="phrase-en">'+(i+1)+'. '+p[0]+' <button type="button" class="speak-button" data-speak="'+p[0].replace(/"/g,'&quot;')+'" aria-label="İngilizce ifadeyi dinle">▶ Dinle</button></div><div class="phrase-tr">'+getPathwayPhraseMeaning(p[0],p[1])+'</div><div class="phrase-context">'+p[2]+'</div></article>').join("")+'</section>'
+  ? '<section class="phrase-bank"><h3>Gerçek konuşmada kullanacağın kalıplar</h3><p class="phrase-intro">Tek tek kelime ezberlemek yerine bu ifadeleri bir bütün olarak öğren. Önce İngilizcesini sesli söyle, sonra Türkçesini kontrol et.</p>'+phraseBank.map((p,i)=>'<article class="phrase-item"><div class="phrase-en">'+(i+1)+'. '+p[0]+' <button type="button" class="speak-button" data-speak="'+p[0].replace(/"/g,'&quot;')+'" aria-label="İngilizce ifadeyi dinle">▶ Dinle</button></div><div class="phrase-tr">'+getPathwayPhraseMeaning(p[0])+'</div><div class="phrase-context">'+p[2]+'</div></article>').join("")+'</section>'
   : "";
 
  const topicButtons=l.topics.map((t,i)=>'<button type="button" class="topic-button '+(i===0?"active":"")+'" data-lesson-topic="'+i+'">'+(i+1)+'. '+t+'</button>').join("");
