@@ -2874,14 +2874,14 @@ window.A2_STORIES = [
         "why": "Dükkânın dışında durup paraları yeniden saydı."
       },
       {
-        "q": "Why was Sam in a hurry?",
+        "q": "What did Sam buy at the shop?",
         "a": [
-          "He wanted to catch the bus",
-          "He was late for work",
-          "He had an appointment"
+          "A newspaper",
+          "A bus ticket",
+          "A sandwich"
         ],
         "c": 0,
-        "why": "Otobüse yetişmek için acele ediyordu."
+        "why": "Sam, dükkândan bir gazete satın almıştı."
       },
       {
         "q": "What did Sam consider doing for a few seconds?",
@@ -3129,14 +3129,14 @@ window.A2_STORIES = [
         "why": "Londra'yı ve bazı müzeleri ziyaret etmeyi planlıyor."
       },
       {
-        "q": "How long will the traveller stay?",
+        "q": "Where is the traveller's hotel?",
         "a": [
-          "Ten days",
-          "Seven days",
-          "Two weeks"
+          "Near King's Cross",
+          "Next to the airport",
+          "In central Oxford"
         ],
         "c": 0,
-        "why": "Yolcu on gün kalacağını belirtiyor."
+        "why": "Konaklayacağı otelin King's Cross yakınında olduğunu söylüyor."
       },
       {
         "q": "When is the return ticket?",
@@ -3495,14 +3495,14 @@ window.A2_STORIES = [
         "why": "Önce yol boyunca dümdüz gitmesi gerekiyor."
       },
       {
-        "q": "Where should the tourist turn left?",
+        "q": "Where is the café located?",
         "a": [
-          "At the traffic lights",
-          "At the café",
-          "At the bus stop"
+          "Beside the main entrance",
+          "Inside the library",
+          "Across from the park"
         ],
         "c": 0,
-        "why": "Trafik ışıklarında sola dönmesi söyleniyor."
+        "why": "Yerel kişi kafenin müzenin ana girişinin yanında olduğunu belirtiyor."
       },
       {
         "q": "What landmark is opposite the museum?",
@@ -4247,14 +4247,14 @@ window.A2_STORIES = [
         "why": "Görevli mevcut biletin bu güzergâhta geçerli olduğunu belirtiyor."
       },
       {
-        "q": "Which platform should the passenger use?",
+        "q": "How long must the passenger wait for the Windsor train?",
         "a": [
-          "Platform three",
-          "Platform two",
-          "Platform five"
+          "Twenty minutes",
+          "Ten minutes",
+          "Thirty minutes"
         ],
         "c": 0,
-        "why": "Windsor treni için üçüncü peronu kullanmalı."
+        "why": "Windsor yönüne giden trenin yirmi dakika sonra geleceği söyleniyor."
       },
       {
         "q": "What should the passenger follow after getting off?",
@@ -4441,14 +4441,14 @@ window.A2_STORIES = [
         "why": "Soyunma kabinleri arkada, aynaların yanında."
       },
       {
-        "q": "Why does the customer want to return the shirt?",
+        "q": "What does the customer want to do with the shirt?",
         "a": [
-          "It is too small.",
-          "It is damaged.",
-          "The customer dislikes the material."
+          "Exchange it for a larger size",
+          "Get a full refund immediately",
+          "Buy a different colour"
         ],
         "c": 0,
-        "why": "Müşteri gömleğin kendisine küçük geldiğini söylüyor."
+        "why": "Müşteri daha büyük beden istediği için gömleği değiştirmek istiyor."
       },
       {
         "q": "What does the assistant ask the customer to show?",
@@ -4491,14 +4491,14 @@ window.A2_STORIES = [
         "why": "Asistan yeni bedeni önce denemesini öneriyor."
       },
       {
-        "q": "Where are the changing rooms?",
+        "q": "Where are the mirrors in relation to the changing rooms?",
         "a": [
-          "At the back, next to the mirrors",
-          "Near the entrance",
-          "On the first floor"
+          "Next to them",
+          "Opposite the shop entrance",
+          "Near the cash desk"
         ],
         "c": 0,
-        "why": "Soyunma odaları arkada, aynaların yanında."
+        "why": "Asistan, deneme kabinlerinin aynaların yanında olduğunu söylüyor."
       },
       {
         "q": "How does the customer feel about the new size?",
@@ -4735,14 +4735,14 @@ window.A2_STORIES = [
         "why": "Bazı ilaçlar uyku hâline neden olabileceği için etiketi kontrol etmeli."
       },
       {
-        "q": "Where is the medical centre?",
+        "q": "What should the customer check before driving?",
         "a": [
-          "Across the street",
-          "Inside the pharmacy",
-          "Next to the station"
+          "The medicine label",
+          "The doctor's address",
+          "The pharmacy receipt"
         ],
         "c": 0,
-        "why": "Sağlık merkezi caddenin karşısında."
+        "why": "Bazı ilaçlar uyku hâli yapabileceğinden araç kullanmadan önce etiket kontrol edilmeli."
       },
       {
         "q": "When should the customer seek further help?",
@@ -4827,14 +4827,14 @@ window.A2_STORIES = [
         "why": "Görevli yeni kapının 18 olduğunu söylüyor."
       },
       {
-        "q": "When does boarding start?",
+        "q": "How long will it be until boarding begins?",
         "a": [
-          "In about fifteen minutes",
-          "In five minutes",
-          "In one hour"
+          "About fifteen minutes",
+          "About five minutes",
+          "About half an hour"
         ],
         "c": 0,
-        "why": "Biniş yaklaşık on beş dakika içinde başlayacak."
+        "why": "Görevli, binişin yaklaşık on beş dakika içinde başlayacağını söylüyor."
       },
       {
         "q": "How should the passenger reach gate 18?",
@@ -5203,14 +5203,14 @@ window.A2_STORIES = [
         "why": "Resepsiyonist Wi-Fi'nin ücretsiz olduğunu söylüyor."
       },
       {
-        "q": "Where can the guest use the Wi-Fi?",
+        "q": "On which floor is the business centre?",
         "a": [
-          "In the room and lobby",
-          "Only in the business centre",
-          "Only near reception"
+          "On the ground floor",
+          "On the first floor",
+          "On the top floor"
         ],
         "c": 0,
-        "why": "Wi-Fi odada ve lobide kullanılabiliyor."
+        "why": "Yazıcının zemin kattaki iş merkezinin yakınında olduğu belirtiliyor."
       },
       {
         "q": "Where is the printer?",
@@ -5955,14 +5955,14 @@ window.A2_STORIES = [
         "why": "Gün içinde otobüsten inip tekrar binmeye izin veriyor."
       },
       {
-        "q": "Where does the bus tour start?",
+        "q": "How many tickets does the tourist ask to buy?",
         "a": [
-          "At the Tower of London",
-          "At the airport",
-          "At the central market"
+          "Two",
+          "One",
+          "Three"
         ],
         "c": 0,
-        "why": "Tur Londra Kulesi'nden başlıyor."
+        "why": "Turist konuşmanın sonunda iki bilet istiyor."
       },
       {
         "q": "How many tickets does the tourist buy?",
@@ -6087,14 +6087,14 @@ window.A2_STORIES = [
         "why": "Araç 24 numaralı park yerinde."
       },
       {
-        "q": "When must the car be returned?",
+        "q": "In which parking space is the car?",
         "a": [
-          "By six o'clock on Friday",
-          "By six o'clock on Saturday",
-          "At noon on Friday"
+          "Space 24",
+          "Space 14",
+          "Space 42"
         ],
         "c": 0,
-        "why": "Aracın cuma günü saat altıya kadar iade edilmesi gerekiyor."
+        "why": "Görevli aracın 24 numaralı park yerinde olduğunu söylüyor."
       }
     ],
     "prompt": "Araba kiralarken sigorta, navigasyon ve iade saati hakkında soru sor."
@@ -6159,14 +6159,14 @@ window.A2_STORIES = [
         "why": "Yolcu valizinin gelmediğini bildiriyor."
       },
       {
-        "q": "What colour is the suitcase?",
+        "q": "What colour is the tag on the suitcase?",
         "a": [
-          "Blue",
           "Red",
+          "Blue",
           "Black"
         ],
         "c": 0,
-        "why": "Valiz mavi ve kırmızı etiketli."
+        "why": "Valizin mavi olduğu ve üzerinde kırmızı bir etiket bulunduğu anlatılıyor."
       },
       {
         "q": "What does the staff member ask the traveller to describe?",
@@ -6271,14 +6271,14 @@ window.A2_STORIES = [
         "why": "Salatada sos istemiyor."
       },
       {
-        "q": "Why doesn't the guest choose the pasta?",
+        "q": "Which side dish does the guest order?",
         "a": [
-          "It contains cheese.",
-          "It contains fish.",
-          "It is not available."
+          "A side salad",
+          "French fries",
+          "Rice"
         ],
         "c": 0,
-        "why": "Misafir peynir yemediği için makarnayı seçmiyor."
+        "why": "Misafir risottonun yanında bir porsiyon salata istiyor."
       },
       {
         "q": "What is the risotto made with?",
@@ -6403,14 +6403,14 @@ window.A2_STORIES = [
         "why": "Kat hizmetlerinin yirmi dakikaya daha ihtiyacı var."
       },
       {
-        "q": "Where can the guest wait?",
+        "q": "How long does housekeeping need?",
         "a": [
-          "In the lounge",
-          "In the car park",
-          "In the kitchen"
+          "Another twenty minutes",
+          "Ten more minutes",
+          "An hour"
         ],
         "c": 0,
-        "why": "Resepsiyonist salonda bekleyebileceğini söylüyor."
+        "why": "Resepsiyon görevlisi temizlik ekibinin yirmi dakikaya daha ihtiyacı olduğunu söylüyor."
       },
       {
         "q": "Where will the bags be stored?",
@@ -6575,14 +6575,14 @@ window.A2_STORIES = [
         "why": "Misafir spor salonunun açılış saatini soruyor."
       },
       {
-        "q": "When does the gym open?",
+        "q": "What should the guest do to fix the connection?",
         "a": [
-          "At six in the morning",
-          "At seven in the morning",
-          "At six in the evening"
+          "Turn Wi-Fi off and on again",
+          "Restart the hotel television",
+          "Change the room number"
         ],
         "c": 0,
-        "why": "Spor salonu sabah altıda açılıyor."
+        "why": "Resepsiyon görevlisi Wi-Fi'yi kapatıp yeniden açmasını öneriyor."
       }
     ],
     "prompt": "Otelde Wi-Fi'ye bağlanamadığını ve spor salonunun saatini sor."
@@ -6637,14 +6637,14 @@ window.A2_STORIES = [
         "why": "Tuvaletler danışma masasının yanında."
       },
       {
-        "q": "Where is the public toilet?",
+        "q": "Which entrance should the tourist use?",
         "a": [
-          "Inside the shopping centre",
-          "Near the bus station",
-          "Inside the museum"
+          "The main entrance",
+          "The side entrance",
+          "The car park entrance"
         ],
         "c": 0,
-        "why": "Tuvalet alışveriş merkezinin içinde."
+        "why": "Alışveriş merkezine ana girişten girmesi söyleniyor."
       },
       {
         "q": "Is the toilet free to use?",
@@ -6759,14 +6759,14 @@ window.A2_STORIES = [
         "why": "Misafir çayına biraz süt istiyor."
       },
       {
-        "q": "What is the guest's room number?",
+        "q": "What does the phrase 'help yourself' mean here?",
         "a": [
-          "214",
-          "124",
-          "241"
+          "Take food without waiting to be served",
+          "Ask the waiter to choose",
+          "Pay before taking food"
         ],
         "c": 0,
-        "why": "Misafir 214 numaralı odada kaldığını söylüyor."
+        "why": "Açık büfede 'help yourself', yiyecekleri kendin alman anlamına gelir."
       },
       {
         "q": "What does 'help yourself' mean at the buffet?",
@@ -7379,14 +7379,14 @@ window.A2_STORIES = [
         "why": "Yolcuya bu otobüsün şehir merkezine gittiği söyleniyor."
       },
       {
-        "q": "Where should the tourist get off?",
+        "q": "Can the tourist pay the driver for the ticket?",
         "a": [
-          "Market Street",
-          "The main station",
-          "The shopping centre"
+          "No, a ticket must be bought before boarding",
+          "Yes, with cash only",
+          "Yes, with a contactless card"
         ],
         "c": 0,
-        "why": "Şehir merkezine gitmek için Market Street'te inmesi gerekiyor."
+        "why": "Yolcu, otobüse binmeden önce bilet alınması gerektiğini söylüyor."
       },
       {
         "q": "How many stops are there to Market Street?",
@@ -7491,24 +7491,24 @@ window.A2_STORIES = [
         "why": "Tur kişi başı on beş pound."
       },
       {
-        "q": "When is the walking tour?",
+        "q": "Where does the walking tour begin?",
         "a": [
-          "Tomorrow at ten",
-          "Today at ten",
-          "Tomorrow at noon"
+          "Outside the cathedral's main entrance",
+          "At the train station",
+          "Inside the town hall"
         ],
         "c": 0,
-        "why": "Tur yarın sabah saat onda."
+        "why": "Rehber, turun katedralin ana girişinin dışında başlayacağını belirtiyor."
       },
       {
-        "q": "How long does it last?",
+        "q": "How much must one person pay for the tour?",
         "a": [
-          "About two and a half hours",
-          "One hour",
-          "Four hours"
+          "Fifteen pounds",
+          "Ten pounds",
+          "Twenty pounds"
         ],
         "c": 0,
-        "why": "Rehber turun yaklaşık iki buçuk saat sürdüğünü söylüyor."
+        "why": "Turun kişi başı ücreti on beş pound."
       },
       {
         "q": "Where does the tour start?",
@@ -7663,14 +7663,14 @@ window.A2_STORIES = [
         "why": "Özellikle cuma günü rezervasyon yapılması öneriliyor."
       },
       {
-        "q": "How far away is the restaurant?",
+        "q": "What does the guest ask the local to show?",
         "a": [
-          "Two streets away",
-          "Ten kilometres away",
-          "Next door"
+          "The restaurant's address on the map",
+          "The menu online",
+          "The nearest bus timetable"
         ],
         "c": 0,
-        "why": "Restoran iki sokak ötede."
+        "why": "Misafir, restoranın adresinin haritada gösterilmesini istiyor."
       },
       {
         "q": "What does the local offer to show?",
@@ -7775,14 +7775,14 @@ window.A2_STORIES = [
         "why": "Asistan mavi ve yeşil renklerin bulunduğunu söylüyor."
       },
       {
-        "q": "Which colour does the customer choose?",
+        "q": "What does the customer ask the assistant to provide?",
         "a": [
-          "Blue",
-          "Green",
-          "Red"
+          "Wrapping and a gift bag",
+          "A larger mug",
+          "A paper map"
         ],
         "c": 0,
-        "why": "Müşteri mavi olanı seçiyor."
+        "why": "Müşteri kupanın paketlenmesini ve bir hediye çantası verilmesini istiyor."
       },
       {
         "q": "What does the customer ask the assistant to do?",
@@ -7979,14 +7979,14 @@ window.A2_STORIES = [
         "why": "Oda servisi gece yarısına kadar kullanılabiliyor."
       },
       {
-        "q": "Why is the guest late?",
+        "q": "What caused the guest's late arrival?",
         "a": [
-          "The flight was delayed.",
-          "The taxi broke down.",
-          "The guest forgot the time."
+          "A delayed flight",
+          "Heavy traffic",
+          "A missed train"
         ],
         "c": 0,
-        "why": "Misafir uçuşunun geciktiğini söylüyor."
+        "why": "Misafir geç kalmasının nedeninin uçuşunun gecikmesi olduğunu açıklıyor."
       },
       {
         "q": "Under what name is the reservation?",
@@ -8039,14 +8039,14 @@ window.A2_STORIES = [
         "why": "Misafir odasına sandviç sipariş etmek istiyor."
       },
       {
-        "q": "Until what time is room service available?",
+        "q": "What does the receptionist give the guest?",
         "a": [
-          "Midnight",
-          "Ten o'clock",
-          "One in the morning"
+          "The room-service menu",
+          "A restaurant bill",
+          "A city map"
         ],
         "c": 0,
-        "why": "Oda servisi gece yarısına kadar hizmet veriyor."
+        "why": "Misafir sandviç sipariş etmek isteyince resepsiyon görevlisi menüyü vereceğini söylüyor."
       }
     ],
     "prompt": "Geç saatte otele giriş yap ve oda servisi hakkında bilgi al."
@@ -8101,14 +8101,14 @@ window.A2_STORIES = [
         "why": "Eczane yürüyerek yaklaşık beş dakika uzaklıkta."
       },
       {
-        "q": "Where is the pharmacy?",
+        "q": "Where should the tourist cross the road?",
         "a": [
-          "Opposite the supermarket",
-          "Behind the hotel",
-          "Inside the station"
+          "At the traffic lights",
+          "At the bus station",
+          "Outside the hotel"
         ],
         "c": 0,
-        "why": "Eczane süpermarketin karşısında."
+        "why": "Yerel kişi, trafik ışıklarından karşıya geçmesini söylüyor."
       },
       {
         "q": "How late should it be open?",
@@ -8487,24 +8487,24 @@ window.A2_STORIES = [
         "why": "Mark mantarlı pizza sipariş etti."
       },
       {
-        "q": "What did Anna order?",
+        "q": "What did the waiter bring before the main food?",
         "a": [
-          "Tomato soup and grilled fish",
-          "A mushroom pizza",
-          "Only a salad"
+          "Fresh bread and water",
+          "Coffee and cake",
+          "Soup and salad"
         ],
         "c": 0,
-        "why": "Anna domates çorbası ve ızgara balık söyledi."
+        "why": "Garson önce taze ekmek ve su getiriyor."
       },
       {
-        "q": "What did they order to share?",
+        "q": "What did Mark leave unfinished?",
         "a": [
-          "A green salad",
-          "A dessert",
-          "A second pizza"
+          "His mushroom pizza",
+          "Anna's tomato soup",
+          "The green salad"
         ],
         "c": 0,
-        "why": "Paylaşmak için yeşil salata söylediler."
+        "why": "Mark mantarlı pizzasını bitiremiyor ve kalanını paketletiyor."
       },
       {
         "q": "What did the waiter bring first?",
@@ -8517,14 +8517,14 @@ window.A2_STORIES = [
         "why": "Garson önce taze ekmek ve su getirdi."
       },
       {
-        "q": "Why did Mark ask for a box?",
+        "q": "What did Anna and Mark do after dinner?",
         "a": [
-          "He could not finish his pizza.",
-          "He wanted to give it to the waiter.",
-          "The pizza was cold."
+          "They paid the bill and thanked the waiter",
+          "They ordered another meal",
+          "They asked to change tables"
         ],
         "c": 0,
-        "why": "Pizzasının tamamını bitiremediği için kalanını eve götürmek istedi."
+        "why": "Yemeğin ardından hesabı ödeyip garsona teşekkür ediyorlar."
       },
       {
         "q": "What did they do after paying?",
@@ -9229,14 +9229,14 @@ window.A2_STORIES = [
         "why": "Eşi şemsiye altında kitap okurken Michael yüzmeye gitti."
       },
       {
-        "q": "Why did they visit the aquarium?",
+        "q": "What did the family watch at the aquarium?",
         "a": [
-          "Dark clouds appeared.",
-          "The beach was crowded.",
-          "They wanted to eat fish."
+          "The feeding of sea turtles",
+          "A dolphin show",
+          "A shark competition"
         ],
         "c": 0,
-        "why": "Öğleden sonra kara bulutlar çıktığı için akvaryuma gittiler."
+        "why": "Akvaryumda deniz kaplumbağalarının beslenmesini izliyorlar."
       },
       {
         "q": "What animals did they watch being fed?",
@@ -9503,14 +9503,14 @@ window.A2_STORIES = [
         "why": "Tom kısa süre önce şehre geri taşınmıştı."
       },
       {
-        "q": "What did they arrange?",
+        "q": "What did Helen and Tom exchange before parting?",
         "a": [
-          "To meet for lunch",
-          "To travel abroad",
-          "To share a flat again"
+          "Phone numbers",
+          "University books",
+          "Travel tickets"
         ],
         "c": 0,
-        "why": "Öğle yemeğinde buluşmak için anlaştılar."
+        "why": "Öğle yemeğinde buluşmak için telefon numaralarını birbirlerine veriyorlar."
       }
     ],
     "prompt": "Uzun zamandır görmediğin biriyle karşılaşsan neler konuşursun?"
