@@ -51,7 +51,7 @@ Do not infer a learner's overall CEFR level from a single grammar quiz or vocabu
 - The course now supplies a CEFR communicative outcome for each implemented lesson ID. These are editorial can-do summaries, not official Council of Europe descriptor quotations or independent certification.
 - PATHWAY's four-skill assessment remains incomplete. Listening practice is present for selected lessons only; speaking/writing production and receptive skills are not yet measured systematically for every level.
 - CONTEXT currently has 100 level-tagged story records in the A2/B1 bands: 74 A2 and 26 B1. A1 and B2 coverage remains a gap for full-pathway alignment.
-- Shared language data contains 767 explicit A1–B2 level tags: 20 A1, 505 A2, 214 B1 and 28 B2. This distribution is strongly concentrated in A2; it should not be interpreted as a balanced level distribution or as corpus frequency.
+- Before the Lexis sentence-tagging pass, shared language data contained 767 explicit A1–B2 level tags: 20 A1, 505 A2, 214 B1 and 28 B2. This was the baseline distribution, not a balanced level distribution or corpus-frequency measure.
 - Lexis includes multiple card families (words, verbs/patterns, expressions, structures, pronouns, tenses and sentences). Polysemous headwords may need sense-level labels.
 - A model-assisted review is not a full human bilingual/native-speaker proofread; exact corpus ranking has not been established.
 
@@ -95,3 +95,12 @@ These findings are first-pass editorial checks, not professional certification o
 The 36 implemented lesson IDs now each have a level-specific communicative outcome in the lesson view. This improves transparency about what learners should be able to do after a lesson. The outcomes are editorial summaries informed by CEFR principles, not official descriptor quotations.
 
 Remaining work: add systematic skill-specific tasks and evidence for reading, listening, spoken interaction/production and writing at each level; validate every item and distractor; and test filters, progression and saved progress in a real browser.
+
+
+## LEXIS CEFR tagging update — 6 December 2026
+
+- Added editorial CEFR tags to all 1,356 Lexis sentence records: 348 A1, 701 A2, 176 B1 and 131 B2. The labels use sentence length, grammar structures, communicative complexity and tense/aspect group as review signals; they are pedagogical estimates, not independently validated official CEFR assignments.
+- Assigned canonical A1/A2 levels to all 35 pronoun cards: 21 A1 and 14 A2. All 13 tense lessons and five pronoun lessons now carry visible level labels.
+- Lexis sentence and tense decks sort by CEFR level while retaining the existing filters and card-index-based progress mapping. The separate level filter remains hidden as requested.
+- Current explicit shared-data level tags across sentence cards, daily expressions, sentence-building structures, pronoun cards and level-tagged Context vocabulary: 2,158 total — 389 A1, 1,220 A2, 390 B1 and 159 B2. The strong A2 concentration is an editorial/content-distribution snapshot, not evidence of a balanced syllabus or learner proficiency.
+- Level assignments should still receive expert editorial review. Do not describe them as CEFR-certified.
