@@ -40,6 +40,7 @@
   function enrichContextCard(card){
    const copy={...card};
    if(normalize(copy.front)==='repaired the problem'){copy.front='fixed the problem';copy.meaning='Sorunu çözdü';}
+   copy.meaning=String(copy.meaning||'').replace(/^Tür:\s*[^.]*\.\s*/,'');
    const extra=contextExamples[normalize(copy.front)]||contextExamples[normalize(card.front)];
    if(extra){copy.example=String(copy.example||'').trim()||extra.example;copy.translation=String(copy.translation||'').trim()||extra.translation;}
    return copy;
