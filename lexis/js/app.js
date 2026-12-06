@@ -163,7 +163,7 @@
    const sentenceTopicSelect=$('sentenceTopicFilter');
    f.innerHTML='<option value="all">Tüm zamanlar</option>';names.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;f.appendChild(o)});
    f.style.display=deck==='tenses'?'block':'none';
-   lv.style.display=deck==='phrases'?'block':'none';pc.style.display=deck==='phrases'?'block':'none';
+   lv.style.display='none';lv.value='all';pc.style.display=deck==='phrases'?'block':'none';
    sc.style.display=deck==='structures'?'block':'none';
    pn.style.display=deck==='pronouns'?'block':'none';
    const phraseCategories=['Sohbet ve Günlük İletişim','Rica ve Nezaket','Anlama ve İletişim','Fikirler ve Tepkiler','Planlar ve Zaman','Seyahat ve Günlük İhtiyaçlar','Bağlaçlar ve Bağlayıcı Yapılar','Sabit İfadeler ve Edat Kalıpları'];
