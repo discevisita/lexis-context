@@ -1036,48 +1036,70 @@ function buildFinalAssessment(){
 let activeAssessment=null;
 let activeAssessmentQuestions=[];
 function renderAssessment(type){
- const panel=$("assessmentPanel");if(!panel)return;
+ const panel=$("assessmentPanel");
+ if(!panel)return;
  activeAssessment=type;
  const isPlacement=type==="placement";
- // Soru listesini sınav açılırken bir kez oluştur; değerlendirmede aynı listeyi kullan.
  activeAssessmentQuestions=isPlacement?[...placementItems,...advancedPlacementItems]:buildFinalAssessment();
  const questions=activeAssessmentQuestions;
  panel.hidden=false;
  if(!questions.length){
-  panel.innerHTML='<div class="assessment-heading"><h3>Program sonu değerlendirmesi</h3><button type="button" class="assessment-close" id="assessmentClose">Kapat</button></div><p class="assessment-result">Soru havuzu yüklenemedi. Sayfayı yenileyip tekrar dene.</p>';
+  panel.innerHTML='<p class="assessment-result">Sınav soruları yüklenemedi. Lütfen sayfayı yenileyip tekrar dene.</p>';
   return;
  }
- panel.innerHTML='<div class="assessment-heading"><div><h3>'+(isPlacement?"Seviye tespit sınavı":"Program sonu değerlendirmesi")+'</h3><p>'+questions.length+' soru · Tüm soruları yanıtladıktan sonra sonucu görebilirsin.</p></div><button type="button" class="assessment-close" id="assessmentClose">Kapat</button></div>'+
+ panel.innerHTML='<div class="assessment-heading"><div><h3>'+(isPlacement?"Seviye tespit sınavı":"Program sonu değerlendirmesi")+'</h3><p>'+questions.length+' soru · Sonucu görmek için tüm soruları yanıtla.</p></div><button type="button" class="assessment-close" data-assessment-action="close">Kapat</button></div>'+
  questions.map((q,i)=>'<article class="assessment-question" data-assessment-q="'+i+'"><p class="assessment-area">'+(q.area||"Genel")+'</p>'+(q.text?'<div class="assessment-reading">'+q.text+'</div>':"")+'<p><b>'+(i+1)+'. '+q.q+'</b></p>'+q.o.map((option,k)=>'<button type="button" class="assessment-option" data-assessment-answer="'+k+'">'+option+'</button>').join("")+'<p class="assessment-feedback" id="assessmentFeedback'+i+'"></p></article>').join("")+
- '<button type="button" class="btn primary" id="assessmentSubmit">Sınavı değerlendir</button><div class="assessment-result" id="assessmentResult" role="status"></div>';
+ '<button type="button" class="btn primary" data-assessment-action="submit">Sınavı değerlendir</button><div class="assessment-result" id="assessmentResult" role="status"></div>';
 }
 $("placementStart").addEventListener("click",()=>renderAssessment("placement"));
 $("finalAssessmentStart").addEventListener("click",()=>renderAssessment("final"));
 $("assessmentPanel").addEventListener("click",event=>{
- const close=event.target.closest("#assessmentClose");if(close){$("assessmentPanel").hidden=true;activeAssessment=null;activeAssessmentQuestions=[];return;}
- const option=event.target.closest("[data-assessment-answer]");if(!option)return;
- const card=option.closest("[data-assessment-q]");if(!card)return;card.querySelectorAll(".assessment-option").forEach(x=>x.classList.remove("selected"));option.classList.add("selected");
-});
-$("assessmentPanel").addEventListener("click",event=>{
- if(!event.target.closest("#assessmentSubmit"))return;
+ const panel=$("assessmentPanel");
+ const action=event.target.closest("[data-assessment-action]")?.dataset.assessmentAction;
+ if(action==="close"){panel.hidden=true;activeAssessment=null;activeAssessmentQuestions=[];return;}
+ const option=event.target.closest("[data-assessment-answer]");
+ if(option){
+  const card=option.closest("[data-assessment-q]");
+  if(!card)return;
+  card.querySelectorAll(".assessment-option").forEach(x=>x.classList.remove("selected"));
+  option.classList.add("selected");
+  return;
+ }
+ if(action!=="submit")return;
  const questions=activeAssessmentQuestions;
+ if(!activeAssessment||!questions.length)return;
  let correct=0,answered=0;
  questions.forEach((q,i)=>{
-  const card=$("assessmentPanel").querySelector('[data-assessment-q="'+i+'"]');
+  const card=panel.querySelector('[data-assessment-q="'+i+'"]');
   const selected=card?.querySelector(".assessment-option.selected");
-  const feedback=$("assessmentFeedback"+i);
-  if(selected){answered++;const ok=Number(selected.dataset.assessmentAnswer)===Number(q.a);if(ok)correct++;feedback.textContent=ok?"Doğru. "+(q.why||""):"Doğru cevap: "+q.o[q.a]+". "+(q.why||"");feedback.classList.toggle("correct",ok);feedback.classList.toggle("incorrect",!ok);}
-  else feedback.textContent="Yanıtlanmadı.";
+  const feedback=panel.querySelector("#assessmentFeedback"+i);
+  if(!card||!feedback)return;
+  if(selected){
+   answered++;
+   const ok=Number(selected.dataset.assessmentAnswer)===Number(q.a);
+   if(ok)correct++;
+   feedback.textContent=ok?"Doğru. "+(q.why||""):"Doğru cevap: "+q.o[q.a]+". "+(q.why||"");
+   feedback.classList.toggle("correct",ok);
+   feedback.classList.toggle("incorrect",!ok);
+  }else feedback.textContent="Yanıtlanmadı.";
  });
- if(answered<questions.length){$("assessmentResult").textContent="Sınav tamamlanmadı: "+answered+"/"+questions.length+" soru yanıtlandı.";return;}
+ const resultNode=panel.querySelector("#assessmentResult");
+ if(answered<questions.length){
+  resultNode.textContent="Sınav tamamlanmadı: "+answered+"/"+questions.length+" soru yanıtlandı.";
+  return;
+ }
  const score=Math.round(correct/questions.length*100);
- const result=activeAssessment==="placement"?{score,correct,total:questions.length,level:correct<=5?"A1":correct<=10?"A2":correct<=15?"B1":"B2"}:{score,correct,total:questions.length,passed:score>=70};
+ const result=activeAssessment==="placement"
+  ?{score,correct,total:questions.length,level:correct<=5?"A1":correct<=10?"A2":correct<=15?"B1":"B2"}
+  :{score,correct,total:questions.length,passed:score>=70};
  progress.assessments=progress.assessments||{};
  progress.assessments[activeAssessment]={...result,completedAt:new Date().toISOString()};
  save();
- $("assessmentResult").innerHTML=activeAssessment==="placement"?
-  '<h3>Yaklaşık başlangıç düzeyin: '+result.level+'</h3><p>'+correct+'/'+questions.length+' doğru · '+score+'/100</p><p>Bu sonuç kısa bir ön değerlendirmedir; derslerdeki ilerlemenle birlikte yeniden yorumlanmalıdır.</p>':
-  '<h3>'+(result.passed?"Program değerlendirmesini geçtin.":"Tekrar çalışman önerilir.")+'</h3><p>'+correct+'/'+questions.length+' doğru · '+score+'/100</p><p>'+(result.passed?"Dört seviyeden dengeli sorular içeren genel değerlendirmeyi başarıyla tamamladın.":"Eksik kaldığın seviyelerdeki dersleri ve testleri yeniden gözden geçirebilirsin.")+'</p>';
- $("assessmentSubmit").disabled=true;
+ resultNode.innerHTML=activeAssessment==="placement"
+  ?'<h3>Yaklaşık başlangıç düzeyin: '+result.level+'</h3><p>'+correct+'/'+questions.length+' doğru · '+score+'/100</p><p>Bu kısa sınav yaklaşık bir ön değerlendirmedir; kesin CEFR yerleştirmesi değildir.</p>'
+  :'<h3>'+(result.passed?"Program değerlendirmesini geçtin.":"Tekrar çalışman önerilir.")+'</h3><p>'+correct+'/'+questions.length+' doğru · '+score+'/100</p><p>'+(result.passed?"Genel değerlendirmeyi başarıyla tamamladın.":"Eksik kaldığın seviyelerdeki dersleri ve testleri yeniden gözden geçirebilirsin.")+'</p>';
+ const submit=panel.querySelector('[data-assessment-action="submit"]');
+ if(submit)submit.disabled=true;
 });
+
 renderCourses();
