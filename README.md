@@ -19,3 +19,8 @@ Her uygulama aynı klasör standardını kullanır: `<uygulama-adı>/index.html`
 ## İçerik standardı
 
 İçerik standardı; gerçek kullanım sıklığı, doğal İngilizce, doğru kalıp kullanımı ve Türkçe açıklamaların tutarlılığı üzerine kuruludur.
+
+
+## Project structure
+
+Lexis, Context and Pathway are peer modules of Lingua. Shared language data and learner progress infrastructure live in `shared/`; each module owns its interface, styles, scripts and assets. The root `sw.js` remains at the repository root so its service-worker scope covers all modules.
