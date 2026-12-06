@@ -122,7 +122,7 @@ $("nextReadTop").onclick=()=>{$("nextRead").click()};
 const $=id=>document.getElementById(id);
 function renderStory(){
  const picker=$("storyPicker");
- if(picker.options.length!==lessons.length){picker.innerHTML="";lessons.forEach((story,i)=>{const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+story.title;picker.append(option)});picker.onchange=()=>{state.read=Number(picker.value);save();renderRead()};}
+ if(picker.options.length!==lessons.length){picker.innerHTML="";for(let i=lessons.length-1;i>=0;i--){const story=lessons[i];const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+story.title;picker.append(option)}picker.onchange=()=>{state.read=Number(picker.value);save();renderRead()};}
  state.read=((Number(state.read)||0)%lessons.length+lessons.length)%lessons.length;
  picker.value=String(state.read);
  const l=lessons[state.read];
