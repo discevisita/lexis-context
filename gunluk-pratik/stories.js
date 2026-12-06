@@ -8666,6 +8666,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Pasaportu bulunca rahatladı."
+      },
+      {
+        "q": "Where did Nora look first?",
+        "a": [
+          "In the bedroom",
+          "In the car",
+          "At the airport"
+        ],
+        "c": 0,
+        "why": "Nora önce yatak odasına baktı."
+      },
+      {
+        "q": "Which places did she also check?",
+        "a": [
+          "The kitchen table and front door",
+          "The garden and garage",
+          "The hotel lobby"
+        ],
+        "c": 0,
+        "why": "Mutfak masasına ve ön kapının yanına da baktı."
+      },
+      {
+        "q": "Who suggested checking the travel bag?",
+        "a": [
+          "Her brother",
+          "Her friend",
+          "The airport worker"
+        ],
+        "c": 0,
+        "why": "Seyahat çantasının küçük cebine bakmasını erkek kardeşi önerdi."
+      },
+      {
+        "q": "Where exactly was the passport?",
+        "a": [
+          "In a small pocket under sunglasses",
+          "On the kitchen table",
+          "Beside the front door"
+        ],
+        "c": 0,
+        "why": "Pasaport güneş gözlüğünün altında, küçük cepteydi."
+      },
+      {
+        "q": "What was covering the passport?",
+        "a": [
+          "A pair of sunglasses",
+          "A scarf",
+          "A book"
+        ],
+        "c": 0,
+        "why": "Pasaportun üzerinde bir güneş gözlüğü vardı."
+      },
+      {
+        "q": "How did Nora feel after finding it?",
+        "a": [
+          "Relieved",
+          "Embarrassed",
+          "Angry"
+        ],
+        "c": 0,
+        "why": "Pasaportunu bulunca rahatladı."
+      },
+      {
+        "q": "What did she do before leaving?",
+        "a": [
+          "Put it in a safe pocket",
+          "Gave it to her brother",
+          "Left it on the table"
+        ],
+        "c": 0,
+        "why": "Yola çıkmadan önce pasaportunu güvenli bir cebe koydu."
       }
     ],
     "prompt": "Önemli bir eşyayı kaybettiğini sandığın bir anı anlat."
@@ -8685,8 +8755,7 @@ window.A2_STORIES = [
       "recommended visiting",
       "museum",
       "quieter",
-      "exhibition",
-      "the underground"
+      "exhibition"
     ],
     "focus": "Past Simple · places in a city",
     "questions": [
@@ -8719,6 +8788,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Metroyla döndü."
+      },
+      {
+        "q": "What did Sofia do on her first morning in London?",
+        "a": [
+          "Explored the city on foot",
+          "Went shopping",
+          "Visited the airport"
+        ],
+        "c": 0,
+        "why": "Sofia ilk sabah şehri yürüyerek keşfetmeye karar verdi."
+      },
+      {
+        "q": "What did she photograph?",
+        "a": [
+          "The bridges",
+          "The buses",
+          "The shops"
+        ],
+        "c": 0,
+        "why": "Nehir boyunca yürürken köprülerin fotoğraflarını çekti."
+      },
+      {
+        "q": "Where did she stop for tea?",
+        "a": [
+          "Near a small market",
+          "Inside the museum",
+          "At the hotel"
+        ],
+        "c": 0,
+        "why": "Küçük bir pazarın yakınında çay içmek için durdu."
+      },
+      {
+        "q": "Who recommended the museum?",
+        "a": [
+          "A local woman",
+          "A tour guide",
+          "A hotel receptionist"
+        ],
+        "c": 0,
+        "why": "Müzeyi ziyaret etmesini yerel bir kadın önerdi."
+      },
+      {
+        "q": "Why was the morning a good time to visit?",
+        "a": [
+          "It was quieter.",
+          "The museum was free.",
+          "It was warmer."
+        ],
+        "c": 0,
+        "why": "Sabahları müzenin daha sakin olduğu söylendi."
+      },
+      {
+        "q": "What did Sofia enjoy at the museum?",
+        "a": [
+          "The exhibition",
+          "The restaurant",
+          "The gift shop"
+        ],
+        "c": 0,
+        "why": "Öneriyi takip ederek sergiyi gezdi ve beğendi."
+      },
+      {
+        "q": "What does 'on foot' mean?",
+        "a": [
+          "Walking",
+          "By bus",
+          "By bicycle"
+        ],
+        "c": 0,
+        "why": "On foot, yürüyerek anlamına gelir."
       }
     ],
     "prompt": "Bir şehirde gezmek istediğin üç yeri İngilizce tarif et."
@@ -8771,6 +8910,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Yeni tanıştığı kişiler yürüyüş yapmayı seviyordu."
+      },
+      {
+        "q": "What was James doing when his neighbour called?",
+        "a": [
+          "Reading at home",
+          "Cooking dinner",
+          "Watching television"
+        ],
+        "c": 0,
+        "why": "Komşusu aradığında James evde kitap okuyordu."
+      },
+      {
+        "q": "What event was he invited to?",
+        "a": [
+          "A garden party",
+          "A wedding",
+          "A work meeting"
+        ],
+        "c": 0,
+        "why": "Komşusu onu küçük bir bahçe partisine davet etti."
+      },
+      {
+        "q": "Why did James almost refuse?",
+        "a": [
+          "He did not know many neighbours.",
+          "He was going abroad.",
+          "He had no transport."
+        ],
+        "c": 0,
+        "why": "Mahallede çok fazla kişiyi tanımadığı için gitmek istemedi."
+      },
+      {
+        "q": "What did he take with him?",
+        "a": [
+          "A homemade cake",
+          "A bottle of wine",
+          "A book"
+        ],
+        "c": 0,
+        "why": "Partiye ev yapımı kek götürdü."
+      },
+      {
+        "q": "How did the guests treat him?",
+        "a": [
+          "They welcomed him warmly.",
+          "They ignored him.",
+          "They asked him to leave."
+        ],
+        "c": 0,
+        "why": "Misafirler James'i sıcak karşıladı."
+      },
+      {
+        "q": "How many people did he meet who liked hiking?",
+        "a": [
+          "Two",
+          "One",
+          "Three"
+        ],
+        "c": 0,
+        "why": "Yürüyüş yapmayı seven iki kişiyle tanıştı."
+      },
+      {
+        "q": "What had happened by the end of the evening?",
+        "a": [
+          "He had made new friends.",
+          "He had left early.",
+          "He had lost his cake."
+        ],
+        "c": 0,
+        "why": "Akşamın sonunda yeni arkadaşlar edinmişti."
       }
     ],
     "prompt": "Bir daveti kabul ettiğin veya reddettiğin bir durumu anlat."
@@ -8823,6 +9032,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Anons beş dakika gecikme olduğunu söyledi."
+      },
+      {
+        "q": "How did Peter buy his ticket?",
+        "a": [
+          "Online",
+          "At the station desk",
+          "On the train"
+        ],
+        "c": 0,
+        "why": "Peter tren biletini internetten aldı."
+      },
+      {
+        "q": "Where was he travelling?",
+        "a": [
+          "Oxford",
+          "London",
+          "Reading"
+        ],
+        "c": 0,
+        "why": "Biletinin varış noktası Oxford'du."
+      },
+      {
+        "q": "What information did he check at the station?",
+        "a": [
+          "The departure board",
+          "The weather report",
+          "The bus timetable"
+        ],
+        "c": 0,
+        "why": "Kalkış panosuna bakarak peronu kontrol etti."
+      },
+      {
+        "q": "Which platform was his train leaving from?",
+        "a": [
+          "Platform four",
+          "Platform two",
+          "Platform six"
+        ],
+        "c": 0,
+        "why": "Tren dördüncü perondan kalkacaktı."
+      },
+      {
+        "q": "Why did Peter have extra time?",
+        "a": [
+          "The train was five minutes late.",
+          "He arrived after departure.",
+          "The platform changed."
+        ],
+        "c": 0,
+        "why": "Tren beş dakika geciktiği için fazladan zamanı oldu."
+      },
+      {
+        "q": "What did he buy while waiting?",
+        "a": [
+          "A sandwich",
+          "A coffee",
+          "A newspaper"
+        ],
+        "c": 0,
+        "why": "Treni beklerken sandviç aldı."
+      },
+      {
+        "q": "Where did he put his bag?",
+        "a": [
+          "On the rack",
+          "Under the seat",
+          "Next to the door"
+        ],
+        "c": 0,
+        "why": "Trene binince çantasını bagaj rafına koydu."
       }
     ],
     "prompt": "Tren istasyonunda bilet ve peron hakkında soru sor."
@@ -8842,10 +9121,7 @@ window.A2_STORIES = [
       "explained",
       "under pressure",
       "without interrupting",
-      "solve every problem",
-      "encouraged him",
-      "take things",
-      "one step at a time"
+      "solve every problem"
     ],
     "focus": "Past Simple · expressing feelings",
     "questions": [
@@ -8878,6 +9154,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Sözünü kesmeden dinledi ve destek oldu."
+      },
+      {
+        "q": "How long had Emma's friend been quiet?",
+        "a": [
+          "Several days",
+          "One morning",
+          "Several months"
+        ],
+        "c": 0,
+        "why": "Arkadaşı birkaç gündür alışılmadık derecede sessizdi."
+      },
+      {
+        "q": "What did Emma do instead of guessing?",
+        "a": [
+          "Invited him for coffee and asked",
+          "Called his family",
+          "Avoided him"
+        ],
+        "c": 0,
+        "why": "Nedenini tahmin etmek yerine kahveye davet edip sordu."
+      },
+      {
+        "q": "What was making her friend feel under pressure?",
+        "a": [
+          "A new job",
+          "A house move",
+          "An exam"
+        ],
+        "c": 0,
+        "why": "Arkadaşı yeni işi nedeniyle baskı hissediyordu."
+      },
+      {
+        "q": "How did Emma listen?",
+        "a": [
+          "Without interrupting",
+          "While checking her phone",
+          "Impatiently"
+        ],
+        "c": 0,
+        "why": "Arkadaşının sözünü kesmeden dinledi."
+      },
+      {
+        "q": "Did Emma try to solve every problem?",
+        "a": [
+          "No, she encouraged him step by step.",
+          "Yes, she made every decision.",
+          "No, she changed the subject."
+        ],
+        "c": 0,
+        "why": "Her sorunu çözmeye çalışmadı; adım adım ilerlemesini teşvik etti."
+      },
+      {
+        "q": "What does 'under pressure' mean?",
+        "a": [
+          "Feeling stressed or worried",
+          "Feeling very hungry",
+          "Being physically cold"
+        ],
+        "c": 0,
+        "why": "Under pressure, baskı veya stres altında hissetmek demektir."
+      },
+      {
+        "q": "Why did the friend thank Emma?",
+        "a": [
+          "She listened and supported him.",
+          "She found him a new job.",
+          "She paid for his coffee."
+        ],
+        "c": 0,
+        "why": "Onu dinlediği ve desteklediği için teşekkür etti."
       }
     ],
     "prompt": "Bir arkadaşına destek verdiğin bir konuşmayı anlat."
@@ -8897,8 +9243,7 @@ window.A2_STORIES = [
       "dark clouds",
       "aquarium",
       "feeding",
-      "sea turtles",
-      "ocean pollution"
+      "sea turtles"
     ],
     "focus": "Past Continuous · holiday activities",
     "questions": [
@@ -8931,6 +9276,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Okyanus kirliliği hakkında bilgi edindiler."
+      },
+      {
+        "q": "Where did Michael's family stay?",
+        "a": [
+          "In an apartment by the sea",
+          "In a city hotel",
+          "In a tent"
+        ],
+        "c": 0,
+        "why": "Hafta sonu deniz kenarında küçük bir daire kiraladılar."
+      },
+      {
+        "q": "What was the weather like on Saturday morning?",
+        "a": [
+          "Sunny",
+          "Snowy",
+          "Windy and cold"
+        ],
+        "c": 0,
+        "why": "Cumartesi sabahı güneş parlıyordu."
+      },
+      {
+        "q": "What did Michael do while his wife read?",
+        "a": [
+          "Went swimming",
+          "Went shopping",
+          "Cooked lunch"
+        ],
+        "c": 0,
+        "why": "Eşi şemsiye altında kitap okurken Michael yüzmeye gitti."
+      },
+      {
+        "q": "Why did they visit the aquarium?",
+        "a": [
+          "Dark clouds appeared.",
+          "The beach was crowded.",
+          "They wanted to eat fish."
+        ],
+        "c": 0,
+        "why": "Öğleden sonra kara bulutlar çıktığı için akvaryuma gittiler."
+      },
+      {
+        "q": "What animals did they watch being fed?",
+        "a": [
+          "Sea turtles",
+          "Dolphins",
+          "Penguins"
+        ],
+        "c": 0,
+        "why": "Deniz kaplumbağalarının beslenmesini izlediler."
+      },
+      {
+        "q": "What subject did they learn about?",
+        "a": [
+          "Ocean pollution",
+          "Weather forecasting",
+          "Local farming"
+        ],
+        "c": 0,
+        "why": "Okyanus kirliliği hakkında bilgi edindiler."
+      },
+      {
+        "q": "What became the best part of the trip?",
+        "a": [
+          "The rainy afternoon at the aquarium",
+          "The journey home",
+          "The first swim"
+        ],
+        "c": 0,
+        "why": "Yağmurlu öğleden sonra ve akvaryum gezisi tatilin en güzel kısmına dönüştü."
       }
     ],
     "prompt": "Yağmurlu bir tatilde yaptığın alternatif planı anlat."
@@ -8950,10 +9365,7 @@ window.A2_STORIES = [
       "immediately",
       "lost-luggage office",
       "staff member",
-      "describe",
-      "label",
-      "reported the same mistake",
-      "were exchanged"
+      "describe"
     ],
     "focus": "Past Simple · possessives",
     "questions": [
@@ -8986,6 +9398,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Valizler ertesi sabah değiştirildi."
+      },
+      {
+        "q": "What did David find in his suitcase?",
+        "a": [
+          "Clothes that were not his",
+          "His missing passport",
+          "A broken camera"
+        ],
+        "c": 0,
+        "why": "Valizinde kendisine ait olmayan kıyafetler buldu."
+      },
+      {
+        "q": "Where had he taken the wrong suitcase?",
+        "a": [
+          "At the airport carousel",
+          "At the hotel reception",
+          "On the train"
+        ],
+        "c": 0,
+        "why": "Yanlış valizi havaalanındaki bagaj bandından aldı."
+      },
+      {
+        "q": "What colour was the other suitcase?",
+        "a": [
+          "Black",
+          "Blue",
+          "Brown"
+        ],
+        "c": 0,
+        "why": "Başkasının siyah valizini almıştı."
+      },
+      {
+        "q": "Who did David contact?",
+        "a": [
+          "The airline's lost-luggage office",
+          "The hotel manager",
+          "The police station"
+        ],
+        "c": 0,
+        "why": "Havayolunun kayıp bagaj ofisini aradı."
+      },
+      {
+        "q": "What did the staff member ask him to check?",
+        "a": [
+          "The suitcase label",
+          "The hotel room number",
+          "His passport expiry date"
+        ],
+        "c": 0,
+        "why": "Valizin etiketini kontrol etmesini istedi."
+      },
+      {
+        "q": "Had the other passenger reported the mistake?",
+        "a": [
+          "Yes",
+          "No",
+          "The story does not say"
+        ],
+        "c": 0,
+        "why": "Diğer yolcu da aynı hatayı bildirmişti."
+      },
+      {
+        "q": "What happened the next morning?",
+        "a": [
+          "The suitcases were exchanged.",
+          "David bought a new suitcase.",
+          "The airline cancelled the trip."
+        ],
+        "c": 0,
+        "why": "Valizler ertesi sabah karşılıklı olarak değiştirildi."
       }
     ],
     "prompt": "Bagajın kaybolursa havaalanında nasıl yardım istersin?"
@@ -9005,8 +9487,7 @@ window.A2_STORIES = [
       "recently moved back",
       "exchanged phone numbers",
       "arranged to meet",
-      "old friendships",
-      "familiar"
+      "old friendships"
     ],
     "focus": "Present Perfect · memories",
     "questions": [
@@ -9039,6 +9520,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Öğle yemeğinde buluşmaya karar verdiler."
+      },
+      {
+        "q": "Where did Helen see Tom?",
+        "a": [
+          "While waiting for a bus",
+          "At a restaurant",
+          "At the university"
+        ],
+        "c": 0,
+        "why": "Helen otobüs beklerken Tom'u gördü."
+      },
+      {
+        "q": "How did she recognise him?",
+        "a": [
+          "She heard him say her name.",
+          "He sent her a message.",
+          "Someone introduced them."
+        ],
+        "c": 0,
+        "why": "Tom'un adını söylediğini duyunca arkasını döndü ve onu tanıdı."
+      },
+      {
+        "q": "How long had it been since they last met?",
+        "a": [
+          "Twelve years",
+          "Two years",
+          "Twenty years"
+        ],
+        "c": 0,
+        "why": "On iki yıldır görüşmemişlerdi."
+      },
+      {
+        "q": "Where had they known each other?",
+        "a": [
+          "At university",
+          "At school",
+          "At work"
+        ],
+        "c": 0,
+        "why": "Tom üniversiteden arkadaşıydı."
+      },
+      {
+        "q": "What did they talk about?",
+        "a": [
+          "Teachers, their flat and first jobs",
+          "Their children and holidays",
+          "Only the weather"
+        ],
+        "c": 0,
+        "why": "Eski öğretmenleri, paylaştıkları evi ve ilk işlerini konuştular."
+      },
+      {
+        "q": "Why had Tom returned to the city?",
+        "a": [
+          "He had recently moved back.",
+          "He was visiting for one day.",
+          "He was looking for a hotel."
+        ],
+        "c": 0,
+        "why": "Tom kısa süre önce şehre geri taşınmıştı."
+      },
+      {
+        "q": "What did they arrange?",
+        "a": [
+          "To meet for lunch",
+          "To travel abroad",
+          "To share a flat again"
+        ],
+        "c": 0,
+        "why": "Öğle yemeğinde buluşmak için anlaştılar."
       }
     ],
     "prompt": "Uzun zamandır görmediğin biriyle karşılaşsan neler konuşursun?"
@@ -9058,9 +9609,7 @@ window.A2_STORIES = [
       "vegetables",
       "board game",
       "realised",
-      "peaceful day",
-      "did not miss",
-      "as much as"
+      "peaceful day"
     ],
     "focus": "Past Simple · daily routines",
     "questions": [
@@ -9093,6 +9642,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Günün sonunda huzurluydu."
+      },
+      {
+        "q": "What happened to Rachel's phone?",
+        "a": [
+          "It stopped working.",
+          "She lost it.",
+          "It was stolen."
+        ],
+        "c": 0,
+        "why": "Rachel'in telefonu çalışmayı durdurdu."
+      },
+      {
+        "q": "Why did she feel uncomfortable at first?",
+        "a": [
+          "She was used to checking messages often.",
+          "She had forgotten her password.",
+          "She was waiting for a call."
+        ],
+        "c": 0,
+        "why": "Birkaç dakikada bir mesaj kontrol etmeye alışkındı."
+      },
+      {
+        "q": "What did Rachel buy at the market?",
+        "a": [
+          "Vegetables",
+          "Books",
+          "Clothes"
+        ],
+        "c": 0,
+        "why": "Pazardan sebze aldı."
+      },
+      {
+        "q": "Who prepared lunch with Rachel?",
+        "a": [
+          "Her son",
+          "Her neighbour",
+          "Her sister"
+        ],
+        "c": 0,
+        "why": "Öğle yemeğini oğluyla birlikte hazırladı."
+      },
+      {
+        "q": "What did they play in the afternoon?",
+        "a": [
+          "A board game",
+          "Football",
+          "A computer game"
+        ],
+        "c": 0,
+        "why": "Öğleden sonra masa oyunu oynadılar."
+      },
+      {
+        "q": "What did they talk about?",
+        "a": [
+          "School",
+          "Work",
+          "Travel plans"
+        ],
+        "c": 0,
+        "why": "Birlikte okul hakkında konuştular."
+      },
+      {
+        "q": "Did Rachel miss her phone as much as she expected?",
+        "a": [
+          "No",
+          "Yes, much more",
+          "She did not notice"
+        ],
+        "c": 0,
+        "why": "Telefonunu beklediği kadar özlemediğini fark etti."
       }
     ],
     "prompt": "Telefon kullanmadan geçirdiğin bir günü anlat."
@@ -9145,6 +9764,76 @@ window.A2_STORIES = [
         ],
         "c": 2,
         "why": "Onu doğru otobüs durağına götürdü."
+      },
+      {
+        "q": "Where was the elderly man?",
+        "a": [
+          "Outside the railway station",
+          "Inside the hospital",
+          "At a bus station"
+        ],
+        "c": 0,
+        "why": "Yaşlı adam tren istasyonunun dışında duruyordu."
+      },
+      {
+        "q": "What was he holding?",
+        "a": [
+          "A large map",
+          "A suitcase",
+          "A walking stick"
+        ],
+        "c": 0,
+        "why": "Elinde büyük bir harita vardı."
+      },
+      {
+        "q": "Why did he look confused?",
+        "a": [
+          "He could not read the small signs.",
+          "He had lost his wallet.",
+          "He could not find his house."
+        ],
+        "c": 0,
+        "why": "Küçük tabelaları okuyamadığı için kafası karışmıştı."
+      },
+      {
+        "q": "Which bus was he trying to find?",
+        "a": [
+          "The bus to the hospital",
+          "The airport bus",
+          "The city tour bus"
+        ],
+        "c": 0,
+        "why": "Hastaneye giden otobüsü arıyordu."
+      },
+      {
+        "q": "What did Maya check?",
+        "a": [
+          "The route on a station map",
+          "The weather on her phone",
+          "The man's ticket"
+        ],
+        "c": 0,
+        "why": "İstasyon haritasından güzergâhı kontrol etti."
+      },
+      {
+        "q": "Where did Maya walk with him?",
+        "a": [
+          "To the correct stop",
+          "To the ticket office",
+          "To the hospital entrance"
+        ],
+        "c": 0,
+        "why": "Adamla birlikte doğru durağa yürüdü."
+      },
+      {
+        "q": "How did the man describe Maya's help?",
+        "a": [
+          "It made his morning easier.",
+          "It made him late.",
+          "It was unnecessary."
+        ],
+        "c": 0,
+        "why": "Maya'nın nezaketinin sabahını kolaylaştırdığını söyledi."
       }
     ],
     "prompt": "Yabancı birine yol tarif ederken kullanacağın ifadeleri anlat."
