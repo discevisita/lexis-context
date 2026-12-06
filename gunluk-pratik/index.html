@@ -23,7 +23,7 @@ main{max-width:620px;margin:0 auto;width:100%}
 #storyCheck{width:100%;min-height:44px;font-weight:800}
 @media(max-width:370px){.story-brand strong{font-size:18px}.story-level-badge{min-width:54px;min-height:36px;padding:6px 11px;font-size:13px}#readTitle{font-size:20px}}
 </style></head><body><main>
-<div class="head"><div class="home-nav"><strong>CONTEXT</strong><span class="muted">English Learning Platform</span></div><span class="pill location-badge" id="storyLevelBadge">A2 Başlangıç</span></div><div class="story-section-label">100 ÖYKÜ · OKUMA VE ANLAMA TESTLERİ</div>
+<div class="head"><div class="home-nav"><strong>CONTEXT</strong><span class="muted">English Learning Platform</span></div><span class="pill location-badge" id="storyLevelBadge">A2</span></div><div class="story-section-label">100 ÖYKÜ · OKUMA VE ANLAMA TESTLERİ</div>
 <script>
 (function(){
   function activatePage(id){
@@ -114,7 +114,7 @@ $("nextReadTop").onclick=()=>{$("nextRead").click()};
 
 
 
-renderRead();
+// Öykü ekranının ilk çizimi aşağıdaki renderStory fonksiyonunda yapılır.
 </script>
 <script>
 (function(){
@@ -126,8 +126,8 @@ function renderStory(){
  state.read=((Number(state.read)||0)%lessons.length+lessons.length)%lessons.length;
  picker.value=String(state.read);
  const l=lessons[state.read];
- $("readMeta").textContent="Öykü "+(state.read+1)+" / "+lessons.length+" · "+l.text.split(/\\s+/).filter(Boolean).length+" kelime";
- const levelCode=String(l.level||"A2").toUpperCase().replace(/\\s+.*/,"");
+ $("readMeta").textContent="Öykü "+(state.read+1)+" / "+lessons.length+" · "+l.text.trim().split(/\s+/).filter(Boolean).length+" kelime";
+ const levelCode=String(l.level||"A2").toUpperCase().replace(/\s+.*/,"");
  $("storyLevelBadge").textContent=levelCode;
  $("readTitle").textContent=l.title;
  $("readText").textContent=l.text;
