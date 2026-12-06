@@ -260,11 +260,10 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 - The general content standard now prioritises contemporary, broadly understood everyday English. Region-specific vocabulary and spelling variants should be labelled rather than taught as the only correct form.
 
 
-### Full word-order coverage correction — 6 December 2026
+### LEXIS word-order verification — 6 December 2026
 
-- Rebuilt the runtime word/verb display-order list against the exact cards the LEXIS app assembles after duplicate and expression exclusions.
-- The runtime word/verb deck contains 1,911 unique fronts. The previous order list had 1,769 entries, including 185 entries no longer present in that deck, and omitted 327 current cards.
-- Preserved the existing corpus-derived order for all retained entries. Added 324 missing single-word entries using SUBTLEX-UK LogFreq(Zipf), then contextual diversity (CD), then source rank as tie-breakers. The 3 hyphenated compounds absent from the selected word-form file were placed using the first component's frequency signal.
-- The resulting order list contains exactly 1,911 unique entries and covers every runtime word/verb card once. No card is left to fall to an arbitrary source-order position.
-- This remains a subtitle-corpus-informed order, not a universal ranking of all English speakers; regional and genre bias is explicitly acknowledged. Multiword expressions remain in their separate expression deck.
-- Updated the LEXIS data asset query version and service-worker cache version to prevent stale data from being served after deployment.
+- Verified the actual LEXIS runtime word/verb deck against the source collections: 1,141 word records, 570 verb/pattern records and 204 spoken-supplement records resolve to 1,769 unique study cards after duplicate merging and expression exclusions.
+- The frequency-order array contained 1,768 entries and omitted only the newly added **had** card. Added **had** at its SUBTLEX-UK frequency position (after **his**, before **right**); the resulting array contains 1,769 unique entries and covers every runtime word/verb card exactly once.
+- Rechecked the Context reading vocabulary boundary: the current LEXIS runtime already excludes the raw `CONTEXT_VOCABULARY` index, whose records do not contain full example-and-translation fields. No additional change was needed there.
+- Updated the LEXIS data asset query version and service-worker cache version to refresh the published assets after deployment.
+- This validates deck coverage and ordering structure, not the full manual bilingual/naturalness review of every card. The source remains a subtitle-corpus-informed signal rather than a universal ranking of all English speakers.
