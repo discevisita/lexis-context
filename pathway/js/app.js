@@ -989,7 +989,32 @@ $("lessonDetail").addEventListener("click",e=>{
  const listen=e.target.closest("[data-skill-listen]");
  if(listen){const text=(lessons.find(x=>x.id===activeLesson)?.examples||[]).slice(0,4).map(x=>x[0]).join(". ");toggleLessonSpeech(listen,text,0.86);return;}
  const record=e.target.closest("[data-speaking-record]");
- if(record){const box=record.closest(".speaking-recorder"),play=box.querySelector("[data-speaking-play]");if(speakingRecorder&&speakingRecorder.state==="recording"){speakingRecorder.stop();record.textContent="Kaydı başlat";record.classList.remove("recording");return;}if(!navigator.mediaDevices?.getUserMedia||typeof MediaRecorder==="undefined"){record.textContent="Desteklenmiyor";return;}record.disabled=true;navigator.mediaDevices.getUserMedia({audio:true}).then(stream=>{speakingStream=stream;speakingChunks=[];const opts={};if(MediaRecorder.isTypeSupported("audio/mp4"))opts.mimeType="audio/mp4";else if(MediaRecorder.isTypeSupported("audio/webm;codecs=opus"))opts.mimeType="audio/webm;codecs=opus";speakingRecorder=new MediaRecorder(stream,opts);speakingRecorder.ondataavailable=ev=>{if(ev.data?.size)speakingChunks.push(ev.data);};speakingRecorder.onstop=()=>{const blob=new Blob(speakingChunks,{type:speakingRecorder.mimeType||"audio/webm"});if(speakingObjectUrl)URL.revokeObjectURL(speakingObjectUrl);speakingObjectUrl=URL.createObjectURL(blob);const player=box.querySelector("[data-speaking-playback]");player.src=speakingObjectUrl;player.hidden=true;play.disabled=false;record.disabled=false;record.textContent="Kaydı başlat";record.classList.remove("recording");releaseSpeakingStream();};speakingRecorder.start();record.disabled=false;record.textContent="Kaydı bitir";record.classList.add("recording");play.disabled=true;}).catch(()=>{record.disabled=false;record.textContent="Mikrofon izni gerekli";});return;}
+ if(record){
+  const box=record.closest(".speaking-recorder"),play=box.querySelector("[data-speaking-play]");
+  if(speakingRecorder&&speakingRecorder.state==="recording"){record.disabled=true;speakingRecorder.stop();return;}
+  if(!navigator.mediaDevices?.getUserMedia||typeof MediaRecorder==="undefined"){record.textContent="Kayıt desteklenmiyor";return;}
+  record.disabled=true;
+  navigator.mediaDevices.getUserMedia({audio:true}).then(stream=>{
+   speakingStream=stream;speakingChunks=[];
+   const opts={};
+   if(MediaRecorder.isTypeSupported("audio/mp4"))opts.mimeType="audio/mp4";
+   else if(MediaRecorder.isTypeSupported("audio/webm;codecs=opus"))opts.mimeType="audio/webm;codecs=opus";
+   speakingRecorder=new MediaRecorder(stream,opts);
+   speakingRecorder.ondataavailable=ev=>{if(ev.data?.size)speakingChunks.push(ev.data);};
+   speakingRecorder.onstop=()=>{
+    const blob=new Blob(speakingChunks,{type:speakingRecorder.mimeType||"audio/webm"});
+    if(speakingObjectUrl)URL.revokeObjectURL(speakingObjectUrl);
+    speakingObjectUrl=URL.createObjectURL(blob);
+    const player=box.querySelector("[data-speaking-playback]");
+    player.src=speakingObjectUrl;play.disabled=false;
+    record.disabled=false;record.textContent="Kaydı başlat";
+    releaseSpeakingStream();
+   };
+   speakingRecorder.start();
+   record.disabled=false;record.textContent="Kaydı durdur";play.disabled=true;
+  }).catch(()=>{record.disabled=false;record.textContent="Kaydı başlat";});
+  return;
+ }
  const play=e.target.closest("[data-speaking-play]");
  if(play){const player=play.parentElement.querySelector("[data-speaking-playback]");if(!player.src)return;if(speakingAudio===player&&!player.paused){player.pause();play.textContent="Dinle";return;}if(speakingAudio&&speakingAudio!==player){speakingAudio.pause();}speakingAudio=player;player.currentTime=0;play.textContent="Durdur";player.onended=()=>{play.textContent="Dinle";};player.play().catch(()=>{play.textContent="Dinle";});return;}
 });
