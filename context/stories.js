@@ -20,16 +20,8 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "notice",
-        "fark etmek"
-      ],
-      [
         "unfamiliar",
         "tanıdık olmayan"
-      ],
-      [
-        "familiar",
-        "tanıdık"
       ],
       [
         "opposite direction",
@@ -444,8 +436,8 @@ window.A2_STORIES = [
         "yaşlı"
       ],
       [
-        "realise",
-        "farkına varmak"
+        "realised",
+        "farkına vardı"
       ],
       [
         "no longer",
@@ -474,10 +466,6 @@ window.A2_STORIES = [
       [
         "Tune",
         "ezgi"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ]
     ],
     "focus": "A2 · Simple Past · hotel and memories",
@@ -796,10 +784,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "notice",
-        "fark etmek"
-      ],
-      [
         "sewn",
         "dikilmiş"
       ],
@@ -994,8 +978,8 @@ window.A2_STORIES = [
         "... olduğunda"
       ],
       [
-        "realise",
-        "farkına varmak"
+        "realised",
+        "farkına vardı"
       ],
       [
         "ticket machine",
@@ -1010,20 +994,12 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "notice",
-        "fark etmek"
-      ],
-      [
         "kindness",
         "nezaket"
       ],
       [
         "Stayed late",
         "geç saate kadar kaldı"
-      ],
-      [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
       ],
       [
         "Almost empty",
@@ -1036,10 +1012,6 @@ window.A2_STORIES = [
       [
         "Station",
         "istasyon"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "Desk",
@@ -1214,10 +1186,6 @@ window.A2_STORIES = [
       [
         "offer",
         "teklif etmek"
-      ],
-      [
-        "carry on",
-        "devam etmek"
       ],
       [
         "neighbourhood",
@@ -1600,10 +1568,6 @@ window.A2_STORIES = [
         "açtı; katlarını açtı"
       ],
       [
-        "folded",
-        "katlanmış"
-      ],
-      [
         "hand-drawn",
         "elle çizilmiş"
       ],
@@ -1822,16 +1786,16 @@ window.A2_STORIES = [
         "değerlendirdi; düşündü"
       ],
       [
-        "prepare",
-        "hazırlamak"
+        "preparing",
+        "hazırlayarak"
       ],
       [
         "suggested",
         "önerdi"
       ],
       [
-        "board game",
-        "masa oyunu"
+        "board games",
+        "kutu oyunları"
       ],
       [
         "although",
@@ -1851,7 +1815,7 @@ window.A2_STORIES = [
       ],
       [
         "Prepared",
-        "hazırladılar"
+        "hazırlamışlardı"
       ],
       [
         "Suggested meeting",
@@ -1864,10 +1828,6 @@ window.A2_STORIES = [
       [
         "Space",
         "Alan; uzay; boşluk"
-      ],
-      [
-        "Board games",
-        "kutu oyunları"
       ]
     ],
     "focus": "A2 · Simple Past · plans and weather",
@@ -3875,10 +3835,6 @@ window.A2_STORIES = [
         "...in sonuna gelindiğinde"
       ],
       [
-        "Both",
-        "Her ikisi de"
-      ],
-      [
         "Mistake",
         "hata"
       ]
@@ -4574,7 +4530,7 @@ window.A2_STORIES = [
       ],
       [
         "Searched",
-        "arad"
+        "e-postasında arama yaptı"
       ],
       [
         "Cloud folder",
@@ -6447,10 +6403,6 @@ window.A2_STORIES = [
         "kart okuyucu"
       ],
       [
-        "Leave",
-        "Ayrılmak"
-      ],
-      [
         "Journey",
         "yolculuk"
       ]
@@ -6611,10 +6563,6 @@ window.A2_STORIES = [
       [
         "Expected",
         "beklemek / ummak"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ],
       [
         "Airline",
@@ -6801,10 +6749,6 @@ window.A2_STORIES = [
       [
         "Small fee",
         "küçük ücret"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ],
       [
         "Luggage",
@@ -7453,10 +7397,6 @@ window.A2_STORIES = [
       [
         "Assistant",
         "Asistan; yardımcı"
-      ],
-      [
-        "Both",
-        "Her ikisi de"
       ],
       [
         "Indoors",
@@ -8483,10 +8423,6 @@ window.A2_STORIES = [
         "otuz dakika"
       ],
       [
-        "Leave",
-        "Ayrılmak"
-      ],
-      [
         "Store",
         "saklamak"
       ],
@@ -9319,10 +9255,6 @@ window.A2_STORIES = [
       [
         "Ground",
         "Zemin; yer; toprak."
-      ],
-      [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
       ],
       [
         "Vegetarian options",
@@ -11221,10 +11153,6 @@ window.A2_STORIES = [
       [
         "Laundry bag",
         "çamaşır torbası"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ]
     ],
     "questions": [
@@ -11553,10 +11481,6 @@ window.A2_STORIES = [
       [
         "I'm afraid",
         "üzülerek belirtmeliyim"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ],
       [
         "International flights",
@@ -12519,10 +12443,6 @@ window.A2_STORIES = [
         "oda servisi"
       ],
       [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
-      ],
-      [
         "At midnight",
         "gece yarısında"
       ],
@@ -12992,10 +12912,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "notice",
-        "fark etmek"
-      ],
-      [
         "politely",
         "kibarca"
       ],
@@ -13224,10 +13140,6 @@ window.A2_STORIES = [
       [
         "Could not finish",
         "bitiremedi"
-      ],
-      [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
       ]
     ],
     "focus": "Countable nouns · ordering food",
@@ -13870,10 +13782,6 @@ window.A2_STORIES = [
         "kalkış"
       ],
       [
-        "Leave",
-        "Ayrılmak"
-      ],
-      [
         "Platform four",
         "dördüncü peron"
       ],
@@ -14018,10 +13926,6 @@ window.A2_STORIES = [
       [
         "noticed",
         "fark etti"
-      ],
-      [
-        "notice",
-        "fark etmek"
       ],
       [
         "several",
@@ -14214,8 +14118,8 @@ window.A2_STORIES = [
     "tr": "Michael ve ailesi hafta sonu için deniz kenarında küçük bir daire kiraladı. Cumartesi sabahı güneş parlıyordu ve çocuklar sahilde oynuyordu. Michael yüzerken eşi şemsiyenin altında kitap okudu. Öğleden sonra kara bulutlar belirdi, bu yüzden onun yerine yerel bir akvaryumu ziyaret ettiler. Deniz kaplumbağalarının beslenmesini izlediler ve okyanus kirliliği hakkında bilgi edindiler. Yağmurlu öğleden sonra gezilerinin en güzel kısmı oldu.",
     "words": [
       [
-        "cloud",
-        "bulut"
+        "clouds",
+        "bulutlar"
       ],
       [
         "Rented",
@@ -14388,8 +14292,8 @@ window.A2_STORIES = [
         "yolcu"
       ],
       [
-        "exchange",
-        "değişim"
+        "exchanged",
+        "değiştirildi"
       ],
       [
         "Suitcase",
@@ -14442,10 +14346,6 @@ window.A2_STORIES = [
       [
         "Were exchanged",
         "değiştirildi"
-      ],
-      [
-        "Both",
-        "Her ikisi de"
       ]
     ],
     "focus": "Past Simple · possessives",
@@ -14566,8 +14466,8 @@ window.A2_STORIES = [
         "son zamanlarda"
       ],
       [
-        "exchange",
-        "değişim"
+        "exchanged phone numbers",
+        "telefon numaralarını karşılıklı paylaştılar"
       ],
       [
         "surprised",
@@ -14592,10 +14492,6 @@ window.A2_STORIES = [
       [
         "Recently moved back",
         "yakın zamanda geri taşındı"
-      ],
-      [
-        "Exchanged phone numbers",
-        "telefon numaralarını paylaştılar"
       ],
       [
         "Arranged to meet",
@@ -14728,8 +14624,8 @@ window.A2_STORIES = [
         "masa oyunu"
       ],
       [
-        "realise",
-        "farkına varmak"
+        "realised",
+        "farkına vardı"
       ],
       [
         "peaceful",
@@ -14758,10 +14654,6 @@ window.A2_STORIES = [
       [
         "Cooked",
         "pişmiş"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "Peaceful day",
@@ -15250,8 +15142,8 @@ window.A2_STORIES = [
         "dar"
       ],
       [
-        "realise",
-        "farkına varmak"
+        "realised",
+        "fark etti"
       ],
       [
         "recognise",
@@ -15272,10 +15164,6 @@ window.A2_STORIES = [
       [
         "Narrow street",
         "dar sokak"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "Phone battery",
@@ -15658,10 +15546,6 @@ window.A2_STORIES = [
         "Adil; makul. Ayrıca fairground/fair anlamında panayır veya fuar olabilir; bu örnekte 'adil' anlamındadır."
       ],
       [
-        "Both",
-        "Her ikisi de"
-      ],
-      [
         "Positive and negative points",
         "olumlu ve olumsuz noktalar"
       ],
@@ -15796,16 +15680,12 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "notice",
-        "fark etmek"
-      ],
-      [
         "offered",
         "teklif etti"
       ],
       [
-        "realise",
-        "farkına varmak"
+        "realised",
+        "farkına vardı"
       ],
       [
         "meaningful",
@@ -15829,7 +15709,7 @@ window.A2_STORIES = [
       ],
       [
         "Discovered",
-        "keşfetti"
+        "öğrendi; fark etti"
       ],
       [
         "Same street",
@@ -15838,10 +15718,6 @@ window.A2_STORIES = [
       [
         "Thank-you card",
         "teşekkür kartı"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "A few minutes of help",
@@ -16156,12 +16032,8 @@ window.A2_STORIES = [
         "sabırsız"
       ],
       [
-        "patient",
-        "sabırlı"
-      ],
-      [
-        "announcement",
-        "anons; duyuru"
+        "announcements",
+        "anonslar; duyurular"
       ],
       [
         "destination",
@@ -16178,10 +16050,6 @@ window.A2_STORIES = [
       [
         "inconvenient",
         "elverişsiz"
-      ],
-      [
-        "convenient",
-        "kullanışlı; elverişli"
       ],
       [
         "calm",
@@ -16362,8 +16230,8 @@ window.A2_STORIES = [
         "birkaç"
       ],
       [
-        "prepare",
-        "hazırlamak"
+        "prepared",
+        "hazırlamışlardı"
       ],
       [
         "childhood",
@@ -16384,10 +16252,6 @@ window.A2_STORIES = [
       [
         "Several old friends",
         "birkaç eski arkadaş"
-      ],
-      [
-        "Prepared",
-        "hazırladılar"
       ],
       [
         "Photo album",
@@ -16534,10 +16398,6 @@ window.A2_STORIES = [
       [
         "unfamiliar",
         "tanıdık olmayan"
-      ],
-      [
-        "familiar",
-        "tanıdık"
       ],
       [
         "each step",
@@ -16726,8 +16586,8 @@ window.A2_STORIES = [
         "farklı"
       ],
       [
-        "prepare",
-        "hazırlamak"
+        "prepared",
+        "hazırladı"
       ],
       [
         "patient",
@@ -16743,7 +16603,7 @@ window.A2_STORIES = [
       ],
       [
         "Discovered",
-        "keşfetti"
+        "fark etti"
       ],
       [
         "Missing from the computer",
@@ -16763,7 +16623,7 @@ window.A2_STORIES = [
       ],
       [
         "Searched",
-        "arad"
+        "rezervasyon sisteminde yeniden arama yaptı"
       ],
       [
         "System",
@@ -16784,10 +16644,6 @@ window.A2_STORIES = [
       [
         "Surname",
         "soyadı"
-      ],
-      [
-        "Prepared",
-        "hazırladılar"
       ],
       [
         "Key",
@@ -17450,12 +17306,12 @@ window.A2_STORIES = [
         "teklif etmek"
       ],
       [
-        "advantage",
-        "avantaj"
+        "advantages",
+        "avantajlar"
       ],
       [
-        "disadvantage",
-        "dezavantaj"
+        "disadvantages",
+        "dezavantajlar"
       ],
       [
         "considered",
@@ -18150,7 +18006,7 @@ window.A2_STORIES = [
     "unit": "Choices · Problem solving",
     "type": "Hikâye",
     "title": "A Difficult Choice",
-    "text": "Two friends, Eva and Nina, were offered places on a photography course, but there was only one place available in the evening group. They both wanted to attend because the course was taught by a well-known photographer. Instead of arguing, they spoke to the organiser and asked whether another session might be possible. The organiser explained that a weekend group would start the following month. The friends chose different sessions and promised to share what they learned.",
+    "text": "Two friends, Eva and Nina, were offered places on a photography course, but there was only one place available in the evening group. They both wanted to attend because the course was taught by a well-known photographer. Instead of arguing, they spoke to the organizer and asked whether another session might be possible. The organizer explained that a weekend group would start the following month. The friends chose different sessions and promised to share what they learned.",
     "tr": "İki arkadaş Eva ve Nina'ya fotoğrafçılık kursunda yer teklif edildi ama akşam grubunda yalnızca bir kişilik yer vardı. Kurs tanınmış bir fotoğrafçı tarafından verildiği için ikisi de katılmak istiyordu. Tartışmak yerine organizatörle konuştular ve başka bir oturum olup olamayacağını sordular. Organizatör sonraki ay hafta sonu grubunun başlayacağını açıkladı. Arkadaşlar farklı oturumları seçti ve öğrendiklerini paylaşmaya söz verdi.",
     "words": [
       [
@@ -18170,8 +18026,8 @@ window.A2_STORIES = [
         "-mek yerine"
       ],
       [
-        "organise",
-        "düzenlemek"
+        "organizer",
+        "organizatör; etkinlik sorumlusu"
       ],
       [
         "different",
@@ -18180,10 +18036,6 @@ window.A2_STORIES = [
       [
         "Photography course",
         "fotoğrafçılık kursu"
-      ],
-      [
-        "Both",
-        "Her ikisi de"
       ],
       [
         "Well-known photographer",
@@ -18510,8 +18362,8 @@ window.A2_STORIES = [
         "minnettar"
       ],
       [
-        "experience",
-        "deneyim"
+        "experiences",
+        "deneyimler"
       ],
       [
         "exactly",
@@ -18536,10 +18388,6 @@ window.A2_STORIES = [
       [
         "Future self",
         "gelecekteki benliği"
-      ],
-      [
-        "Experiences",
-        "deneyimler"
       ],
       [
         "Hoped to have",
