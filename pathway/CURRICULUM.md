@@ -85,3 +85,26 @@ Every complete lesson should contain:
 - Council of Europe, CEFR descriptor search: https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search
 - Cambridge English, A2 Key format: https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/format/
 - Cambridge English, A2 Key preparation resources: https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/
+
+
+## First CEFR content audit — 6 December 2026
+
+### Verified implementation scope
+The current `const lessons` array in `pathway/js/app.js` contains **11 implemented lesson records**: 4 A1, 6 A2 and 1 B1. There are no B2 lesson records in this array. The broader curriculum sequence above is a roadmap, not an implemented course. The previous initial-status note saying 11 lessons remains the accurate implementation count; do not describe the broader roadmap or other question banks as completed lessons.
+
+### Findings from the first pass
+1. **A2 modal lesson scope mismatch:** lesson `a2-04` is titled “can, could, should, must” but its topics and examples do not adequately teach `have to`, despite the curriculum title listing it. Either teach and contrast `have to / don't have to` explicitly or remove it from the lesson title and stated scope. Recommended: teach it, including the contrast between `mustn't` (prohibition) and `don't have to` (no obligation).
+2. **A1 Past Simple pronunciation gap:** lesson `a1-04` introduces regular `-ed` spelling but its core lesson does not yet teach the three common `-ed` pronunciations (/t/, /d/, /ɪd/) as a listening/speaking objective.
+3. **A2 quantifier rule needs a usage caveat:** lesson `a2-03` presents `some` mainly in affirmative sentences and `any` mainly in questions/negatives. Add the common offer/request use of `some` in questions (e.g. “Would you like some tea?” / “Could I have some water?”), and avoid presenting the pattern as an absolute rule.
+4. **A2 future-form contrast needs context:** lesson `a2-01` gives a useful initial contrast between `be going to` and `will`, but the explanation should state that these are tendencies shaped by speaker intention and context, not a rigid one-to-one rule.
+5. **Skill coverage is incomplete:** the current lesson records are grammar lessons with multiple-choice quizzes. The curriculum blueprint correctly says that reading, listening, speaking and writing must be assessed separately; these 11 lesson records do not by themselves demonstrate balanced four-skill assessment.
+6. **B1/B2 coverage is not yet a complete progression:** one B1 lesson cannot represent B1, and B2 has no implemented lesson record. The roadmap must not be presented as a completed A1–B2 course.
+
+### First-pass correction priorities
+- P0: resolve the `have to` scope mismatch in `a2-04` and correct the curriculum implementation-status wording wherever it implies full course completion.
+- P1: add `-ed` pronunciation practice to `a1-04` and contextual `some` question forms to `a2-03`.
+- P1: refine `will / be going to` explanation in `a2-01` so it is not taught as an absolute rule.
+- P1: add level-appropriate reading/listening/speaking/writing tasks and assess each skill separately before claiming a CEFR level outcome.
+- P2: build the missing A1/A2 consolidation and B1/B2 course content against CEFR can-do descriptors, with prerequisite sequencing and cumulative checkpoints.
+
+This is a first-pass editorial and structural audit of the implemented lesson data, not a complete independent review of every question, translation or spoken performance. Grammar topics are not assigned to CEFR levels by themselves; level decisions must be justified by the communicative task and overall language demand.
