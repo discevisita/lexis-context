@@ -982,7 +982,7 @@ $("lessonDetail").addEventListener("input",e=>{const field=e.target.closest("[da
 
 $("lessonDetail").addEventListener("click",e=>{
  const transcript=e.target.closest("[data-skill-transcript]");
- if(transcript){const panel=transcript.parentElement.querySelector(".skill-transcript");panel.hidden=!panel.hidden;transcript.textContent=panel.hidden?"Metni göster":"Metni gizle";return;}
+ if(transcript){const panel=transcript.parentElement.querySelector(".skill-transcript");if(panel){panel.hidden=false;transcript.textContent="Metin açık";}return;}
  const read=e.target.closest("[data-transcript-speak]");
  if(read){const phrase=[...read.parentElement.querySelectorAll("p")].map(p=>p.textContent.replace(/^\\d+\\.\\s*/,"")).join(". ");toggleLessonSpeech(read,phrase,0.82);return;}
  const listen=e.target.closest("[data-skill-listen]");
