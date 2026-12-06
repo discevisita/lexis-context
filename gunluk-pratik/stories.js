@@ -4011,16 +4011,16 @@ window.A2_STORIES = [
         "dengede tutarak"
       ],
       [
-        "first shift",
-        "ilk vardiya"
+        "confidence disappear",
+        "özgüveninin kaybolması"
       ],
       [
         "breakfast crowd",
         "kahvaltı kalabalığı"
       ],
       [
-        "confidence disappear",
-        "özgüveninin kaybolması"
+        "first shift",
+        "ilk vardiya"
       ],
       [
         "arriving faster than",
@@ -4047,12 +4047,12 @@ window.A2_STORIES = [
         "işi devralmak"
       ],
       [
-        "order slips",
-        "sipariş fişleri"
-      ],
-      [
         "group the order slips by table number",
         "sipariş fişlerini masa numarasına göre gruplamak"
+      ],
+      [
+        "order slips",
+        "sipariş fişleri"
       ],
       [
         "keep track of",
