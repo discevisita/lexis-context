@@ -822,7 +822,7 @@ let selectedLevel=null;
 function syncGlobalBack(){
  const button=$("globalBackButton"),label=$("globalBackLabel");
  const badge=$("activeLessonBadge");
- if(badge) badge.textContent=activeLesson ? (lessons.find(x=>x.id===activeLesson)?.level+"-"+(lessons.filter(x=>x.level===lessons.find(y=>y.id===activeLesson)?.level).findIndex(x=>x.id===activeLesson)+1)) : (selectedLevel||"Seviyeler");
+ if(badge){const current=lessons.find(x=>x.id===activeLesson);badge.textContent=current?current.level+"-"+(lessons.filter(x=>x.level===current.level).findIndex(x=>x.id===current.id)+1):"";badge.hidden=!current;}
  if(!button||!label)return;
  if(activeLesson){
   const lesson=lessons.find(x=>x.id===activeLesson);
