@@ -37,7 +37,7 @@ Keep region-specific vocabulary when it is genuinely useful, but label it as reg
 - Put multi-word expressions such as **instead of**, **according to** and **in case** in the daily-expression section, not among single-word entries.
 - Include important senses, common grammatical patterns and prepositions where they change meaning.
 - Distinguish meanings that Turkish learners often confuse.
-- Use one consistent spelling system in the interface and label common regional variants where useful (for example, *colour/color*, *favourite/favorite*, *organised/organized*).
+- Keep spelling consistent within each example. Include familiar regional spellings where useful, and label the alternative (for example, *colour/color*, *favourite/favorite*, *organised/organized*); do not treat either variety as the only correct English.
 - Keep examples complete, idiomatic and plausible in everyday speech.
 
 ### Verb and phrasal-verb cards
