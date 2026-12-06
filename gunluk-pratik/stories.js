@@ -10999,64 +10999,34 @@ window.A2_STORIES = [
     "focus": "Past Continuous · unexpected events",
     "questions": [
       {
-        "q": "Where was Nadia walking?",
+        "q": "Where was Nadia when she heard the music?",
         "a": [
-          "Across a bridge",
-          "Through a park",
-          "Inside a museum"
+          "Walking across a bridge",
+          "Inside an art gallery",
+          "At the railway station"
         ],
         "c": 0,
-        "why": "Bir köprüden geçiyordu."
+        "why": "Nadia köprüden geçerken sokak müzisyeninin şarkısını duydu."
       },
       {
-        "q": "Why was the song familiar?",
+        "q": "Why did the song sound familiar to her?",
         "a": [
-          "She heard it on the radio.",
-          "Her father used to play it.",
-          "She had written it."
-        ],
-        "c": 1,
-        "why": "Babası bu şarkıyı evde çalardı."
-      },
-      {
-        "q": "Who had taught the musician the song?",
-        "a": [
-          "His teacher",
-          "His friend",
-          "His grandfather"
-        ],
-        "c": 2,
-        "why": "Şarkıyı büyükbabasından öğrenmişti."
-      },
-      {
-        "q": "What was the familiar song connected to?",
-        "a": [
-          "Nadia's father",
-          "Her school",
-          "A film"
+          "Her father used to play it at home.",
+          "She had heard it at school.",
+          "It was a popular song on the radio."
         ],
         "c": 0,
-        "why": "Şarkı Nadia'nın babasının evde çaldığı parçaydı."
+        "why": "Şarkı tanıdıktı çünkü babası evde çalardı."
       },
       {
-        "q": "Where did Nadia hear the song?",
+        "q": "What did Nadia do when she recognised the song?",
         "a": [
-          "From a street musician",
-          "In the art gallery",
-          "On the radio"
+          "She stopped to listen.",
+          "She continued walking quickly.",
+          "She called the art gallery."
         ],
         "c": 0,
-        "why": "Köprüden geçerken sokak müzisyeninden duydu."
-      },
-      {
-        "q": "What did Nadia do before speaking to the musician?",
-        "a": [
-          "Stopped to listen",
-          "Took a taxi",
-          "Entered a shop"
-        ],
-        "c": 0,
-        "why": "Önce durup müziği dinledi."
+        "why": "Şarkıyı tanıyınca durup dinledi."
       },
       {
         "q": "Who had taught the musician the song?",
@@ -11066,37 +11036,67 @@ window.A2_STORIES = [
           "A music teacher"
         ],
         "c": 0,
-        "why": "Müzisyen şarkıyı büyükbabasından öğrendiğini anlattı."
+        "why": "Müzisyen şarkıyı büyükbabasından öğrendiğini söyledi."
       },
       {
         "q": "What did Nadia record?",
         "a": [
           "A short video",
-          "A long interview",
-          "A photograph of the bridge"
+          "A voice message",
+          "A photograph of the musician"
         ],
         "c": 0,
-        "why": "Kısa bir video kaydetti."
+        "why": "Nadia kısa bir video kaydetti."
       },
       {
-        "q": "Who did she send the video to?",
+        "q": "Who received the video?",
         "a": [
           "Her family",
           "Her colleagues",
-          "The art gallery"
+          "The musician's family"
         ],
         "c": 0,
         "why": "Videoyu ailesine gönderdi."
       },
       {
-        "q": "Why did the moment become special?",
+        "q": "Where had Nadia planned to spend the afternoon?",
         "a": [
-          "It reminded her of her father.",
-          "She won a music prize.",
-          "She met a famous singer."
+          "In an art gallery",
+          "At a concert hall",
+          "In a shopping centre"
         ],
         "c": 0,
-        "why": "Şarkı babasını hatırlattığı için bu beklenmedik an Paris'teki en sevdiği anı oldu."
+        "why": "Nadia öğleden sonrayı bir sanat galerisinde geçirmeyi planlamıştı."
+      },
+      {
+        "q": "What did the musician explain?",
+        "a": [
+          "He had learned the song from his grandfather.",
+          "He had written the song himself.",
+          "He had heard it in Paris."
+        ],
+        "c": 0,
+        "why": "Müzisyen şarkıyı büyükbabasından öğrendiğini açıkladı."
+      },
+      {
+        "q": "How did Nadia describe the experience afterwards?",
+        "a": [
+          "As her favourite memory of Paris",
+          "As a disappointing moment",
+          "As an ordinary part of the trip"
+        ],
+        "c": 0,
+        "why": "Beklenmedik karşılaşma Paris'teki en sevdiği anı oldu."
+      },
+      {
+        "q": "What made the moment unexpected?",
+        "a": [
+          "She heard a family song while walking in the city.",
+          "She met her father in Paris.",
+          "The art gallery was closed."
+        ],
+        "c": 0,
+        "why": "Şehirde yürürken babasının çaldığı şarkıyı hiç beklemediği bir anda duydu."
       }
     ],
     "prompt": "Seyahatte seni geçmişe götüren beklenmedik bir anı anlat."
@@ -11121,104 +11121,104 @@ window.A2_STORIES = [
     "focus": "Past Perfect · perseverance",
     "questions": [
       {
-        "q": "Why did Leo feel frustrated?",
+        "q": "How did Leo study English at first?",
         "a": [
-          "He could not remember every new word.",
-          "He had no teacher.",
-          "He did not like visitors."
+          "For several hours every day",
+          "For ten minutes a week",
+          "Only at weekends"
         ],
         "c": 0,
-        "why": "Her yeni kelimeyi hatırlayamıyordu."
-      },
-      {
-        "q": "What did the teacher suggest?",
-        "a": [
-          "Longer daily lessons",
-          "Shorter lessons and regular review",
-          "Stopping grammar study"
-        ],
-        "c": 1,
-        "why": "Kısa dersler ve düzenli tekrar önerdi."
-      },
-      {
-        "q": "What did Leo learn?",
-        "a": [
-          "Speed is everything.",
-          "Pressure always works.",
-          "Patience helps progress."
-        ],
-        "c": 2,
-        "why": "İlerlemede sabrın önemli olduğunu öğrendi."
-      },
-      {
-        "q": "How many hours did Leo study each day at first?",
-        "a": [
-          "Several hours",
-          "Thirty minutes",
-          "One hour"
-        ],
-        "c": 0,
-        "why": "Leo başlangıçta her gün birkaç saat çalışıyordu."
+        "why": "Leo başlangıçta her gün birkaç saat İngilizce çalışıyordu."
       },
       {
         "q": "How did he feel after two weeks?",
         "a": [
           "Tired and frustrated",
-          "Relaxed and confident",
-          "Bored but happy"
+          "Relaxed and excited",
+          "Bored but confident"
         ],
         "c": 0,
-        "why": "İki hafta sonra yorgun ve hayal kırıklığına uğramış hissetti."
+        "why": "İki hafta sonra yorgun ve hayal kırıklığına uğramıştı."
       },
       {
-        "q": "What was the reason for his frustration?",
+        "q": "What was he struggling to remember?",
         "a": [
-          "He could not remember every new word.",
-          "He had no books.",
-          "He could not attend class."
+          "Every new word",
+          "The teacher's name",
+          "His daily timetable"
         ],
         "c": 0,
         "why": "Her yeni kelimeyi hatırlayamaması onu zorladı."
       },
       {
-        "q": "What did his teacher recommend?",
+        "q": "What approach did his teacher recommend?",
         "a": [
-          "Shorter lessons, review and speaking practice",
-          "Studying all night",
-          "Learning only grammar rules"
+          "Shorter lessons, regular review and speaking practice",
+          "Longer lessons without breaks",
+          "Learning vocabulary without using it"
         ],
         "c": 0,
-        "why": "Öğretmeni daha kısa dersler, düzenli tekrar ve konuşma pratiği önerdi."
+        "why": "Öğretmeni kısa dersler, düzenli tekrar ve konuşma pratiği önerdi."
       },
       {
         "q": "How long did Leo follow the new approach?",
         "a": [
           "Three months",
           "Two weeks",
-          "One year"
+          "Six months"
         ],
         "c": 0,
-        "why": "Yeni yöntemi üç ay boyunca uyguladı."
+        "why": "Yeni yaklaşımı üç ay boyunca uyguladı."
       },
       {
-        "q": "What changed gradually?",
+        "q": "What improved gradually?",
         "a": [
-          "He became more confident.",
-          "He stopped studying.",
-          "He forgot how to speak."
+          "His confidence",
+          "His eyesight",
+          "His writing speed only"
         ],
         "c": 0,
-        "why": "Zamanla daha özgüvenli oldu."
+        "why": "Zamanla kendine güveni arttı."
       },
       {
-        "q": "What did he learn about progress?",
+        "q": "Who could Leo speak with after practising?",
         "a": [
-          "Patience is more useful than pressure.",
-          "Progress must be immediate.",
-          "Only long lessons work."
+          "Visitors",
+          "Only his teacher",
+          "Nobody outside the class"
+        ],
+        "c": 0,
+        "why": "Basit konuşmaları ziyaretçilerle yapabilir hâle geldi."
+      },
+      {
+        "q": "What does 'regular review' mean?",
+        "a": [
+          "Going over learned material repeatedly",
+          "Studying a new subject every day",
+          "Taking a test once a year"
+        ],
+        "c": 0,
+        "why": "Regular review, öğrenilenleri düzenli aralıklarla tekrar etmek demektir."
+      },
+      {
+        "q": "What did Leo learn about progress?",
+        "a": [
+          "Patience is more helpful than pressure.",
+          "Studying for many hours is always best.",
+          "New words should never be repeated."
         ],
         "c": 0,
         "why": "İlerlemenin baskıdan çok sabırla geldiğini öğrendi."
+      },
+      {
+        "q": "What was the main change in Leo's routine?",
+        "a": [
+          "He studied for shorter periods and practised speaking.",
+          "He stopped learning vocabulary.",
+          "He studied only before tests."
+        ],
+        "c": 0,
+        "why": "Daha kısa dersler ve konuşma pratiği içeren bir çalışma düzenine geçti."
       }
     ],
     "prompt": "Bir konuda sabırla ilerlediğin bir deneyimi anlat."
@@ -11243,61 +11243,31 @@ window.A2_STORIES = [
     "focus": "Past Simple · describing nature",
     "questions": [
       {
-        "q": "Why did Grace go to the countryside?",
+        "q": "Why did Grace accept her cousin's invitation?",
         "a": [
-          "Her cousin invited her.",
-          "She had a work meeting.",
+          "She wanted a day in the countryside after a busy month.",
+          "She had a work meeting there.",
           "She wanted to buy a house."
         ],
         "c": 0,
-        "why": "Kuzeni onu davet etti."
+        "why": "Yoğun bir ayın ardından kırsalda bir gün geçirme fırsatını kabul etti."
       },
       {
-        "q": "Where did they stop for lunch?",
+        "q": "How did they travel to the countryside?",
         "a": [
-          "In a village café",
-          "Near an old stone bridge",
-          "At a train station"
-        ],
-        "c": 1,
-        "why": "Eski taş köprünün yakınında durdular."
-      },
-      {
-        "q": "How did Grace feel at home?",
-        "a": [
-          "Angry",
-          "Bored",
-          "Tired but refreshed"
-        ],
-        "c": 2,
-        "why": "Yorgun ama yenilenmiş hissediyordu."
-      },
-      {
-        "q": "Why did Grace accept the invitation?",
-        "a": [
-          "She wanted a day in the countryside after a busy month.",
-          "She needed to attend a meeting.",
-          "She wanted to move house."
+          "By car",
+          "By train",
+          "By bicycle"
         ],
         "c": 0,
-        "why": "Yoğun bir ayın ardından kırsalda bir gün geçirme davetini kabul etti."
+        "why": "Kırsala arabayla gittiler."
       },
       {
-        "q": "Whose invitation did she accept?",
-        "a": [
-          "Her cousin's",
-          "Her manager's",
-          "Her neighbour's"
-        ],
-        "c": 0,
-        "why": "Kuzeninin davetini kabul etti."
-      },
-      {
-        "q": "What did they drive through?",
+        "q": "What did they drive through on the way?",
         "a": [
           "Small villages",
-          "Large cities",
-          "A forest"
+          "Large industrial areas",
+          "A busy city centre"
         ],
         "c": 0,
         "why": "Yürüyüş yoluna varmadan önce küçük köylerden geçtiler."
@@ -11326,21 +11296,51 @@ window.A2_STORIES = [
         "q": "Where did they stop for lunch?",
         "a": [
           "Near an old stone bridge",
-          "In a railway station",
-          "At a hotel"
+          "At a railway station",
+          "Inside a village shop"
         ],
         "c": 0,
         "why": "Eski taş köprünün yakınında öğle yemeği için durdular."
       },
       {
-        "q": "What did Grace decide after the trip?",
+        "q": "What did they watch above the water?",
         "a": [
-          "To make more time for nature",
-          "To avoid the countryside",
-          "To travel only by car"
+          "Birds",
+          "Boats",
+          "Children swimming"
+        ],
+        "c": 0,
+        "why": "Suyun üzerinde uçan kuşları izlediler."
+      },
+      {
+        "q": "How did Grace feel when she returned home?",
+        "a": [
+          "Tired but refreshed",
+          "Angry and disappointed",
+          "Bored and lonely"
+        ],
+        "c": 0,
+        "why": "Eve yorgun ama dinlenmiş ve yenilenmiş hislerle döndü."
+      },
+      {
+        "q": "What did she decide to do more often?",
+        "a": [
+          "Make time for nature",
+          "Work at weekends",
+          "Visit shopping centres"
         ],
         "c": 0,
         "why": "Doğaya daha sık zaman ayırmaya karar verdi."
+      },
+      {
+        "q": "What does 'refreshed' suggest here?",
+        "a": [
+          "Feeling rested and full of energy again",
+          "Feeling ill",
+          "Feeling confused about the route"
+        ],
+        "c": 0,
+        "why": "Refreshed burada dinlenmiş ve yeniden enerji kazanmış hissetmek anlamında."
       }
     ],
     "prompt": "Doğada geçirdiğin güzel bir günü anlat."
@@ -11365,104 +11365,104 @@ window.A2_STORIES = [
     "focus": "First Conditional · weighing options",
     "questions": [
       {
-        "q": "What was one advantage of the new job?",
-        "a": [
-          "Better pay",
-          "Shorter working hours",
-          "Living near his family"
-        ],
-        "c": 0,
-        "why": "Yeni iş daha iyi maaş vaat ediyordu."
-      },
-      {
-        "q": "What worried Daniel?",
-        "a": [
-          "The office building",
-          "Living far from his family",
-          "The job title"
-        ],
-        "c": 1,
-        "why": "Ailesinden uzakta yaşamak konusunda düşündü."
-      },
-      {
-        "q": "Why did he accept the job?",
-        "a": [
-          "His friend asked him.",
-          "He had no other choice.",
-          "It matched his long-term goals."
-        ],
-        "c": 2,
-        "why": "Uzun vadeli hedeflerine uyuyordu."
-      },
-      {
-        "q": "Where was the new job?",
+        "q": "Where was the job Daniel was offered?",
         "a": [
           "In another city",
-          "In Daniel's town",
-          "Abroad"
+          "In his current office",
+          "In another country"
         ],
         "c": 0,
-        "why": "İş teklifi başka bir şehirdeydi."
+        "why": "Daniel'e başka bir şehirde iş teklif edilmişti."
       },
       {
-        "q": "What did the position promise?",
+        "q": "What were two possible benefits of the position?",
         "a": [
           "Better pay and new opportunities",
-          "Shorter holidays",
-          "Less responsibility"
+          "Shorter travel and more holidays",
+          "Free housing and fewer duties"
         ],
         "c": 0,
-        "why": "Pozisyon daha iyi maaş ve yeni fırsatlar sunuyordu."
+        "why": "Pozisyon daha iyi maaş ve yeni fırsatlar vaat ediyordu."
       },
       {
-        "q": "What was the main disadvantage?",
+        "q": "What was Daniel concerned about?",
         "a": [
           "Living far from his family",
-          "Working fewer hours",
-          "Having no new responsibilities"
+          "Learning to drive",
+          "Working at weekends"
         ],
         "c": 0,
-        "why": "Ailesinden uzakta yaşaması gerekecekti."
+        "why": "Ailesinden uzakta yaşamak onu düşündürüyordu."
       },
       {
-        "q": "How did Daniel compare the options?",
+        "q": "How did he compare the offer's positive and negative sides?",
         "a": [
-          "He made a list of advantages and disadvantages.",
-          "He asked his colleagues to vote.",
-          "He chose immediately."
+          "He made a list.",
+          "He asked a colleague to decide.",
+          "He accepted immediately."
         ],
         "c": 0,
-        "why": "Avantaj ve dezavantajların listesini yaptı."
+        "why": "Avantaj ve dezavantajların listesini hazırladı."
       },
       {
-        "q": "Who did he discuss the offer with?",
+        "q": "Who did Daniel discuss the offer with?",
         "a": [
           "His partner",
           "His manager",
-          "His brother"
+          "His neighbour"
         ],
         "c": 0,
-        "why": "İş teklifini partneriyle konuştu."
+        "why": "İş teklifini partneriyle görüştü."
       },
       {
-        "q": "What costs did they consider?",
+        "q": "Which practical issue did they consider?",
         "a": [
           "The cost of moving",
-          "The cost of a new car",
+          "The price of a new phone",
           "The cost of a holiday"
         ],
         "c": 0,
-        "why": "Taşınma maliyetini değerlendirdiler."
+        "why": "Taşınmanın maliyetini değerlendirdiler."
       },
       {
-        "q": "Why did Daniel finally accept?",
+        "q": "What possibility did they discuss for weekends?",
         "a": [
-          "The job matched his long-term goals.",
-          "The job was close to home.",
-          "His family made the decision for him."
+          "Visiting each other",
+          "Working extra hours",
+          "Moving again"
+        ],
+        "c": 0,
+        "why": "Hafta sonları birbirlerini ziyaret etme olasılığını konuştular."
+      },
+      {
+        "q": "Why did Daniel finally accept the job?",
+        "a": [
+          "It matched his long-term goals.",
+          "It was closer to his family.",
+          "He did not have to move."
         ],
         "c": 0,
         "why": "İş uzun vadeli hedeflerine uyduğu için kabul etti."
+      },
+      {
+        "q": "How did Daniel feel about the first months?",
+        "a": [
+          "He expected them to be challenging but felt ready.",
+          "He thought they would be very easy.",
+          "He was certain he would dislike them."
+        ],
+        "c": 0,
+        "why": "İlk ayların zorlayıcı olacağını biliyordu ama hazır hissediyordu."
+      },
+      {
+        "q": "What does 'advantages and disadvantages' mean?",
+        "a": [
+          "Positive and negative points",
+          "Rules and responsibilities",
+          "Salary and working hours only"
+        ],
+        "c": 0,
+        "why": "Advantages and disadvantages, olumlu ve olumsuz yönler demektir."
       }
     ],
     "prompt": "Önemli bir karar verirken seçenekleri nasıl değerlendirirsin?"
@@ -11487,44 +11487,14 @@ window.A2_STORIES = [
     "focus": "Past Perfect · hosting",
     "questions": [
       {
-        "q": "Why was the guest unexpected?",
-        "a": [
-          "He arrived earlier than expected.",
-          "He had the wrong address.",
-          "He was a stranger."
-        ],
-        "c": 0,
-        "why": "Beklenenden erken gelmişti."
-      },
-      {
-        "q": "What did the children prepare?",
-        "a": [
-          "Pasta",
-          "A salad",
-          "A cake"
-        ],
-        "c": 1,
-        "why": "Çocuklar salata hazırladı."
-      },
-      {
-        "q": "What did the guest share?",
-        "a": [
-          "Work documents",
-          "Photographs of a house",
-          "Stories from his journey"
-        ],
-        "c": 2,
-        "why": "Yolculuğundan hikâyeler anlattı."
-      },
-      {
         "q": "When did the doorbell ring?",
         "a": [
           "While the family was preparing dinner",
           "Early in the morning",
-          "After everyone had gone to bed"
+          "After dinner had finished"
         ],
         "c": 0,
-        "why": "Aile akşam yemeği hazırlarken kapı zili çaldı."
+        "why": "Kapı zili aile akşam yemeği hazırlarken çaldı."
       },
       {
         "q": "Who arrived unexpectedly?",
@@ -11544,24 +11514,34 @@ window.A2_STORIES = [
           "For one month"
         ],
         "c": 0,
-        "why": "Aile onu yıllardır görmemişti."
+        "why": "Aile dostlarını yıllardır görmemişlerdi."
       },
       {
-        "q": "Why did the children help prepare food?",
+        "q": "How did the family welcome him?",
         "a": [
-          "There was not enough food for another person.",
-          "The mother was away.",
-          "The guest asked them to cook."
+          "They invited him inside immediately.",
+          "They asked him to return later.",
+          "They did not open the door."
         ],
         "c": 0,
-        "why": "Bir kişi daha geldiği için yeterli yemek yoktu."
+        "why": "Aile onu hemen içeri davet etti."
+      },
+      {
+        "q": "Why was there a need to prepare more food?",
+        "a": [
+          "There was not enough for another person.",
+          "The dinner had been burnt.",
+          "The guest did not like pasta."
+        ],
+        "c": 0,
+        "why": "Bir kişi daha geldiği için hazırlanan yemek yeterli değildi."
       },
       {
         "q": "What did the children prepare?",
         "a": [
           "A quick salad",
-          "More pasta",
-          "A dessert"
+          "A birthday cake",
+          "A soup"
         ],
         "c": 0,
         "why": "Çocuklar hızlıca salata hazırladı."
@@ -11570,21 +11550,41 @@ window.A2_STORIES = [
         "q": "What did the mother cook?",
         "a": [
           "More pasta",
-          "A cake",
-          "A soup"
+          "A roast chicken",
+          "A dessert"
         ],
         "c": 0,
         "why": "Anne biraz daha makarna pişirdi."
       },
       {
+        "q": "What did the guest talk about?",
+        "a": [
+          "His journey",
+          "His new car",
+          "A sports match"
+        ],
+        "c": 0,
+        "why": "Misafir yolculuğundan hikâyeler anlattı."
+      },
+      {
         "q": "What did the simple dinner become?",
         "a": [
           "A joyful reunion",
-          "A formal business meeting",
-          "A difficult evening"
+          "A formal meeting",
+          "An uncomfortable evening"
         ],
         "c": 0,
         "why": "Sade akşam yemeği neşeli bir buluşmaya dönüştü."
+      },
+      {
+        "q": "What does 'earlier than expected' mean?",
+        "a": [
+          "Before the time people thought",
+          "Later than planned",
+          "At exactly the planned time"
+        ],
+        "c": 0,
+        "why": "Earlier than expected, beklenenden daha erken demektir."
       }
     ],
     "prompt": "Beklenmedik bir misafiri ağırladığın bir anı anlat."
