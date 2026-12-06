@@ -310,3 +310,15 @@ main{max-width:620px;width:100%;margin-left:auto;margin-right:auto}
 }
 
 .assessment-hub{margin:22px 0}.assessment-hub h2{font-size:18px;margin:0 0 6px}.assessment-hub>p{color:#aab5cc;font-size:13px;line-height:1.5}.assessment-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.assessment-actions button{min-height:48px;font-size:13px}.assessment-panel{margin-top:16px;border-top:1px solid #465574;padding-top:14px}.assessment-panel[hidden]{display:none}.assessment-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.assessment-heading h3{font-size:17px;margin:0 0 4px}.assessment-heading p{font-size:12px;color:#aab5cc;margin:0 0 12px}.assessment-close{padding:7px 10px;font-size:12px}.assessment-question{border:1px solid #465574;background:#1b2639;border-radius:13px;padding:12px;margin:10px 0}.assessment-question>p{line-height:1.5}.assessment-area{font-size:11px;color:#aab5cc;margin:0 0 7px}.assessment-reading{padding:10px;background:#202a40;border-radius:9px;font-size:13px;line-height:1.6;margin:8px 0}.assessment-option{display:block;width:100%;text-align:left;margin:6px 0;background:#202a40;border:1px solid #465574;border-radius:9px;padding:10px;color:#fff}.assessment-option.selected{border-color:#9aabff;background:#34466a}.assessment-feedback{font-size:12px;min-height:18px;color:#aab5cc}.assessment-feedback.correct{color:#7ce0b2}.assessment-feedback.incorrect{color:#ffc078}.assessment-result{margin-top:12px;line-height:1.5}.assessment-result h3{font-size:18px}.assessment-result p{font-size:13px;color:#d4deed}@media(max-width:420px){.assessment-actions{grid-template-columns:1fr}}
+
+
+/* Ortak Lingua ana sayfa bağlantısı — üç modülde aynı üst-orta konum. */
+.platform-home-wrap{display:flex;justify-content:center;align-items:center;margin:0 0 13px;padding:0;width:100%}
+.platform-home-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:42px;padding:6px 17px 6px 8px;border:1px solid rgba(160,184,235,.42);border-radius:999px;background:linear-gradient(135deg,rgba(63,83,128,.72),rgba(31,43,66,.92));color:#f5f7ff;text-decoration:none;box-shadow:0 7px 20px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.08);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.platform-home-link:hover{transform:translateY(-1px);border-color:#a9c2f5;box-shadow:0 9px 24px rgba(0,0,0,.3),0 0 0 3px rgba(143,180,255,.09)}
+.platform-home-link:focus-visible{outline:2px solid #b8ceff;outline-offset:3px}
+.platform-home-mark{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(145deg,#a9c2ff,#657fc1);color:#14213a;font-size:15px;font-weight:900;box-shadow:inset 0 1px 1px rgba(255,255,255,.45)}
+.platform-home-link>span:last-child{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.05}
+.platform-home-link strong{font-size:11px;letter-spacing:.14em;font-weight:850}
+.platform-home-link small{margin-top:3px;color:#c4d0e5;font-size:10px;font-weight:550;letter-spacing:.01em}
+@media(prefers-reduced-motion:reduce){.platform-home-link{transition:none}}
