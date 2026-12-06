@@ -1240,12 +1240,12 @@ window.A2_STORIES = [
     "prompt": "Hava planını değiştirdiğinde ne yaptığını üç cümleyle anlat."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "unit": "Community",
     "type": "Hikâye",
     "title": "The Light in Apartment Seven",
-    "text": "Every night, Daniel noticed a light in the empty apartment across the courtyard. The building manager said nobody had lived there for months. One evening, Daniel saw a shadow move behind the curtains and heard a soft knock from the other side of the wall. He felt nervous, but he went downstairs and called the manager. Together they opened the apartment door. Inside, they found an old woman sitting beside a lamp. She had returned to collect a box of letters and had become too tired to walk back down the stairs. Daniel made her tea while the manager called her daughter. The next week, the woman visited Daniel with a small cake. She explained that the letters were from her late husband. Since then, the light in apartment seven no longer seemed mysterious. It felt like a sign that someone remembered.",
-    "tr": "Daniel her gece avlunun karşısındaki boş dairede bir ışık fark ediyordu. Bina yöneticisi aylardır orada kimsenin yaşamadığını söylemişti. Bir akşam perdelerin arkasında bir gölge hareket ettiğini gördü ve duvarın öte yanından hafif bir ses duydu. Endişelendi ama aşağı inip yöneticiyi çağırdı. Birlikte dairenin kapısını açtılar. İçeride bir lambanın yanında oturan yaşlı bir kadın buldular. Bir kutu mektubu almaya geri dönmüş ama merdivenlerden inemeyecek kadar yorulmuştu. Yönetici kızını ararken Daniel ona çay yaptı. Ertesi hafta kadın küçük bir kekle Daniel'i ziyaret etti. Mektupların rahmetli eşinden geldiğini anlattı. O günden sonra yedinci dairedeki ışık artık gizemli görünmüyordu. Birinin hatırlandığının işareti gibiydi.",
+    "text": "Daniel saw a light in the empty flat across the yard every night. The building manager said, “No one lives there.” One evening, Daniel saw a person behind the curtain. He felt afraid, but he went to get the manager. They opened the door. An old woman was inside. She had come back to get her letters. She was tired and could not go downstairs. Daniel made her some tea. The manager called her daughter. The next week, the woman came to see Daniel with a small cake. The letters were from her husband. Daniel understood why she had come back.",
+    "tr": "Daniel her gece avlunun karşısındaki boş dairede bir ışık görüyordu. Bina yöneticisi, “Orada kimse yaşamıyor,” dedi. Bir akşam Daniel perdenin arkasında birini gördü. Korktu ama yöneticiyi çağırmaya gitti. Kapıyı açtılar. İçeride yaşlı bir kadın vardı. Mektuplarını almak için geri gelmişti. Yorgundu ve aşağı inemiyordu. Daniel ona çay yaptı. Yönetici kızını aradı. Ertesi hafta kadın küçük bir kekle Daniel'i görmeye geldi. Mektuplar kocasındandı. Daniel neden geri geldiğini anladı.",
     "words": [
       "noticed",
       "courtyard",
@@ -1256,11 +1256,9 @@ window.A2_STORIES = [
       "nervous",
       "collect a box of letters",
       "explained",
-      "late husband",
-      "no longer seemed",
-      "mysterious"
+      "late husband"
     ],
-    "focus": "Past Continuous · Simple Past · mystery",
+    "focus": "Simple Past · home and family",
     "questions": [
       {
         "q": "Who did Daniel find inside the empty apartment?",
@@ -1366,12 +1364,12 @@ window.A2_STORIES = [
     "prompt": "Bir komşunla ilgili ilk izleniminin zamanla değiştiği bir olayı anlat."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "unit": "Honesty",
     "type": "Hikâye",
     "title": "The Wallet on the Bench",
-    "text": "On her way home, Mei saw a brown wallet on a bench in the park. She opened it only to look for a name, and found a photograph of a little girl beside a school card. The address was on the back. Mei was tired after work, but she decided to take the wallet there. A man opened the door and looked frightened when he saw it. He explained that the photograph was of his daughter, who had been missing the wallet all afternoon. There was no money inside, only cards and the photograph, but the man thanked Mei as if she had returned something priceless. As she walked away, Mei thought about how easily an ordinary afternoon could become important to someone else.",
-    "tr": "Mei eve giderken parktaki bir bankta kahverengi bir cüzdan gördü. Yalnızca sahibinin adını bulmak için açtı ve okul kartının yanında küçük bir kızın fotoğrafını gördü. Adres arka taraftaydı. İşten sonra yorgundu ama cüzdanı oraya götürmeye karar verdi. Bir adam kapıyı açtı ve cüzdanı görünce korkmuş gibi oldu. Fotoğrafın kızına ait olduğunu ve kızının bütün öğleden sonra cüzdanı aradığını anlattı. İçinde para yoktu; yalnızca kartlar ve fotoğraf vardı. Yine de adam Mei'ye paha biçilmez bir şeyi geri getirmiş gibi teşekkür etti. Mei uzaklaşırken sıradan bir öğleden sonranın başka biri için ne kadar önemli hâle gelebileceğini düşündü.",
+    "text": "Mei was walking home through the park. She saw a brown wallet on a bench. She opened it and found a photo of a little girl. There was also a school card with an address. Mei was tired, but she took the wallet to the address. A man opened the door. He was happy to see the wallet. The photo was of his daughter. She had looked for the wallet all day. There was no money in it, only cards and the photo. The man thanked Mei. She felt happy because she had helped him.",
+    "tr": "Mei parkın içinden eve yürüyordu. Bir bankta kahverengi bir cüzdan gördü. Cüzdanı açtı ve küçük bir kızın fotoğrafını buldu. Üzerinde adres yazan bir okul kartı da vardı. Mei yorgundu ama cüzdanı adrese götürdü. Bir adam kapıyı açtı. Cüzdanı görünce mutlu oldu. Fotoğraf kızına aitti. Kızı bütün gün cüzdanı aramıştı. İçinde para yoktu; yalnızca kartlar ve fotoğraf vardı. Adam Mei'ye teşekkür etti. Ona yardım ettiği için Mei mutlu oldu.",
     "words": [
       "wallet",
       "photograph",
@@ -1382,10 +1380,9 @@ window.A2_STORIES = [
       "explained",
       "missing the wallet",
       "as if",
-      "priceless",
-      "ordinary afternoon"
+      "priceless"
     ],
-    "focus": "Simple Past · relative clauses · honesty",
+    "focus": "Simple Past · lost and found",
     "questions": [
       {
         "q": "Where did Mei find the wallet?",
@@ -1494,8 +1491,8 @@ window.A2_STORIES = [
     "unit": "Friendship",
     "type": "Hikâye",
     "title": "The Seat by the Window",
-    "text": "Every morning, Nora took the same bus to the library, and every morning an old man sat alone by the window. One rainy Tuesday, she noticed that he was holding a letter but never reading it. When the bus stopped, the letter slipped onto the floor. Nora picked it up and saw an address on the envelope. The man smiled sadly and explained that it was from his daughter, who lived far away. They began talking, and Nora learned that he had not seen her for three years. Before getting off, she suggested helping him make a video call. His face brightened at once.",
-    "tr": "Nora her sabah aynı otobüsle kütüphaneye giderdi ve her sabah yaşlı bir adam pencerenin yanında tek başına otururdu. Yağmurlu bir salı günü, adamın elinde bir mektup tuttuğunu ama onu hiç okumadığını fark etti. Otobüs durunca mektup yere düştü. Nora mektubu aldı ve zarfın üzerinde bir adres gördü. Adam üzgünce gülümsedi ve mektubun uzakta yaşayan kızından geldiğini anlattı. Sohbet etmeye başladılar; Nora adamın kızını üç yıldır görmediğini öğrendi. Otobüsten inmeden önce ona görüntülü arama yapmasına yardım etmeyi önerdi. Adamın yüzü hemen aydınlandı.",
+    "text": "Nora took the same bus every morning. An old man sat by the window each day. One rainy Tuesday, Nora saw a letter in his hand. The bus stopped, and the letter fell to the floor. Nora picked it up. The man said it was from his daughter. She lived far away. He had not seen her for three years. Nora talked with him. Then she said, “I can help you make a video call.” The old man smiled. He was happy to speak to his daughter again.",
+    "tr": "Nora her sabah aynı otobüse binerdi. Her gün yaşlı bir adam pencerenin yanında otururdu. Yağmurlu bir salı günü Nora adamın elinde bir mektup gördü. Otobüs durdu ve mektup yere düştü. Nora mektubu aldı. Adam mektubun kızından geldiğini söyledi. Kızı uzakta yaşıyordu. Onu üç yıldır görmemişti. Nora onunla konuştu. Sonra, “Görüntülü arama yapmana yardım edebilirim,” dedi. Yaşlı adam gülümsedi. Kızıyla yeniden konuşacağı için mutluydu.",
     "words": [
       "noticed",
       "holding a letter",
@@ -1506,10 +1503,9 @@ window.A2_STORIES = [
       "explained",
       "far away",
       "suggested helping",
-      "video call",
-      "brightened"
+      "video call"
     ],
-    "focus": "Simple Past · Past Continuous · yardım teklif etme",
+    "focus": "Simple Past · offering help",
     "questions": [
       {
         "q": "Where did Nora go every morning?",
@@ -1613,14 +1609,14 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bir yabancıya yardım ettiğin veya yardım teklif ettiğin bir anı İngilizce anlat.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Family",
     "type": "Hikâye",
     "title": "A Recipe from Grandmother",
-    "text": "When Ella moved into her first flat, she was excited about living alone, but she soon discovered that cooking was harder than she had expected. One evening, she tried to make the vegetable soup her grandmother used to prepare. She followed the recipe carefully, yet the soup tasted completely different. Feeling disappointed, she called her grandmother. Instead of giving her a new recipe, the old woman asked Ella to describe every step. After a few questions, she laughed and explained that Ella had forgotten the garlic and added too much water. The next evening, Ella tried again. This time, the kitchen smelled like home.",
-    "tr": "Ella ilk dairesine taşındığında tek başına yaşayacağı için heyecanlıydı; ancak yemek yapmanın beklediğinden daha zor olduğunu kısa sürede anladı. Bir akşam büyükannesinin eskiden yaptığı sebze çorbasını hazırlamaya çalıştı. Tarifi dikkatle uyguladı ama çorbanın tadı tamamen farklıydı. Hayal kırıklığına uğrayınca büyükannesini aradı. Yaşlı kadın yeni bir tarif vermek yerine Ella'dan her adımı anlatmasını istedi. Birkaç sorudan sonra gülerek Ella'nın sarımsağı unuttuğunu ve fazla su eklediğini açıkladı. Ertesi akşam Ella yeniden denedi. Bu kez mutfak ev gibi kokuyordu.",
+    "text": "Ella moved into her first flat. She was happy, but cooking was new for her. One evening, she made her grandmother’s vegetable soup. She read the recipe, but the soup did not taste right. Ella called her grandmother. “Tell me what you did,” her grandmother said. Ella told her each step. Then her grandmother laughed. Ella forgot the garlic and put in too much water. The next evening, Ella made the soup again. This time, it tasted like home.",
+    "tr": "Ella ilk dairesine taşındı. Mutluydu ama yemek yapmak onun için yeniydi. Bir akşam büyükannesinin sebze çorbasını yaptı. Tarifi okudu ama çorbanın tadı doğru değildi. Büyükannesini aradı. Büyükannesi, “Ne yaptığını bana anlat,” dedi. Ella her adımı anlattı. Sonra büyükannesi güldü. Ella sarımsağı unutmuş ve çok fazla su koymuştu. Ertesi akşam çorbayı yeniden yaptı. Bu kez tadı evdeki gibiydi.",
     "words": [
       "living alone",
       "discovered",
@@ -1631,13 +1627,9 @@ window.A2_STORIES = [
       "carefully",
       "completely",
       "disappointed",
-      "describe every step",
-      "explained",
-      "forgotten the garlic",
-      "added too much water",
-      "smelled like home"
+      "describe every step"
     ],
-    "focus": "Simple Past · used to · sıra bildirme",
+    "focus": "Simple Past · food and instructions",
     "questions": [
       {
         "q": "Why was Ella excited at first?",
@@ -1741,14 +1733,14 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Ailenden öğrendiğin bir yemek, alışkanlık veya beceriyi anlat.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Small decisions",
     "type": "Hikâye",
     "title": "The Umbrella on the Train",
-    "text": "Daniel was already late when he ran onto the train, so he chose the first empty seat he saw. A few minutes later, a woman sat opposite him and placed a blue umbrella beside the door. At the next station, she hurried out without it. Daniel picked it up, but the train had begun to move. He could have left it with the station staff, yet he noticed a name written on the handle. It was the name of a school near his office. During his lunch break, he took the umbrella there. A teacher recognised it immediately and thanked him. Daniel returned to work feeling that a small choice had made someone's day easier.",
-    "tr": "Daniel trene koşarak bindiğinde zaten geç kalmıştı, bu yüzden gördüğü ilk boş koltuğa oturdu. Birkaç dakika sonra karşısına bir kadın oturdu ve kapının yanına mavi bir şemsiye bıraktı. Bir sonraki istasyonda kadın aceleyle indi ve şemsiyesini unuttu. Daniel şemsiyeyi aldı ama tren hareket etmeye başlamıştı. Şemsiyeyi istasyon görevlilerine bırakabilirdi; ancak sapında yazılı bir isim fark etti. Bu, ofisinin yakınındaki bir okulun adıydı. Öğle arasında şemsiyeyi okula götürdü. Bir öğretmen onu hemen tanıdı ve teşekkür etti. Daniel, küçük bir seçimin birinin gününü kolaylaştırdığını düşünerek işine döndü.",
+    "text": "Daniel was late, so he ran to catch the train. He sat in an empty seat. A woman sat near him and put a blue umbrella by the door. At the next station, she got off and left the umbrella. Daniel picked it up. He saw a name on the handle. It was the name of a school near his office. At lunch time, he took the umbrella to the school. A teacher knew the umbrella and thanked him. Daniel was glad. He had found the owner.",
+    "tr": "Daniel geç kalmıştı, bu yüzden trene yetişmek için koştu. Boş bir koltuğa oturdu. Bir kadın yanına oturdu ve mavi şemsiyesini kapının yanına koydu. Bir sonraki istasyonda indi ve şemsiyesini unuttu. Daniel şemsiyeyi aldı. Sapında bir isim gördü. Bu, ofisinin yakınındaki bir okulun adıydı. Öğle yemeği saatinde şemsiyeyi okula götürdü. Bir öğretmen şemsiyeyi tanıdı ve ona teşekkür etti. Daniel sevindi. Şemsiyenin sahibini bulmuştu.",
     "words": [
       "ran onto the train",
       "opposite",
@@ -1759,10 +1751,9 @@ window.A2_STORIES = [
       "lunch break",
       "recognised it",
       "immediately",
-      "returned to work",
-      "made someone's day easier"
+      "returned to work"
     ],
-    "focus": "Past modals · could have · Simple Past",
+    "focus": "Simple Past · lost property",
     "questions": [
       {
         "q": "Why did Daniel choose the first empty seat?",
@@ -1866,14 +1857,14 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bulduğun bir eşyayı sahibine ulaştırmak için neler yapacağını anlat.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Travel",
     "type": "Hikâye",
     "title": "A Room with a View",
-    "text": "For years, Maya had dreamed of seeing the sea from her bedroom window. When she finally booked a small hotel on the coast, she asked for a room with a view. The receptionist promised to do her best, but the hotel was almost full. When Maya opened the door to her room, she saw a brick wall just a few metres away. She felt disappointed and went downstairs. The receptionist listened carefully, then checked the booking again. A mistake had been made: Maya's room had been changed that morning. After a short wait, he found another room on the top floor. The sea was wide and silver in the evening light.",
-    "tr": "Maya yıllardır yatak odasının penceresinden denizi görmeyi hayal ediyordu. Sonunda sahilde küçük bir otel ayırttığında manzaralı bir oda istedi. Resepsiyon görevlisi elinden geleni yapacağını söyledi ama otel neredeyse doluydu. Maya odasının kapısını açınca birkaç metre ötesinde bir tuğla duvar gördü. Hayal kırıklığına uğrayıp aşağı indi. Resepsiyon görevlisi onu dikkatle dinledi ve rezervasyonu yeniden kontrol etti. Bir hata yapılmıştı: Maya'nın odası o sabah değiştirilmişti. Kısa bir bekleyişin ardından üst katta başka bir oda buldu. Akşam ışığında deniz geniş ve gümüş rengindeydi.",
+    "text": "Maya wanted to see the sea from her hotel room. She booked a small hotel by the sea and asked for a room with a view. The hotel was very busy. When Maya opened her room door, she saw a wall outside the window. She was not happy. She went to the desk and spoke to the receptionist. He checked her booking and saw a mistake. He found another room for her on the top floor. Maya opened the window. She could see the sea. It was beautiful.",
+    "tr": "Maya otel odasından denizi görmek istiyordu. Deniz kenarında küçük bir otel ayırttı ve manzaralı bir oda istedi. Otel çok yoğundu. Maya oda kapısını açınca pencerenin dışında bir duvar gördü. Mutlu olmadı. Resepsiyona gidip görevliyle konuştu. Görevli rezervasyonunu kontrol etti ve bir hata olduğunu gördü. Üst katta onun için başka bir oda buldu. Maya pencereyi açtı. Denizi görebiliyordu. Çok güzeldi.",
     "words": [
       "dreamed of",
       "on the coast",
@@ -1884,14 +1875,9 @@ window.A2_STORIES = [
       "brick wall",
       "disappointed",
       "carefully",
-      "checked the booking again",
-      "booking",
-      "mistake",
-      "short wait",
-      "top floor",
-      "wide"
+      "checked the booking again"
     ],
-    "focus": "Past Perfect'e giriş · otel ve seyahat dili",
+    "focus": "Simple Past · hotel requests",
     "questions": [
       {
         "q": "What kind of room did Maya want?",
@@ -1995,14 +1981,14 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bir otelde yaşadığın güzel veya sorunlu bir deneyimi anlat.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Courage",
     "type": "Hikâye",
     "title": "The First Question",
-    "text": "Leo had studied English for two years, but he still became nervous whenever he had to speak. During a visit to a bookshop in London, he found a book he wanted to buy, although he could not see the price. He walked towards the assistant, prepared a sentence in his head and then forgot every word. The assistant smiled and waited. Leo took a breath and asked, slowly, 'Excuse me, how much is this book?' The answer was simple, and the conversation lasted less than a minute. Yet Leo left the shop with more than a book: he had discovered that speaking did not need to be perfect to be useful.",
-    "tr": "Leo iki yıldır İngilizce çalışıyordu ama konuşması gerektiğinde hâlâ heyecanlanıyordu. Londra'daki bir kitapçıya yaptığı ziyarette almak istediği bir kitap buldu, ancak fiyatını göremedi. Görevliye doğru yürüdü, zihninde bir cümle hazırladı ama sonra bütün kelimeleri unuttu. Görevli gülümsedi ve bekledi. Leo derin bir nefes alıp yavaşça, 'Affedersiniz, bu kitap ne kadar?' diye sordu. Cevap basitti ve konuşma bir dakikadan kısa sürdü. Yine de Leo dükkândan bir kitaptan fazlasıyla ayrıldı: konuşmanın işe yaraması için kusursuz olması gerekmediğini anlamıştı.",
+    "text": "Leo studied English for two years. He was still shy when he spoke. One day in London, he went to a bookshop. He found a book he wanted, but there was no price on it. He went to the shop assistant. He felt nervous and forgot his words. The assistant smiled. Leo took a breath and asked, “How much is this book, please?” The assistant told him the price. The talk was very short. Leo left the shop with the book and a big smile. He knew he could speak English.",
+    "tr": "Leo iki yıl İngilizce çalıştı. Konuşurken hâlâ utangaçtı. Bir gün Londra'da bir kitapçıya gitti. İstediği bir kitabı buldu ama üzerinde fiyat yoktu. Mağaza görevlisinin yanına gitti. Heyecanlandı ve söyleyeceği kelimeleri unuttu. Görevli gülümsedi. Leo derin bir nefes aldı ve “Bu kitap ne kadar, lütfen?” diye sordu. Görevli ona fiyatı söyledi. Konuşma çok kısa sürdü. Leo kitapla ve büyük bir gülümsemeyle dükkândan çıktı. İngilizce konuşabildiğini biliyordu.",
     "words": [
       "became nervous",
       "whenever",
@@ -2015,7 +2001,7 @@ window.A2_STORIES = [
       "speaking did not need to be perfect",
       "useful"
     ],
-    "focus": "Simple Past · dolaylı anlatım · rica",
+    "focus": "Simple Past · asking about prices",
     "questions": [
       {
         "q": "How long had Leo studied English?",
@@ -2119,14 +2105,14 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "İngilizce konuşurken çekindiğin bir durumu ve bunu nasıl aşabileceğini yaz.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Community",
     "type": "Hikâye",
     "title": "The Garden Behind the Wall",
-    "text": "At the end of Green Street stood an empty piece of land behind a high wall. People walked past it every day, but nobody knew who owned it. One spring, a retired teacher called Mrs Green asked the neighbours whether they would help her clean it. At first, only two people came. They removed old boxes, broken chairs and weeds, while children carried small stones into a pile. By the following weekend, more neighbours had joined them. Someone brought seeds, another person found wooden benches, and a local shop gave them tools. By summer, the forgotten space had become a shared garden where people met after work.",
-    "tr": "Green Street'in sonunda yüksek bir duvarın arkasında boş bir arsa vardı. İnsanlar her gün önünden geçiyor ama kime ait olduğunu bilmiyordu. İlkbaharda emekli öğretmen Mrs Green komşularına arsayı temizlemesine yardım edip etmeyeceklerini sordu. Başlangıçta yalnızca iki kişi geldi. Çocuklar küçük taşları bir yığın hâlinde toplarken yetişkinler eski kutuları, kırık sandalyeleri ve yabani otları kaldırdı. Sonraki hafta sonuna kadar daha fazla komşu onlara katıldı. Biri tohum getirdi, bir başkası ahşap banklar buldu ve yerel bir dükkân onlara alet verdi. Yaz geldiğinde unutulmuş alan, insanların işten sonra buluştuğu ortak bir bahçeye dönüşmüştü.",
+    "text": "There was an empty place behind a wall on Green Street. People walked past it every day. One spring, Mrs Green asked her neighbours to help clean it. She was a retired teacher. At first, only two people came. They took away old boxes and broken chairs. Children picked up stones. The next week, more people came. One person brought seeds. Another brought benches. A shop gave them tools. In summer, the empty place was a garden. People met there after work.",
+    "tr": "Green Street'te bir duvarın arkasında boş bir alan vardı. İnsanlar her gün oradan geçiyordu. Bir ilkbahar günü Mrs Green komşularından alanı temizlemeye yardım etmelerini istedi. Emekli bir öğretmendi. İlk başta yalnızca iki kişi geldi. Eski kutuları ve kırık sandalyeleri kaldırdılar. Çocuklar taşları topladı. Ertesi hafta daha fazla insan geldi. Biri tohum getirdi. Başka biri bank getirdi. Bir dükkân onlara alet verdi. Yazın boş alan bir bahçeye dönüştü. İnsanlar işten sonra orada buluştu.",
     "words": [
       "piece of land",
       "owned",
@@ -2137,10 +2123,9 @@ window.A2_STORIES = [
       "pile",
       "seeds",
       "wooden benches",
-      "forgotten",
-      "shared garden"
+      "forgotten"
     ],
-    "focus": "Past Simple · Past Perfect · topluluk ve iş birliği",
+    "focus": "Simple Past · neighbours and community",
     "questions": [
       {
         "q": "Who suggested cleaning the land?",
@@ -2244,14 +2229,14 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Mahallende insanların birlikte yapabileceği faydalı bir işi anlat.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Mistakes",
     "type": "Hikâye",
     "title": "The Wrong Birthday Cake",
-    "text": "Oliver wanted to surprise his sister with her favourite chocolate cake, so he ordered one from a bakery near his office. He was busy that week and did not check the message carefully. On Saturday, he collected the cake and carried it home with great care. When his sister opened the box, everyone became quiet: the cake said 'Happy Birthday, Olivia'. His sister's name was Sophie. Oliver looked embarrassed, but Sophie began to laugh. The baker had copied the name from an old order. Oliver called the shop, and they offered a new cake for the evening. In the end, the family ate both cakes and laughed about the mistake for weeks.",
-    "tr": "Oliver kız kardeşine en sevdiği çikolatalı pastayla sürpriz yapmak istedi ve ofisinin yakınındaki bir pastaneden pasta sipariş etti. O hafta çok yoğundu ve mesajı dikkatlice kontrol etmedi. Cumartesi günü pastayı aldı ve büyük bir özenle eve taşıdı. Kız kardeşi kutuyu açınca herkes sustu: pastanın üzerinde 'İyi ki doğdun, Olivia' yazıyordu. Oysa kız kardeşinin adı Sophie'ydi. Oliver utandı ama Sophie gülmeye başladı. Pastacı eski bir siparişteki ismi kopyalamıştı. Oliver dükkânı aradı ve akşam için yeni bir pasta teklif ettiler. Sonunda aile iki pastayı da yedi ve bu hataya haftalarca güldü.",
+    "text": "Oliver wanted to buy a chocolate cake for his sister. He ordered one at a shop near his office. He was busy and did not check the message. On Saturday, he took the cake home. His sister opened the box. The cake said, “Happy Birthday, Olivia.” But his sister’s name was Sophie. Oliver felt bad. Sophie started to laugh. The shop had used the wrong name. Oliver called the shop. They made a new cake for the evening. The family ate both cakes and laughed together.",
+    "tr": "Oliver kız kardeşi için çikolatalı pasta almak istedi. Ofisinin yakınındaki bir dükkândan pasta sipariş etti. Yoğundu ve mesajı kontrol etmedi. Cumartesi günü pastayı eve götürdü. Kız kardeşi kutuyu açtı. Pastanın üzerinde “İyi ki doğdun, Olivia” yazıyordu. Ama kız kardeşinin adı Sophie'ydi. Oliver kötü hissetti. Sophie gülmeye başladı. Dükkân yanlış ismi kullanmıştı. Oliver dükkânı aradı. Akşam için yeni bir pasta yaptılar. Aile iki pastayı da yedi ve birlikte güldü.",
     "words": [
       "surprise",
       "ordered",
@@ -2262,10 +2247,9 @@ window.A2_STORIES = [
       "looked embarrassed",
       "copied the name",
       "offered a new cake",
-      "in the end",
-      "mistake"
+      "in the end"
     ],
-    "focus": "Simple Past · because / so · hata anlatma",
+    "focus": "Simple Past · mistakes and solutions",
     "questions": [
       {
         "q": "Why did Oliver order a cake?",
@@ -2369,14 +2353,14 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Yanlışlıkla yaptığın bir hatayı ve sonrasında neler olduğunu anlat.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Nature",
     "type": "Hikâye",
     "title": "A Walk in the Fog",
-    "text": "On Sunday morning, Ben and his daughter Ruby set out for a walk in the hills. The weather was clear when they left the village, but a thick fog appeared as they reached the forest. Ruby wanted to continue because she could hear a stream nearby. Ben checked the path on his phone and realised that they had taken the wrong turn. Rather than guessing, he asked Ruby to wait beside a large tree while he looked for the marked trail. A few minutes later, he found it and called her over. They returned to the village safely, deciding that the stream could wait for another day.",
-    "tr": "Pazar sabahı Ben ve kızı Ruby tepelerde yürüyüşe çıktı. Köyden ayrıldıklarında hava açıktı ama ormana vardıklarında yoğun bir sis çöktü. Ruby yakında bir dere sesi duyduğu için devam etmek istedi. Ben telefonundan patikayı kontrol etti ve yanlış yola saptıklarını fark etti. Tahmin yürütmek yerine Ruby'den büyük bir ağacın yanında beklemesini istedi; kendisi işaretli yolu aradı. Birkaç dakika sonra yolu buldu ve Ruby'yi yanına çağırdı. Güvenli şekilde köye döndüler ve derenin başka bir gün bekleyebileceğine karar verdiler.",
+    "text": "Ben and his daughter Ruby went for a walk in the hills on Sunday. The weather was good when they left the village. Then they came to a forest, and it became foggy. Ruby wanted to keep walking. Ben looked at the map on his phone. They were on the wrong path. He asked Ruby to wait by a big tree. He looked for the right path and found it a few minutes later. They walked back to the village. They were safe. They decided to come back another day.",
+    "tr": "Ben ve kızı Ruby pazar günü tepelerde yürüyüşe çıktı. Köyden ayrıldıklarında hava güzeldi. Sonra bir ormana geldiler ve hava sisli oldu. Ruby yürümeye devam etmek istedi. Ben telefonundaki haritaya baktı. Yanlış yoldaydılar. Ruby'den büyük bir ağacın yanında beklemesini istedi. Doğru yolu aradı ve birkaç dakika sonra buldu. Köye geri yürüdüler. Güvendeydiler. Başka bir gün yeniden gelmeye karar verdiler.",
     "words": [
       "set out",
       "thick fog",
@@ -2387,12 +2371,9 @@ window.A2_STORIES = [
       "wrong turn",
       "rather than",
       "guessing",
-      "marked trail",
-      "called her over",
-      "returned to the village",
-      "safely"
+      "marked trail"
     ],
-    "focus": "Past Continuous · Simple Past · güvenli karar verme",
+    "focus": "Simple Past · directions and safety",
     "questions": [
       {
         "q": "Who went for a walk together?",
@@ -2496,7 +2477,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bir gezi sırasında planını değiştirmek zorunda kaldığın bir durumu anlat.",
-    "level": "A2"
+    "level": "A1"
   },
   {
     "unit": "Kindness",
