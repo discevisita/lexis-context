@@ -6637,14 +6637,14 @@ window.A2_STORIES = [
         "why": "Tuvaletler danışma masasının yanında."
       },
       {
-        "q": "Which entrance should the tourist use?",
+        "q": "What should the tourist do before entering the shopping centre?",
         "a": [
-          "The main entrance",
-          "The side entrance",
-          "The car park entrance"
+          "Cross the road",
+          "Take a bus",
+          "Walk past the library"
         ],
         "c": 0,
-        "why": "Alışveriş merkezine ana girişten girmesi söyleniyor."
+        "why": "Yerel kişi, alışveriş merkezine gitmeden önce karşıya geçmesini söylüyor."
       },
       {
         "q": "Is the toilet free to use?",
