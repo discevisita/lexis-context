@@ -10391,102 +10391,102 @@ window.A2_STORIES = [
       {
         "q": "How did Isabel travel north?",
         "a": [
-          "By car",
           "By train",
-          "By plane"
+          "By plane",
+          "By car"
         ],
-        "c": 1,
-        "why": "Kuzeye trenle gitti."
+        "c": 0,
+        "why": "Isabel tatilinde kuzeye trenle yolculuk etti."
       },
       {
-        "q": "What did she join in Edinburgh?",
+        "q": "What did she see through the train window?",
+        "a": [
+          "Green hills, quiet villages and distant mountains",
+          "Busy motorways and factories",
+          "Only the coastline"
+        ],
+        "c": 0,
+        "why": "Pencereden yeşil tepeleri, sakin köyleri ve uzaktaki dağları izledi."
+      },
+      {
+        "q": "What activity did she join in Edinburgh?",
         "a": [
           "A walking tour",
           "A cooking class",
           "A boat trip"
         ],
         "c": 0,
-        "why": "Bir yürüyüş turuna katıldı."
-      },
-      {
-        "q": "What did she try in the coastal town?",
-        "a": [
-          "A local dessert",
-          "A cheese dish",
-          "A seafood dish"
-        ],
-        "c": 2,
-        "why": "Yerel bir deniz ürünü yemeği denedi."
-      },
-      {
-        "q": "How did Isabel travel to Scotland?",
-        "a": [
-          "By train",
-          "By plane",
-          "By car"
-        ],
-        "c": 0,
-        "why": "İskoçya'nın kuzeyine trenle gitti."
-      },
-      {
-        "q": "What did she watch from the train window?",
-        "a": [
-          "Hills, villages and mountains",
-          "Only large cities",
-          "The sea and airports"
-        ],
-        "c": 0,
-        "why": "Pencereden tepeleri, köyleri ve uzak dağları izledi."
-      },
-      {
-        "q": "What did she join in Edinburgh?",
-        "a": [
-          "A walking tour",
-          "A boat trip",
-          "A cooking class"
-        ],
-        "c": 0,
-        "why": "Edinburgh'da yürüyüş turuna katıldı."
+        "why": "Edinburgh'da bir yürüyüş turuna katıldı."
       },
       {
         "q": "What did she learn about during the tour?",
         "a": [
           "The city's history",
           "Local farming",
-          "Modern music"
+          "Scottish music"
         ],
         "c": 0,
-        "why": "Şehrin tarihi hakkında bilgi edindi."
+        "why": "Yürüyüş turunda şehrin tarihi hakkında bilgi edindi."
       },
       {
-        "q": "Where did she travel the following day?",
+        "q": "Where did she go the following day?",
         "a": [
           "To a small coastal town",
-          "To another capital city",
-          "Back home"
+          "To another large city",
+          "Back to the railway station"
         ],
         "c": 0,
-        "why": "Ertesi gün küçük bir sahil kasabasına gitti."
+        "why": "Ertesi gün küçük bir sahil kasabasına otobüsle gitti."
       },
       {
-        "q": "What food did she try there?",
+        "q": "What kind of food did she try there?",
         "a": [
           "A local seafood dish",
           "A traditional cake",
-          "A vegetarian pizza"
+          "A vegetable soup"
         ],
         "c": 0,
-        "why": "Yerel bir deniz ürünü yemeği denedi."
+        "why": "Sahil kasabasında yerel bir deniz ürünü yemeği denedi."
       },
       {
-        "q": "What did Isabel promise herself?",
+        "q": "What happened to the weather during her holiday?",
         "a": [
-          "To return",
-          "To move there",
-          "To learn to drive"
+          "It changed several times.",
+          "It stayed sunny all week.",
+          "It snowed every day."
         ],
         "c": 0,
-        "why": "İskoçya'ya yeniden dönmeye söz verdi."
+        "why": "Hava birkaç kez değişti."
+      },
+      {
+        "q": "How did Isabel feel about the trip?",
+        "a": [
+          "She enjoyed every moment.",
+          "She regretted travelling.",
+          "She found it boring."
+        ],
+        "c": 0,
+        "why": "Hava değişse de yolculuğun her anından keyif aldı."
+      },
+      {
+        "q": "What did she promise herself?",
+        "a": [
+          "To return to Scotland",
+          "To move to Edinburgh",
+          "To travel only by car"
+        ],
+        "c": 0,
+        "why": "Kendine İskoçya'ya yeniden dönme sözü verdi."
+      },
+      {
+        "q": "What does 'coastal town' mean?",
+        "a": [
+          "A town by the sea",
+          "A town in the mountains",
+          "A town near an airport"
+        ],
+        "c": 0,
+        "why": "Coastal town, deniz kıyısındaki kasaba demektir."
       }
     ],
     "prompt": "Bir ülkede yapmak istediğin yolculuğu planla ve anlat."
@@ -10511,104 +10511,104 @@ window.A2_STORIES = [
     "focus": "Past Perfect · travel problems",
     "questions": [
       {
-        "q": "Why was the flight delayed?",
+        "q": "What caused the flight delay?",
         "a": [
           "Bad weather",
           "A technical problem",
-          "A missing passenger"
-        ],
-        "c": 0,
-        "why": "Uçuş kötü hava nedeniyle ertelendi."
-      },
-      {
-        "q": "Who had Maya already contacted?",
-        "a": [
-          "The hotel manager",
-          "The person waiting for her",
-          "The airline pilot"
-        ],
-        "c": 1,
-        "why": "Varış noktasında kendisini bekleyen kişiye mesaj gönderdi."
-      },
-      {
-        "q": "What did the airline offer?",
-        "a": [
-          "A free hotel room",
-          "A taxi",
-          "Meal vouchers"
-        ],
-        "c": 2,
-        "why": "Yemek kuponları verdi."
-      },
-      {
-        "q": "Why was the flight delayed?",
-        "a": [
-          "Bad weather",
-          "A technical problem",
-          "A missing passport"
+          "A late crew member"
         ],
         "c": 0,
         "why": "Havayolu uçuşun kötü hava nedeniyle geciktiğini duyurdu."
       },
       {
-        "q": "How did some travellers react?",
+        "q": "How did some passengers react?",
         "a": [
           "They became impatient.",
-          "They started dancing.",
-          "They left the airport."
+          "They started celebrating.",
+          "They left the airport immediately."
         ],
         "c": 0,
-        "why": "Bazı yolcular sabırsızlandı."
+        "why": "Bazı yolcular gecikme nedeniyle sabırsızlandı."
       },
       {
         "q": "What did Maya check?",
         "a": [
           "The information screen",
           "The restaurant menu",
-          "Her hotel bill"
+          "Her hotel reservation"
         ],
         "c": 0,
         "why": "Maya bilgi ekranını kontrol etti."
       },
       {
-        "q": "Who had she already messaged?",
+        "q": "Who had Maya already sent a message to?",
         "a": [
           "The person waiting at her destination",
-          "The airline pilot",
-          "Her travel agent"
+          "The airline manager",
+          "Her taxi driver"
         ],
         "c": 0,
-        "why": "Varış noktasında kendisini bekleyen kişiye mesaj göndermişti."
+        "why": "Varış noktasında kendisini bekleyen kişiye önceden mesaj göndermişti."
       },
       {
-        "q": "What did the airline offer?",
+        "q": "What did the airline offer passengers?",
         "a": [
           "Meal vouchers",
-          "Free suitcases",
+          "Free hotel upgrades",
           "A city tour"
         ],
         "c": 0,
-        "why": "Havayolu yemek kuponları sundu."
+        "why": "Havayolu yolculara yemek kuponları sundu."
       },
       {
         "q": "What did Maya buy with the voucher?",
         "a": [
           "A sandwich",
-          "A book",
-          "A taxi ticket"
+          "A suitcase",
+          "A train ticket"
         ],
         "c": 0,
-        "why": "Bir sandviç aldı."
+        "why": "Yemek kuponuyla bir sandviç aldı."
       },
       {
-        "q": "How did Maya use the waiting time?",
+        "q": "Where did Maya sit?",
         "a": [
-          "She read and stayed calm.",
-          "She argued with staff.",
-          "She went outside in the rain."
+          "In a quiet place",
+          "Beside the information desk",
+          "Outside the terminal"
         ],
         "c": 0,
-        "why": "Sakin kaldı ve bekleme süresini kitap okuyarak değerlendirdi."
+        "why": "Yemek aldıktan sonra sessiz bir yer bulup oturdu."
+      },
+      {
+        "q": "How did Maya deal with the delay?",
+        "a": [
+          "She stayed calm and read.",
+          "She argued with the staff.",
+          "She cancelled her journey."
+        ],
+        "c": 0,
+        "why": "Gecikmeye rağmen sakin kaldı ve kitap okudu."
+      },
+      {
+        "q": "What does 'destination' mean?",
+        "a": [
+          "The place someone is travelling to",
+          "The airport departure time",
+          "The airline company"
+        ],
+        "c": 0,
+        "why": "Destination, yolculuk edilen varış yeri demektir."
+      },
+      {
+        "q": "Why had Maya contacted someone before the delay became a problem?",
+        "a": [
+          "Someone was waiting for her at the destination.",
+          "She needed to change her ticket.",
+          "She wanted to cancel her meal."
+        ],
+        "c": 0,
+        "why": "Varış noktasında kendisini bekleyen kişiye gecikme hakkında haber vermişti."
       }
     ],
     "prompt": "Uçuşun gecikirse havayolu görevlisine hangi soruları sorarsın?"
@@ -10633,104 +10633,104 @@ window.A2_STORIES = [
     "focus": "Past Simple · describing events",
     "questions": [
       {
-        "q": "What day did Oliver expect to have?",
+        "q": "What did Oliver expect his birthday to be like?",
         "a": [
           "An ordinary Tuesday",
-          "A holiday",
-          "A family trip"
+          "A large surprise party",
+          "A day away from home"
         ],
         "c": 0,
-        "why": "Sıradan bir salı bekliyordu."
+        "why": "Oliver doğum gününün sıradan bir salı olacağını düşünüyordu."
       },
       {
-        "q": "Who organised the surprise?",
+        "q": "Who arranged the surprise?",
         "a": [
-          "His parents",
           "His sister",
-          "His friends"
+          "His parents",
+          "His work colleagues"
         ],
-        "c": 1,
-        "why": "Sürprizi kız kardeşi düzenledi."
+        "c": 0,
+        "why": "Sürprizi kız kardeşi gizlice organize etti."
+      },
+      {
+        "q": "Where did the surprise take place?",
+        "a": [
+          "At the family home",
+          "At a restaurant",
+          "At Oliver's office"
+        ],
+        "c": 0,
+        "why": "Eski arkadaşları aile evine davet edilmişti."
+      },
+      {
+        "q": "What happened when Oliver opened the door?",
+        "a": [
+          "Everyone shouted his name.",
+          "Everyone left the house.",
+          "His sister gave him a letter."
+        ],
+        "c": 0,
+        "why": "Oliver kapıyı açınca herkes adını bağırdı."
+      },
+      {
+        "q": "What had the guests prepared to eat?",
+        "a": [
+          "His favourite meal",
+          "A birthday cake only",
+          "A takeaway dinner"
+        ],
+        "c": 0,
+        "why": "Misafirler Oliver'ın en sevdiği yemeği hazırlamıştı."
       },
       {
         "q": "What was in the photo album?",
         "a": [
-          "Holiday tickets",
-          "New photographs",
-          "Pictures from his childhood"
-        ],
-        "c": 2,
-        "why": "Çocukluk fotoğrafları vardı."
-      },
-      {
-        "q": "What did Oliver expect on his birthday?",
-        "a": [
-          "An ordinary Tuesday",
-          "A surprise party",
-          "A trip abroad"
-        ],
-        "c": 0,
-        "why": "Oliver sıradan bir salı günü geçireceğini düşünüyordu."
-      },
-      {
-        "q": "Who secretly invited his old friends?",
-        "a": [
-          "His sister",
-          "His mother",
-          "His colleague"
-        ],
-        "c": 0,
-        "why": "Eski arkadaşlarını gizlice davet eden kız kardeşiydi."
-      },
-      {
-        "q": "Where was the surprise organised?",
-        "a": [
-          "At the family home",
-          "At a restaurant",
-          "At the office"
-        ],
-        "c": 0,
-        "why": "Sürpriz aile evinde hazırlandı."
-      },
-      {
-        "q": "What did everyone do when Oliver opened the door?",
-        "a": [
-          "Shouted his name",
-          "Turned off the lights",
-          "Left the room"
-        ],
-        "c": 0,
-        "why": "Kapıyı açınca herkes adını bağırdı."
-      },
-      {
-        "q": "What had they prepared for him?",
-        "a": [
-          "His favourite meal and a photo album",
-          "A new car",
-          "A holiday booking"
-        ],
-        "c": 0,
-        "why": "En sevdiği yemeği ve fotoğraf albümünü hazırlamışlardı."
-      },
-      {
-        "q": "What did the album contain?",
-        "a": [
           "Pictures from his childhood",
-          "Photos of his new house",
-          "Pictures of the restaurant"
+          "Photos of his new job",
+          "Pictures of famous places"
         ],
         "c": 0,
-        "why": "Albümde çocukluk fotoğrafları vardı."
+        "why": "Fotoğraf albümünde çocukluk fotoğrafları vardı."
       },
       {
         "q": "How did Oliver spend the evening?",
         "a": [
           "Laughing and remembering happy moments",
-          "Working late",
-          "Watching television alone"
+          "Working on his computer",
+          "Planning another party"
         ],
         "c": 0,
-        "why": "Akşamı gülerek ve güzel anıları hatırlayarak geçirdi."
+        "why": "Akşamı gülerek ve mutlu anıları hatırlayarak geçirdi."
+      },
+      {
+        "q": "How did the surprise change his birthday?",
+        "a": [
+          "It made it unforgettable.",
+          "It made him feel disappointed.",
+          "It made him leave early."
+        ],
+        "c": 0,
+        "why": "Sürpriz, doğum gününü unutamayacağı bir anıya dönüştürdü."
+      },
+      {
+        "q": "What does 'secretly invited' tell us?",
+        "a": [
+          "The guests were invited without Oliver knowing.",
+          "Oliver chose all the guests.",
+          "The invitation was sent late."
+        ],
+        "c": 0,
+        "why": "Secretly invited, Oliver'a haber vermeden davet etmek anlamına gelir."
+      },
+      {
+        "q": "Who had Oliver planned to have dinner with?",
+        "a": [
+          "His parents",
+          "His sister's friends",
+          "His neighbours"
+        ],
+        "c": 0,
+        "why": "Başlangıçta anne babasıyla akşam yemeği yemeyi planlamıştı."
       }
     ],
     "prompt": "Unutamadığın bir kutlamayı geçmiş zamanla anlat."
@@ -10755,104 +10755,104 @@ window.A2_STORIES = [
     "focus": "Present Perfect · goals and progress",
     "questions": [
       {
-        "q": "Where did Maria take the class?",
+        "q": "What had Maria wanted to learn for years?",
         "a": [
-          "At a university",
-          "At a community centre",
-          "At a restaurant"
-        ],
-        "c": 1,
-        "why": "Yerel toplum merkezinde kursa katıldı."
-      },
-      {
-        "q": "What helped her follow the instructions?",
-        "a": [
-          "Writing steps in a notebook",
-          "Watching television",
-          "Buying new equipment"
+          "How to cook traditional family dishes",
+          "How to run a restaurant",
+          "How to bake birthday cakes"
         ],
         "c": 0,
-        "why": "Adımları deftere yazdı."
+        "why": "Maria yıllardır ailesinin geleneksel yemeklerini yapmayı öğrenmek istiyordu."
       },
       {
-        "q": "How many dishes could she prepare alone?",
-        "a": [
-          "One",
-          "Three",
-          "Two"
-        ],
-        "c": 2,
-        "why": "Yardım almadan iki yemek yapabiliyordu."
-      },
-      {
-        "q": "What did Maria want to learn to cook?",
-        "a": [
-          "Traditional family dishes",
-          "French desserts",
-          "Fast food"
-        ],
-        "c": 0,
-        "why": "Ailesinden geleneksel yemekleri yapmayı öğrenmek istiyordu."
-      },
-      {
-        "q": "Where did she join a class?",
+        "q": "Where did she join the cooking class?",
         "a": [
           "At a local community centre",
-          "At a hotel",
-          "At her workplace"
+          "At a hotel kitchen",
+          "At a university"
         ],
         "c": 0,
-        "why": "Yerel toplum merkezindeki hafta sonu kursuna katıldı."
+        "why": "Yerel toplum merkezindeki hafta sonu yemek kursuna katıldı."
       },
       {
-        "q": "What made the instructions difficult at first?",
+        "q": "When did the class take place?",
         "a": [
-          "Unfamiliar words",
-          "The room was noisy",
-          "The class was too short"
+          "At weekends",
+          "Every weekday morning",
+          "On Friday evenings only"
         ],
         "c": 0,
-        "why": "Öğretmenin kullandığı alışılmadık kelimeler talimatları anlamasını zorlaştırdı."
+        "why": "Kurs hafta sonları yapılıyordu."
+      },
+      {
+        "q": "What did Maria find difficult at first?",
+        "a": [
+          "Following the instructions",
+          "Finding the building",
+          "Using the oven"
+        ],
+        "c": 0,
+        "why": "Başlangıçta talimatları takip etmekte zorlandı."
+      },
+      {
+        "q": "Why were some instructions difficult to understand?",
+        "a": [
+          "The teacher used unfamiliar words.",
+          "The teacher spoke too quietly.",
+          "The recipes were too short."
+        ],
+        "c": 0,
+        "why": "Öğretmenin kullandığı alışılmadık kelimeler anlamayı zorlaştırdı."
       },
       {
         "q": "What did Maria write in her notebook?",
         "a": [
-          "Each step of the instructions",
-          "Her shopping bills",
-          "The names of the students"
+          "Each step",
+          "The names of the other students",
+          "Her weekly timetable"
         ],
         "c": 0,
         "why": "Her adımı defterine yazmaya başladı."
       },
       {
-        "q": "Where did she practise?",
+        "q": "Where did she practise the recipes?",
         "a": [
           "At home",
-          "At the library",
-          "At a restaurant"
+          "At the community centre only",
+          "At a friend's restaurant"
         ],
         "c": 0,
-        "why": "Evde pratik yaptı."
+        "why": "Kurs dışında evde pratik yaptı."
       },
       {
-        "q": "How many dishes could she make without help?",
+        "q": "How many dishes could she prepare without help?",
         "a": [
           "Two",
-          "Four",
-          "One"
+          "Three",
+          "Five"
         ],
         "c": 0,
-        "why": "Birkaç hafta sonra yardım almadan iki yemek hazırlayabildi."
+        "why": "Birkaç hafta sonra yardım almadan iki yemek hazırlayabiliyordu."
       },
       {
-        "q": "What made the difference?",
+        "q": "Why did Maria feel proud?",
         "a": [
-          "Steady practice",
-          "Buying expensive tools",
-          "Studying only once a week"
+          "Steady practice had improved her skills.",
+          "She had won a cooking competition.",
+          "The teacher had prepared the food for her."
         ],
         "c": 0,
-        "why": "Düzenli ve istikrarlı pratik gerçek bir fark yarattı."
+        "why": "Düzenli pratik becerilerinde gerçek bir gelişme sağladığı için gurur duydu."
+      },
+      {
+        "q": "What does 'unfamiliar words' mean?",
+        "a": [
+          "Words she did not know well",
+          "Words she used every day",
+          "Words from another language only"
+        ],
+        "c": 0,
+        "why": "Unfamiliar words, kişinin aşina olmadığı veya bilmediği kelimeler demektir."
       }
     ],
     "prompt": "Yeni öğrendiğin bir beceriyi ve nasıl geliştirdiğini anlat."
@@ -10877,104 +10877,104 @@ window.A2_STORIES = [
     "focus": "Polite requests · problem solving",
     "questions": [
       {
-        "q": "What problem did the traveller have?",
+        "q": "What problem did the traveller discover at reception?",
         "a": [
-          "His reservation was missing from the computer.",
-          "His room was dirty.",
-          "He had lost his passport."
-        ],
-        "c": 0,
-        "why": "Rezervasyonu bilgisayarda görünmüyordu."
-      },
-      {
-        "q": "Why was the reservation difficult to find?",
-        "a": [
-          "It was cancelled.",
-          "His surname was spelt differently.",
-          "It was for another date."
-        ],
-        "c": 1,
-        "why": "Soyadı farklı yazılmıştı."
-      },
-      {
-        "q": "How did the receptionist behave?",
-        "a": [
-          "Impatiently",
-          "Rudely",
-          "Patiently and professionally"
-        ],
-        "c": 2,
-        "why": "Sabırlı ve profesyonel davrandı."
-      },
-      {
-        "q": "What problem did the traveller discover?",
-        "a": [
-          "His reservation was missing from the computer.",
-          "The hotel had no rooms.",
+          "His reservation was not showing on the computer.",
+          "His room had been given to another guest.",
           "His passport was missing."
         ],
         "c": 0,
         "why": "Yolcu rezervasyonunun bilgisayarda görünmediğini fark etti."
       },
       {
-        "q": "What did the receptionist check?",
+        "q": "What did the receptionist check first?",
         "a": [
           "The booking reference",
-          "The weather forecast",
+          "The guest's luggage",
           "The room service menu"
         ],
         "c": 0,
         "why": "Resepsiyonist rezervasyon referansını kontrol etti."
       },
       {
-        "q": "Why was the reservation hard to find?",
+        "q": "Why was the booking difficult to find?",
         "a": [
-          "The surname had a different spelling.",
-          "The booking was for another hotel.",
-          "The date was incorrect."
+          "The surname had been entered with a different spelling.",
+          "The booking was made for the wrong month.",
+          "The guest had used another hotel."
         ],
         "c": 0,
-        "why": "Soyadı sistemde biraz farklı yazılmıştı."
+        "why": "Soyadı sisteme biraz farklı yazımla girilmişti."
       },
       {
-        "q": "What did the receptionist do after finding it?",
+        "q": "What did the receptionist do after finding the reservation?",
         "a": [
-          "Apologised and prepared the room key",
-          "Asked the guest to leave",
-          "Cancelled the booking"
+          "She apologised and prepared the room key.",
+          "She asked the traveller to book again.",
+          "She charged him for another room."
         ],
         "c": 0,
-        "why": "Özür dileyip oda anahtarını hazırladı."
+        "why": "Rezervasyonu bulduktan sonra özür dileyip oda anahtarını hazırladı."
       },
       {
         "q": "How did the receptionist search for the booking?",
         "a": [
           "She checked the system again.",
-          "She called another hotel.",
+          "She called the airport.",
           "She asked another guest."
         ],
         "c": 0,
-        "why": "Sistemi yeniden aradı."
+        "why": "Sistemi yeniden kontrol ederek rezervasyonu buldu."
       },
       {
-        "q": "How was the hotel at that time?",
+        "q": "How did the receptionist behave?",
+        "a": [
+          "Patiently and professionally",
+          "Angrily and carelessly",
+          "Confused and unhelpfully"
+        ],
+        "c": 0,
+        "why": "Yoğun otele rağmen sabırlı ve profesyonel davrandı."
+      },
+      {
+        "q": "What was the hotel like that evening?",
         "a": [
           "Busy",
           "Empty",
           "Closed"
         ],
         "c": 0,
-        "why": "Otel o sırada yoğundu."
+        "why": "Otel o akşam yoğundu."
       },
       {
         "q": "What did the traveller appreciate?",
         "a": [
-          "Her patience and professionalism",
-          "A free meal",
-          "A room upgrade"
+          "The receptionist's patience",
+          "A free dinner",
+          "A room with a better view"
         ],
         "c": 0,
-        "why": "Yoğunluğa rağmen sabırlı ve profesyonel kalmasını takdir etti."
+        "why": "Yolcu resepsiyonistin sabırlı ve profesyonel tutumunu takdir etti."
+      },
+      {
+        "q": "What does 'booking reference' mean?",
+        "a": [
+          "A code or number used to identify a reservation",
+          "The guest's room number",
+          "The hotel's address"
+        ],
+        "c": 0,
+        "why": "Booking reference, rezervasyonu tanımlamak için kullanılan kod veya numaradır."
+      },
+      {
+        "q": "Why did the traveller arrive late in the evening?",
+        "a": [
+          "The story does not say.",
+          "His flight was delayed.",
+          "He missed the train."
+        ],
+        "c": 0,
+        "why": "Metin yolcunun neden geç geldiğini açıklamıyor."
       }
     ],
     "prompt": "Otel rezervasyonun bulunamazsa resepsiyonda nasıl konuşursun?"
