@@ -4011,16 +4011,16 @@ window.A2_STORIES = [
         "dengede tutarak"
       ],
       [
+        "first shift",
+        "ilk vardiya"
+      ],
+      [
         "confidence disappear",
         "özgüveninin kaybolması"
       ],
       [
         "breakfast crowd",
         "kahvaltı kalabalığı"
-      ],
-      [
-        "first shift",
-        "ilk vardiya"
       ],
       [
         "arriving faster than",
