@@ -60,23 +60,25 @@ function chooseEnglishVoice(){
  return alternatives.find(v=>/^en-us$/i.test(v.lang))||alternatives[0]||english[0];
 }
 let storySpeechRun=0;
-function speakEnglishWithPauses(text,pauseMs=650){const run=++storySpeechRun;window.speechSynthesis.cancel();const parts=text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[text];const voice=chooseEnglishVoice();let i=0;function next(){if(run!==storySpeechRun||i>=parts.length)return;const part=parts[i++].trim();if(!part){next();return;}const u=new SpeechSynthesisUtterance(part);u.lang="en-US";u.rate=0.89;u.pitch=1.0;if(voice)u.voice=voice;u.onend=()=>{if(run===storySpeechRun){if(i<parts.length)setTimeout(next,pauseMs);}};window.speechSynthesis.speak(u)}next()}
-let storyAudio=null;
+function speakEnglishWithPauses(text,pauseMs=650){const run=++storySpeechRun;window.speechSynthesis.cancel();const parts=text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[text];const voice=chooseEnglishVoice();let i=0;function next(){if(run!==storySpeechRun||i>=parts.length)return;const part=parts[i++].trim();if(!part){next();return;}const u=new SpeechSynthesisUtterance(part);u.lang="en-US";u.rate=0.89;u.pitch=1.0;if(voice)u.voice=voice;u.onend=()=>{if(run===storySpeechRun){if(i<parts.length)setTimeout(next,pauseMs);else if(storySpeechButton){storySpeechButton.textContent="Öyküyü dinle";storySpeechButton=null;}}};u.onerror=()=>{if(run===storySpeechRun&&storySpeechButton){storySpeechButton.textContent="Öyküyü dinle";storySpeechButton=null;}};window.speechSynthesis.speak(u)}next()}
+let storyAudio=null,storySpeechButton=null;
+function stopStoryPlayback(){storySpeechRun++;if("speechSynthesis" in window)window.speechSynthesis.cancel();if(storyAudio){storyAudio.pause();storyAudio.currentTime=0;}if(storySpeechButton){storySpeechButton.textContent="Öyküyü dinle";storySpeechButton=null;}}
 $("listenStory").onclick=()=>{
- const current=lessons[state.read%lessons.length];
+ const button=$("listenStory"),current=lessons[state.read%lessons.length];
+ if(storySpeechButton===button){stopStoryPlayback();return;}
+ stopStoryPlayback();storySpeechButton=button;button.textContent="Durdur";
  if(current.audioFile){
-   if(storyAudio){storyAudio.pause();storyAudio.currentTime=0;}
    storyAudio=new Audio(current.audioFile);
-   storyAudio.play().catch(()=>{$("readMeta").textContent="Ses dosyası açılamadı. Dosyanın uygulamaya yüklendiğini kontrol et.";});
+   storyAudio.onended=()=>{if(storySpeechButton===button){button.textContent="Öyküyü dinle";storySpeechButton=null;}};
+   storyAudio.play().catch(()=>{button.textContent="Öyküyü dinle";storySpeechButton=null;$("readMeta").textContent="Ses dosyası açılamadı. Dosyanın uygulamaya yüklendiğini kontrol et.";});
    return;
  }
- if(!("speechSynthesis" in window)){ $("readMeta").textContent="Bu tarayıcı seslendirmeyi desteklemiyor."; return;}
+ if(!("speechSynthesis" in window)){button.textContent="Öyküyü dinle";storySpeechButton=null;$("readMeta").textContent="Bu tarayıcı seslendirmeyi desteklemiyor.";return;}
  speakEnglishWithPauses(current.text,700)
 };
-$("stopStory").onclick=()=>{storySpeechRun++;if("speechSynthesis" in window)window.speechSynthesis.cancel()};
 $("showTranslation").onclick=()=>{const el=$("readTranslation");const show=el.style.display==="none";el.style.display=show?"block":"none";$("showTranslation").textContent=show?"Çeviriyi gizle":"Türkçe çeviriyi göster"};
-$("nextRead").onclick=()=>{if(!state.readDone.includes(state.read))state.readDone.push(state.read);if(!state.levelTrack.reads.includes(state.read))state.levelTrack.reads.push(state.read);state.read=(state.read+1)%lessons.length;markTask("read");touch();save();renderRead()};
-$("prevRead").onclick=()=>{state.read=(state.read-1+lessons.length)%lessons.length;renderRead()};
+$("nextRead").onclick=()=>{if(!state.readDone.includes(state.read))state.readDone.push(state.read);if(!state.levelTrack.reads.includes(state.read))state.levelTrack.reads.push(state.read);stopStoryPlayback();state.read=(state.read+1)%lessons.length;markTask("read");touch();save();renderRead()};
+$("prevRead").onclick=()=>{stopStoryPlayback();state.read=(state.read-1+lessons.length)%lessons.length;renderRead()};
 $("prevReadTop").onclick=()=>{$("prevRead").click()};
 $("nextReadTop").onclick=()=>{$("nextRead").click()};
 
@@ -91,7 +93,7 @@ $("nextReadTop").onclick=()=>{$("nextRead").click()};
 const $=id=>document.getElementById(id);
 function renderStory(){
  const picker=$("storyPicker");
- picker.replaceChildren();for(let i=0;i<lessons.length;i++){const story=lessons[i];const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+story.title+" · "+story.level;picker.append(option)}picker.onchange=()=>{state.read=Number(picker.value);save();renderRead()};
+ picker.replaceChildren();for(let i=0;i<lessons.length;i++){const story=lessons[i];const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+story.title+" · "+story.level;picker.append(option)}picker.onchange=()=>{stopStoryPlayback();state.read=Number(picker.value);save();renderRead()};
  state.read=((Number(state.read)||0)%lessons.length+lessons.length)%lessons.length;
  picker.value=String(state.read);
  const l=lessons[state.read];
