@@ -1,0 +1,74 @@
+# CEFR Alignment & Quality Audit
+
+**Scope:** Lingua platform — Pathway, Lexis, Context and shared language data  
+**Audit type:** repository-level structural and editorial review  
+**Status:** baseline review completed; full human linguistic certification not claimed
+
+## Shared CEFR policy
+
+Use the Council of Europe CEFR Companion Volume (2020) as the common reference. Assign levels by what a learner can actually understand or do in context, not by a grammar label alone.
+
+Every level-tagged item should have:
+- a defensible A1, A2, B1 or B2 level and a short rationale in editorial metadata where practical;
+- language complexity, vocabulary load, sentence length and assumed prior knowledge appropriate to that level;
+- a natural communicative purpose and a realistic context;
+- accurate English, faithful and natural Turkish support;
+- consistent progression and no unexplained jumps in prerequisite knowledge.
+
+Do not infer a learner's overall CEFR level from a single grammar quiz or vocabulary count. Report the four skills separately: reception (reading/listening) and production/interaction (speaking/writing). Use can-do outcomes and performance evidence.
+
+## Module-specific requirements
+
+### PATHWAY
+- Map each lesson to CEFR can-do outcomes, not only grammar topics.
+- Each lesson must include an observable communicative task and formative assessment.
+- A level checkpoint must sample reading, listening, spoken interaction/production and writing; grammar is supporting evidence, not the sole measure.
+- Progression requires evidence across skills and delayed review, not only a one-time score.
+- Keep A1/A2 foundations explicit before B1/B2 tasks; distinguish consolidation (A1+) from formal A2 outcomes.
+
+### LEXIS
+- Every card's CEFR label must reflect the meaning and example shown; polysemous words may need separate sense-level labels.
+- Keep single words, fixed expressions, verb patterns and sentence-building frames correctly classified.
+- Examples must demonstrate the target sense and a realistic communicative use at the stated level.
+- Prioritise high-frequency, widely dispersed everyday language; mark specialist, regional, formal and idiomatic items where useful.
+- A frequency claim requires a traceable corpus/list and method; do not present curated order as exact corpus ranking without evidence.
+
+### CONTEXT
+- Tag each reading by the overall reading demand, not the most advanced word in it.
+- Keep text length, syntax, cohesion, inference load and vocabulary density appropriate to its level.
+- Questions must test the stated reading objective (gist, detail, inference, reference, attitude) and have one defensible answer.
+- Include a short level-appropriate output task (spoken or written) so reading is connected to active use.
+- Turkish translation must preserve meaning, tense, reference and tone without giving away quiz answers.
+
+### SHARED DATA
+- Use one canonical CEFR label vocabulary: A1, A2, B1, B2. Use A1+ / A2+ only as clearly marked bridge/consolidation bands, never as substitutes for official CEFR levels.
+- Preserve stable IDs and learner progress when correcting or splitting cards.
+- Keep level metadata and filters consistent across all modules.
+
+## Baseline findings (repository inspection)
+
+- PATHWAY currently contains 36 lesson records: 9 A1, 11 A2, 9 B1 and 7 B2. This is a useful four-level spine, but the published curriculum blueprint needs to describe B2 explicitly and align lesson outcomes with the full four-skill CEFR profile.
+- CONTEXT currently has 100 level-tagged story records in the A2/B1 bands: 74 A2 and 26 B1. The story bank should be checked for A1 and B2 coverage if the module is intended to support the full A1–B2 pathway.
+- Shared language data contains 767 explicit A1–B2 level tags: 20 A1, 505 A2, 214 B1 and 28 B2. This distribution is strongly concentrated in A2; it should not be interpreted as a balanced level distribution or as corpus frequency.
+- Lexis includes multiple card families (words, verbs/patterns, expressions, structures, pronouns, tenses and sentences). A single level assigned to a polysemous headword may be misleading where senses differ.
+- CONTENT_STANDARD.md already records an important limitation: a model-assisted review is not the same as a full human bilingual/native-speaker proofread, and exact corpus ranking has not been established.
+
+## Priority improvement plan
+
+1. **P0 — Level integrity:** audit every level tag against the specific sense, example, reading text and task; flag ambiguous or missing tags.
+2. **P0 — Pathway outcomes:** expand the blueprint through B2 and map every lesson to measurable CEFR can-do descriptors across skills.
+3. **P1 — Context balance:** identify A1 and B2 gaps, then create or adapt readings only where they fit genuine CEFR descriptors; do not pad counts.
+4. **P1 — Lexis precision:** split sense-level labels where needed; audit expressions and verb patterns separately from single-word headwords.
+5. **P1 — Assessment validity:** add skill-balanced checkpoints and productive tasks; retain grammar/vocabulary quizzes as formative practice.
+6. **P2 — Editorial review:** native-speaker/editor review in batches, followed by automated regression checks for duplicates, missing fields, translations and filters.
+
+## Release gate
+
+A release may be described as **CEFR-aligned** only when:
+- level tags and learning outcomes have been reviewed;
+- all module filters and progress mappings still work;
+- representative tasks at every claimed level have been checked;
+- automated structural and JavaScript checks pass;
+- unresolved editorial limitations are disclosed.
+
+A release must not be described as CEFR-certified or professionally certified without independent expert assessment.
