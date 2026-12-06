@@ -823,6 +823,7 @@ function syncGlobalBack(){
  const button=$("globalBackButton"),label=$("globalBackLabel");
  const badge=$("activeLessonBadge");
  if(badge) badge.textContent=activeLesson ? (lessons.find(x=>x.id===activeLesson)?.level+"-"+(lessons.filter(x=>x.level===lessons.find(y=>y.id===activeLesson)?.level).findIndex(x=>x.id===activeLesson)+1)) : (selectedLevel||"Seviyeler");
+ if(badge) badge.hidden=!activeLesson;
  if(!button||!label)return;
  if(activeLesson){
   const lesson=lessons.find(x=>x.id===activeLesson);
