@@ -139,3 +139,75 @@ main{max-width:620px;width:100%;margin-left:auto;margin-right:auto}
  .audio{font-size:17px}
 }
 
+
+
+/* Unified sticky module header: module pill and level badge stay aligned while studying. */
+.module-header-row{
+ position:sticky;
+ top:0;
+ z-index:120;
+ width:100%;
+ padding:8px 0 10px;
+ margin:0 0 8px;
+ background:linear-gradient(180deg,rgba(20,29,46,.98),rgba(20,29,46,.92));
+ -webkit-backdrop-filter:blur(12px);
+ backdrop-filter:blur(12px);
+}
+.module-header-row .head{
+ display:flex!important;
+ flex-direction:row!important;
+ align-items:center!important;
+ justify-content:space-between!important;
+ gap:12px;
+ min-height:58px;
+}
+.module-title-pill{
+ display:inline-flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ min-height:48px!important;
+ min-width:142px;
+ width:auto!important;
+ padding:7px 19px!important;
+ border:1px solid rgba(160,184,235,.5)!important;
+ border-radius:999px!important;
+ background:linear-gradient(135deg,rgba(63,83,128,.9),rgba(31,43,66,.98))!important;
+ color:#f5f7ff!important;
+ text-decoration:none!important;
+ text-align:center!important;
+ box-shadow:0 7px 20px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.1);
+ cursor:default;
+}
+button.module-title-pill{cursor:pointer}
+.module-title-pill strong{
+ display:block;
+ color:#f5f7ff!important;
+ font-size:17px!important;
+ line-height:1.1!important;
+ font-weight:900!important;
+ letter-spacing:.12em!important;
+ white-space:nowrap;
+}
+.module-header-row .location-badge{
+ display:inline-flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ flex:0 0 auto!important;
+ min-width:64px!important;
+ min-height:48px!important;
+ padding:7px 15px!important;
+ border:1px solid #8FA9D3!important;
+ border-radius:14px!important;
+ background:linear-gradient(145deg,#344C70,#243752)!important;
+ color:#F5F8FF!important;
+ font-size:17px!important;
+ font-weight:900!important;
+ box-shadow:0 0 0 2px rgba(143,169,211,.12),0 3px 10px rgba(0,0,0,.18);
+}
+.module-name-wrap{display:none!important}
+@media(max-width:700px){
+ .module-header-row{top:0;padding-top:7px}
+ .module-header-row .head{min-height:56px}
+ .module-title-pill{min-height:48px!important;min-width:142px;padding:7px 18px!important}
+ .module-title-pill strong{font-size:17px!important}
+}
