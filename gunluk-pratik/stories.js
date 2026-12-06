@@ -1584,131 +1584,159 @@ window.A2_STORIES = [
     "unit": "Community",
     "type": "Hikâye",
     "title": "The Light in Apartment Seven",
-    "text": "Daniel saw a light in the empty flat across the yard every night. The building manager said, “No one lives there.” One evening, Daniel saw a person behind the curtain. He felt afraid, but he went to get the manager. They opened the door. An old woman was inside. She had come back to get her letters. She was tired and could not go downstairs. Daniel made her some tea. The manager called her daughter. The next week, the woman came to see Daniel with a small cake. The letters were from her husband. Daniel understood why she had come back.",
-    "tr": "Daniel her gece avlunun karşısındaki boş dairede bir ışık görüyordu. Bina yöneticisi, “Orada kimse yaşamıyor,” dedi. Bir akşam Daniel perdenin arkasında birini gördü. Korktu ama yöneticiyi çağırmaya gitti. Kapıyı açtılar. İçeride yaşlı bir kadın vardı. Mektuplarını almak için geri gelmişti. Yorgundu ve aşağı inemiyordu. Daniel ona çay yaptı. Yönetici kızını aradı. Ertesi hafta kadın küçük bir kekle Daniel'i görmeye geldi. Mektuplar kocasındandı. Daniel neden geri geldiğini anladı.",
+    "text": "For several nights, Daniel had noticed a light in the flat across the courtyard. The building manager had always insisted that it was empty, so Daniel found it strange. One evening, he saw a shadow move behind the curtain and decided to tell the manager. They knocked, and an elderly woman opened the door. She explained that she had returned to collect a bundle of letters from a cupboard. She had been away for months and was too tired to manage the stairs without help. The manager called her daughter while Daniel made her a cup of tea. As they waited, the woman showed them the letters: they were the last messages her late husband had sent. She smiled sadly. Daniel understood why she had risked the journey back.",
+    "tr": "Daniel birkaç gecedir avlunun karşısındaki dairede bir ışık fark ediyordu. Bina yöneticisi dairenin boş olduğunda hep ısrar etmişti; bu yüzden Daniel durumu tuhaf buluyordu. Bir akşam perdenin arkasında hareket eden bir gölge gördü ve yöneticiye haber vermeye karar verdi. Kapıyı çaldılar; kapıyı yaşlı bir kadın açtı. Bir dolaptan bir tomar mektup almak için geri döndüğünü açıkladı. Aylardır uzaktaydı ve yardım almadan merdivenleri çıkamayacak kadar yorgundu. Daniel ona bir fincan çay hazırlarken yönetici kızını aradı. Beklerken kadın mektupları gösterdi: Bunlar vefat eden eşinin gönderdiği son mesajlardı. Kadın hüzünle gülümsedi. Daniel, neden geri dönme zahmetine katlandığını anladı.",
     "words": [
       [
-        "empty flat",
-        "boş daire"
+        "noticed a light",
+        "bir ışık fark etti"
+      ],
+      [
+        "across the courtyard",
+        "avlunun karşısında"
       ],
       [
         "building manager",
         "bina yöneticisi"
       ],
       [
+        "insisted",
+        "ısrar etti"
+      ],
+      [
+        "a shadow",
+        "bir gölge"
+      ],
+      [
         "behind the curtain",
         "perdenin arkasında"
       ],
       [
-        "get her letters",
-        "mektuplarını almak"
+        "elderly woman",
+        "yaşlı kadın"
       ],
       [
-        "go downstairs",
-        "alt kata inmek"
+        "returned to collect",
+        "almak için geri döndü"
+      ],
+      [
+        "a bundle of letters",
+        "bir tomar mektup"
+      ],
+      [
+        "manage the stairs",
+        "merdivenleri çıkmayı başarmak"
+      ],
+      [
+        "late husband",
+        "vefat eden eşi"
+      ],
+      [
+        "risked the journey",
+        "yolculuğu göze aldı"
       ]
     ],
     "focus": "Simple Past · home and family",
     "questions": [
       {
-        "q": "Who did Daniel find inside the empty apartment?",
+        "q": "What made Daniel question whether the flat was really empty?",
         "a": [
-          "An old woman",
-          "A security guard",
-          "A young family"
+          "He saw a shadow moving behind the curtain.",
+          "He heard someone playing music.",
+          "He found the front door open."
         ],
         "c": 0,
-        "why": "Daniel ve bina yöneticisi dairede lambanın yanında oturan yaşlı bir kadın buldu."
+        "why": "Perdenin arkasında hareket eden bir gölge gördü."
       },
       {
-        "q": "Why had the woman returned to the apartment?",
+        "q": "Why had the woman returned to the flat?",
         "a": [
-          "To collect a box of letters",
-          "To repair the lamp",
-          "To meet Daniel"
+          "To collect a bundle of letters.",
+          "To speak to the building manager.",
+          "To look for a new place to live."
         ],
         "c": 0,
-        "why": "Kadın, bir kutu mektubu almak için daireye dönmüştü."
+        "why": "Dolaptaki mektupları almak için geri dönmüştü."
       },
       {
-        "q": "Who did the manager call?",
+        "q": "Why did the woman need help with the stairs?",
         "a": [
-          "The woman's daughter",
-          "The police",
-          "The hotel"
+          "She was too tired to manage them alone.",
+          "She had lost her keys.",
+          "The stairs were being repaired."
         ],
         "c": 0,
-        "why": "Yönetici, yaşlı kadının kızını aradı."
+        "why": "Aylardır uzaktaydı ve merdivenleri tek başına çıkamayacak kadar yorgundu."
       },
       {
-        "q": "What first made Daniel curious about the apartment?",
+        "q": "What did the manager do while Daniel made tea?",
         "a": [
-          "A light was on every night",
-          "Music came from it",
-          "The door was always open"
+          "He called the woman's daughter.",
+          "He went to buy some food.",
+          "He searched the cupboard."
         ],
         "c": 0,
-        "why": "Daniel her gece boş dairede ışık gördüğü için meraklandı."
+        "why": "Yönetici kadının kızını aradı."
       },
       {
-        "q": "What did the building manager say about the apartment?",
+        "q": "What was special about the letters?",
         "a": [
-          "Nobody had lived there for months",
-          "A family had just moved in",
-          "It was being renovated"
+          "They were the last messages from her late husband.",
+          "They contained instructions from the manager.",
+          "They were invitations to a family party."
         ],
         "c": 0,
-        "why": "Yönetici dairede aylardır kimsenin yaşamadığını söyledi."
+        "why": "Mektuplar vefat eden eşinin gönderdiği son mesajlardı."
       },
       {
-        "q": "What did Daniel notice one evening?",
+        "q": "In this story, 'a bundle of letters' means:",
         "a": [
-          "A shadow moving behind the curtains",
-          "A broken window",
-          "A person leaving the building"
+          "A group of letters kept together.",
+          "A letter that has not been opened.",
+          "A list of people’s addresses."
         ],
         "c": 0,
-        "why": "Bir akşam perdelerin arkasında hareket eden bir gölge gördü."
+        "why": "Bundle burada bir arada tutulan tomar anlamındadır."
       },
       {
-        "q": "Who went into the apartment with Daniel?",
+        "q": "Why had the manager believed the flat was empty?",
         "a": [
-          "The building manager",
-          "A police officer",
-          "A neighbour"
+          "He had been told that nobody lived there.",
+          "He had rented it to Daniel.",
+          "He had visited the woman the day before."
         ],
         "c": 0,
-        "why": "Daniel daireye bina yöneticisiyle birlikte girdi."
+        "why": "Yönetici dairenin boş olduğunu düşünüyordu; kadının geri döndüğünü bilmiyordu."
       },
       {
-        "q": "Why was the old woman too tired to leave?",
+        "q": "What does the woman's return suggest about the letters?",
         "a": [
-          "She had become too tired to walk downstairs",
-          "She had lost her shoes",
-          "She was waiting for a taxi"
+          "They were emotionally important to her.",
+          "She wanted to sell them.",
+          "She had forgotten who sent them."
         ],
         "c": 0,
-        "why": "Mektup kutusunu almaya dönmüş ve merdivenlerden inmeye gücü kalmamıştı."
+        "why": "Son mesajlar olmaları, mektupların kadın için duygusal değer taşıdığını gösteriyor."
       },
       {
-        "q": "What did Daniel do for the woman?",
+        "q": "Which event happened first?",
         "a": [
-          "He made her tea",
-          "He repaired the lamp",
-          "He carried her furniture"
+          "Daniel noticed the light.",
+          "The manager called the daughter.",
+          "The woman showed them the letters."
         ],
         "c": 0,
-        "why": "Daniel yaşlı kadına çay hazırladı."
+        "why": "Önce Daniel ışığı fark etti; diğer olaylar daha sonra gerçekleşti."
       },
       {
-        "q": "What did the letters mean to the woman?",
+        "q": "What is the main idea of the story?",
         "a": [
-          "They were from her late husband",
-          "They were from her daughter",
-          "They were old bills"
+          "A small act of kindness can help someone protect precious memories.",
+          "Old buildings are often unsafe.",
+          "Neighbours should never ask questions."
         ],
         "c": 0,
-        "why": "Mektuplar vefat eden eşinden gelmişti; onun için değerli anılardı."
+        "why": "Daniel ve yöneticinin yardımı, kadının değerli anılarına ulaşmasını sağladı."
       }
     ],
     "prompt": "Bir komşunla ilgili ilk izleniminin zamanla değiştiği bir olayı anlat."
@@ -1718,119 +1746,171 @@ window.A2_STORIES = [
     "unit": "Honesty",
     "type": "Hikâye",
     "title": "The Wallet on the Bench",
-    "text": "Mei was walking home through the park. She saw a brown wallet on a bench. She opened it and found a photo of a little girl. There was also a school card with an address. Mei was tired, but she took the wallet to the address. A man opened the door. He was happy to see the wallet. The photo was of his daughter. She had looked for the wallet all day. There was no money in it, only cards and the photo. The man thanked Mei. She felt happy because she had helped him.",
-    "tr": "Mei parkın içinden eve yürüyordu. Bir bankta kahverengi bir cüzdan gördü. Cüzdanı açtı ve küçük bir kızın fotoğrafını buldu. Üzerinde adres yazan bir okul kartı da vardı. Mei yorgundu ama cüzdanı adrese götürdü. Bir adam kapıyı açtı. Cüzdanı görünce mutlu oldu. Fotoğraf kızına aitti. Kızı bütün gün cüzdanı aramıştı. İçinde para yoktu; yalnızca kartlar ve fotoğraf vardı. Adam Mei'ye teşekkür etti. Ona yardım ettiği için Mei mutlu oldu.",
+    "text": "On her way home, Mei noticed a leather wallet on a bench near the park entrance. She opened it only to look for some identification and found a photograph of a young girl, a school card and an address. There was no cash, but the cards clearly belonged to someone. Mei hesitated; it was getting late, yet she decided to take the wallet to the address rather than hand it in at a nearby shop. A worried man answered the door. When he saw the photograph, he looked relieved. His daughter had been searching for the wallet all afternoon because it contained the only picture she had of her grandmother. He thanked Mei and offered her a reward, but she politely refused. On her way back, she felt glad she had taken the trouble to return it.",
+    "tr": "Mei eve dönerken parkın girişine yakın bir bankın üzerinde deri bir cüzdan fark etti. İçinde kimlik bilgisi aramak için cüzdanı açtı ve genç bir kızın fotoğrafını, okul kartını ve bir adres buldu. Nakit para yoktu ama kartların açıkça birine ait olduğu belliydi. Mei tereddüt etti; hava kararıyordu. Yine de cüzdanı yakındaki bir dükkâna teslim etmek yerine üzerindeki adrese götürmeye karar verdi. Kapıyı endişeli bir adam açtı. Fotoğrafı görünce rahatlamış görünüyordu. Kızı, büyükannesinin elindeki tek fotoğrafı da içerdiği için bütün öğleden sonra cüzdanı aramıştı. Adam Mei'ye teşekkür etti ve ona ödül teklif etti, ancak Mei bunu nazikçe reddetti. Geri dönerken cüzdanı sahibine ulaştırmak için zahmete girmiş olmaktan mutluydu.",
     "words": [
+      [
+        "leather wallet",
+        "deri cüzdan"
+      ],
+      [
+        "park entrance",
+        "parkın girişi"
+      ],
+      [
+        "identification",
+        "kimlik bilgisi"
+      ],
+      [
+        "photograph",
+        "fotoğraf"
+      ],
       [
         "school card",
         "okul kartı"
       ],
       [
-        "looked for",
-        "aradığı"
+        "belonged to",
+        "...e aitti"
+      ],
+      [
+        "hesitated",
+        "tereddüt etti"
+      ],
+      [
+        "hand it in",
+        "teslim etmek"
+      ],
+      [
+        "worried man",
+        "endişeli adam"
+      ],
+      [
+        "relieved",
+        "rahatlamış"
+      ],
+      [
+        "searching for",
+        "arıyordu"
+      ],
+      [
+        "all afternoon",
+        "bütün öğleden sonra"
+      ],
+      [
+        "reward",
+        "ödül"
+      ],
+      [
+        "politely refused",
+        "nazikçe reddetti"
+      ],
+      [
+        "taken the trouble",
+        "zahmetine katlanmış"
       ]
     ],
     "focus": "Simple Past · lost and found",
     "questions": [
       {
-        "q": "Where did Mei find the wallet?",
+        "q": "Where exactly did Mei find the wallet?",
         "a": [
-          "On a bench in the park",
-          "On a bus",
-          "Outside a supermarket"
+          "On a bench near the park entrance.",
+          "Beside the door of a shop.",
+          "On the seat of a bus."
         ],
         "c": 0,
-        "why": "Mei eve giderken parkta bir bankın üzerinde kahverengi bir cüzdan gördü."
-      },
-      {
-        "q": "What helped Mei identify the owner?",
-        "a": [
-          "A photograph and a school card",
-          "A driving licence",
-          "A hotel receipt"
-        ],
-        "c": 0,
-        "why": "Cüzdanda küçük bir kızın fotoğrafı ve okul kartı vardı; adres de fotoğrafın arkasındaydı."
-      },
-      {
-        "q": "How did the man react when Mei returned the wallet?",
-        "a": [
-          "He thanked her warmly.",
-          "He became angry.",
-          "He asked her to leave."
-        ],
-        "c": 0,
-        "why": "Adam, cüzdanı geri getirdiği için Mei'ye çok değerli bir şeyi dönmüş gibi teşekkür etti."
-      },
-      {
-        "q": "When did Mei find the wallet?",
-        "a": [
-          "On her way home",
-          "Before going to work",
-          "During her lunch break"
-        ],
-        "c": 0,
-        "why": "Mei cüzdanı eve dönerken parkta buldu."
-      },
-      {
-        "q": "What colour was the wallet?",
-        "a": [
-          "Brown",
-          "Black",
-          "Blue"
-        ],
-        "c": 0,
-        "why": "Metin cüzdanı kahverengi olarak tanımlıyor."
+        "why": "Cüzdanı parkın girişine yakın bir bankta buldu."
       },
       {
         "q": "Why did Mei open the wallet?",
         "a": [
-          "To look for a name",
-          "To take the money",
-          "To find a bank card"
+          "To look for identification.",
+          "To take the cash inside.",
+          "To find a shopping receipt."
         ],
         "c": 0,
-        "why": "Sahibini bulabilmek için yalnızca isim aradı."
+        "why": "Sahibini belirleyebilmek için kimlik bilgisi aradı."
       },
       {
-        "q": "What was on the school card?",
+        "q": "Why did Mei decide to take the wallet to the address?",
         "a": [
-          "A little girl's school information",
-          "Mei's address",
-          "A bus route"
+          "She wanted to return it directly to its owner.",
+          "The nearby shop was already closed.",
+          "She recognised the girl in the photograph."
         ],
         "c": 0,
-        "why": "Cüzdanda küçük bir kızın fotoğrafı ve okul kartı vardı."
+        "why": "Cüzdanı doğrudan sahibine ulaştırmak istedi."
       },
       {
-        "q": "Where was the address written?",
+        "q": "Why had the man's daughter been searching for the wallet?",
         "a": [
-          "On the back of the photograph",
-          "Inside the wallet cover",
-          "On a bank card"
+          "It contained the only photograph she had of her grandmother.",
+          "It contained her school timetable.",
+          "She needed the cash to buy a ticket."
         ],
         "c": 0,
-        "why": "Adres fotoğrafın arkasındaydı."
+        "why": "Cüzdanda büyükannesinin elindeki tek fotoğraf vardı."
       },
       {
-        "q": "How did the man look when he opened the door?",
+        "q": "How did the man react when he saw the photograph?",
         "a": [
-          "Frightened",
-          "Angry",
-          "Amused"
+          "He looked relieved.",
+          "He became suspicious.",
+          "He seemed disappointed."
         ],
         "c": 0,
-        "why": "Cüzdanı görünce adam korkmuş görünüyordu."
+        "why": "Fotoğrafı görünce rahatlamış görünüyordu."
       },
       {
-        "q": "Why was the wallet important even without money?",
+        "q": "What does 'hand it in' mean in this context?",
         "a": [
-          "It contained cards and a family photograph",
-          "It was very expensive",
-          "It contained a large amount of cash"
+          "Give a found item to an authorised place or person.",
+          "Put an item inside a bag.",
+          "Write your name on an item."
         ],
         "c": 0,
-        "why": "Para olmasa da kartlar ve kızının fotoğrafı adam için çok değerliydi."
+        "why": "Hand in, bulunan bir eşyayı ilgili yere teslim etmek anlamındadır."
+      },
+      {
+        "q": "Why did Mei hesitate before taking the wallet?",
+        "a": [
+          "It was getting late.",
+          "She did not know how to read the address.",
+          "She was afraid of the photograph."
+        ],
+        "c": 0,
+        "why": "Hava kararmaya başladığı için tereddüt etti."
+      },
+      {
+        "q": "What did the man offer Mei?",
+        "a": [
+          "A reward.",
+          "A new wallet.",
+          "A lift to the park."
+        ],
+        "c": 0,
+        "why": "Cüzdanı geri getirdiği için ona ödül teklif etti."
+      },
+      {
+        "q": "Why did Mei refuse the offer?",
+        "a": [
+          "She had returned the wallet to help, not for a reward.",
+          "She did not believe the man.",
+          "She was in a hurry to catch a train."
+        ],
+        "c": 0,
+        "why": "Mei'nin amacı ödül almak değil, cüzdanı sahibine ulaştırmaktı."
+      },
+      {
+        "q": "Which sentence best expresses the message of the story?",
+        "a": [
+          "Doing the right thing can matter more than receiving a reward.",
+          "Lost items should always be taken to a shop.",
+          "People should avoid helping strangers."
+        ],
+        "c": 0,
+        "why": "Mei karşılık beklemeden doğru olanı yaptı."
       }
     ],
     "prompt": "Bulduğun bir eşyayı sahibine ulaştırdığın veya ulaştırmak istediğin bir olayı anlat."
@@ -1839,115 +1919,171 @@ window.A2_STORIES = [
     "unit": "Friendship",
     "type": "Hikâye",
     "title": "The Seat by the Window",
-    "text": "Nora took the same bus every morning. An old man sat by the window each day. One rainy Tuesday, Nora saw a letter in his hand. The bus stopped, and the letter fell to the floor. Nora picked it up. The man said it was from his daughter. She lived far away. He had not seen her for three years. Nora talked with him. Then she said, “I can help you make a video call.” The old man smiled. He was happy to speak to his daughter again.",
-    "tr": "Nora her sabah aynı otobüse binerdi. Her gün yaşlı bir adam pencerenin yanında otururdu. Yağmurlu bir salı günü Nora adamın elinde bir mektup gördü. Otobüs durdu ve mektup yere düştü. Nora mektubu aldı. Adam mektubun kızından geldiğini söyledi. Kızı uzakta yaşıyordu. Onu üç yıldır görmemişti. Nora onunla konuştu. Sonra, “Görüntülü arama yapmana yardım edebilirim,” dedi. Yaşlı adam gülümsedi. Kızıyla yeniden konuşacağı için mutluydu.",
+    "text": "Nora caught the same bus every morning, and she had begun to recognise the elderly man who always sat by the window. One rainy Tuesday, he was holding a letter when the bus stopped suddenly. The letter slipped from his hand and fell onto the floor. Nora picked it up and noticed that his hands were shaking. He explained that it was from his daughter, who lived abroad; they had not spoken for nearly three years. Nora asked whether he had ever tried a video call. He admitted he was unsure how to use one, so she patiently showed him on her phone. When his daughter answered, his face brightened. Nora got off at her usual stop feeling that a small offer of help had changed someone's day.",
+    "tr": "Nora her sabah aynı otobüse biniyordu ve pencere kenarında oturan yaşlı adamı tanımaya başlamıştı. Yağmurlu bir salı günü otobüs aniden durduğunda adam elinde bir mektup tutuyordu. Mektup elinden kayıp yere düştü. Nora mektubu yerden aldı ve adamın ellerinin titrediğini fark etti. Adam mektubun yurt dışında yaşayan kızından geldiğini açıkladı; neredeyse üç yıldır konuşmamışlardı. Nora daha önce görüntülü arama yapmayı deneyip denemediğini sordu. Adam bunu nasıl kullanacağından emin olmadığını kabul etti. Nora da telefonunda ona sabırla gösterdi. Kızı aramayı cevapladığında adamın yüzü aydınlandı. Nora her zamanki durağında inerken küçük bir yardım teklifinin birinin gününü değiştirdiğini düşünüyordu.",
     "words": [
       [
+        "caught the same bus",
+        "aynı otobüse bindi"
+      ],
+      [
+        "begun to recognise",
+        "tanımaya başlamıştı"
+      ],
+      [
+        "elderly man",
+        "yaşlı adam"
+      ],
+      [
+        "by the window",
+        "pencere kenarında"
+      ],
+      [
+        "slipped from his hand",
+        "elinden kaydı"
+      ],
+      [
+        "fell onto the floor",
+        "yere düştü"
+      ],
+      [
+        "picked it up",
+        "yerden aldı"
+      ],
+      [
+        "hands were shaking",
+        "elleri titriyordu"
+      ],
+      [
+        "lived abroad",
+        "yurt dışında yaşıyordu"
+      ],
+      [
+        "had not spoken",
+        "konuşmamışlardı"
+      ],
+      [
         "video call",
-        "görüntülü görüşme"
+        "görüntülü arama"
+      ],
+      [
+        "admitted",
+        "kabul etti"
+      ],
+      [
+        "unsure how to use",
+        "nasıl kullanacağından emin değil"
+      ],
+      [
+        "patiently showed him",
+        "ona sabırla gösterdi"
+      ],
+      [
+        "face brightened",
+        "yüzü aydınlandı"
       ]
     ],
     "focus": "Simple Past · offering help",
     "questions": [
       {
-        "q": "Where did Nora go every morning?",
+        "q": "What had Nora begun to do before the rainy Tuesday?",
         "a": [
-          "To the library",
-          "To the hospital",
-          "To the market"
+          "Recognise the man who travelled on her bus.",
+          "Write letters to the man's daughter.",
+          "Sit in the seat beside the driver."
         ],
         "c": 0,
-        "why": "Nora'nın her sabah otobüsle kütüphaneye gittiği ilk cümlede belirtiliyor."
+        "why": "Aynı otobüste sık gördüğü yaşlı adamı tanımaya başlamıştı."
       },
       {
-        "q": "What fell onto the floor?",
+        "q": "What happened to the letter when the bus stopped suddenly?",
         "a": [
-          "A phone",
-          "A letter",
-          "A ticket"
-        ],
-        "c": 1,
-        "why": "Otobüs durduğunda adamın elindeki mektup yere düşüyor."
-      },
-      {
-        "q": "What did Nora offer to do?",
-        "a": [
-          "Write a letter",
-          "Buy a ticket",
-          "Help him make a video call"
-        ],
-        "c": 2,
-        "why": "Nora, adamın kızıyla görüntülü konuşmasına yardım etmeyi öneriyor."
-      },
-      {
-        "q": "Which seat did the old man usually choose?",
-        "a": [
-          "The seat by the window",
-          "The seat near the door",
-          "The front seat"
+          "It slipped from the man's hand and fell to the floor.",
+          "The man put it in his pocket.",
+          "Another passenger took it."
         ],
         "c": 0,
-        "why": "Yaşlı adam her sabah pencere kenarında oturuyordu."
+        "why": "Mektup adamın elinden kayarak yere düştü."
       },
       {
-        "q": "What did Nora notice about the letter?",
+        "q": "Why were the man's hands shaking?",
         "a": [
-          "He held it but did not read it",
-          "It was addressed to Nora",
-          "It was wet from the rain"
+          "The letter and the situation seemed emotional for him.",
+          "He was carrying a heavy suitcase.",
+          "The bus was extremely cold."
         ],
         "c": 0,
-        "why": "Adam mektubu tutuyor ama hiç okumuyordu."
+        "why": "Kızından gelen mektup ve uzun süredir konuşmamış olmaları onu duygulandırmıştı."
       },
       {
-        "q": "What happened when the bus stopped?",
+        "q": "How long had the man and his daughter not spoken?",
         "a": [
-          "The letter fell to the floor",
-          "The man left the bus",
-          "Nora dropped her bag"
+          "Nearly three years.",
+          "A few weeks.",
+          "More than ten years."
         ],
         "c": 0,
-        "why": "Otobüs durunca mektup yere düştü."
+        "why": "Metinde neredeyse üç yıldır konuşmadıkları belirtiliyor."
       },
       {
-        "q": "Who had sent the letter?",
+        "q": "Why had the man not tried a video call?",
         "a": [
-          "The man's daughter",
-          "The man's neighbour",
-          "Nora's friend"
+          "He was unsure how to use one.",
+          "He did not own a phone.",
+          "His daughter had asked him not to call."
         ],
         "c": 0,
-        "why": "Mektup uzakta yaşayan kızından gelmişti."
+        "why": "Görüntülü aramanın nasıl kullanılacağını bilmiyordu."
       },
       {
-        "q": "How long had the man not seen his daughter?",
+        "q": "What does 'lived abroad' mean?",
         "a": [
-          "Three years",
-          "One year",
-          "Five years"
+          "Lived in another country.",
+          "Lived in the countryside.",
+          "Lived far from the bus stop."
         ],
         "c": 0,
-        "why": "Adam kızını üç yıldır görmemişti."
+        "why": "Abroad, başka bir ülkede yaşamak anlamına gelir."
       },
       {
-        "q": "What did Nora suggest?",
+        "q": "What did Nora do after the man admitted he needed help?",
         "a": [
-          "Making a video call",
-          "Taking another bus",
-          "Writing to the library"
+          "She patiently showed him how to make a video call.",
+          "She wrote a reply to the letter.",
+          "She called the bus company."
         ],
         "c": 0,
-        "why": "Nora, kızıyla görüntülü görüşmesine yardım etmeyi önerdi."
+        "why": "Telefonunda görüntülü aramanın nasıl yapıldığını gösterdi."
       },
       {
-        "q": "How did the man react to Nora's suggestion?",
+        "q": "What happened when the man's daughter answered?",
         "a": [
-          "His face brightened",
-          "He became angry",
-          "He left immediately"
+          "His face brightened.",
+          "He ended the call immediately.",
+          "He left the bus."
         ],
         "c": 0,
-        "why": "Görüntülü arama önerisiyle yüzü birden aydınlandı."
+        "why": "Kızı cevaplayınca adamın yüzü aydınlandı."
+      },
+      {
+        "q": "Which sequence matches the events?",
+        "a": [
+          "The letter fell, Nora picked it up, and she helped him make a call.",
+          "Nora called the daughter, the letter fell, and the man got off.",
+          "The man missed his stop, wrote a letter, and called Nora."
+        ],
+        "c": 0,
+        "why": "Olaylar mektubun düşmesi, Nora'nın alması ve görüntülü aramaya yardım etmesi sırasıyla gerçekleşti."
+      },
+      {
+        "q": "What is the main message of the story?",
+        "a": [
+          "A little patience and practical help can reconnect people.",
+          "Technology always makes communication difficult.",
+          "Strangers should not speak to one another on buses."
+        ],
+        "c": 0,
+        "why": "Nora'nın küçük yardımı, baba ile kızının yeniden iletişim kurmasını sağladı."
       }
     ],
     "prompt": "Bir yabancıya yardım ettiğin veya yardım teklif ettiğin bir anı İngilizce anlat.",
@@ -1957,127 +2093,167 @@ window.A2_STORIES = [
     "unit": "Family",
     "type": "Hikâye",
     "title": "A Recipe from Grandmother",
-    "text": "Ella moved into her first flat. She was happy, but cooking was new for her. One evening, she made her grandmother’s vegetable soup. She read the recipe, but the soup did not taste right. Ella called her grandmother. “Tell me what you did,” her grandmother said. Ella told her each step. Then her grandmother laughed. Ella forgot the garlic and put in too much water. The next evening, Ella made the soup again. This time, it tasted like home.",
-    "tr": "Ella ilk dairesine taşındı. Mutluydu ama yemek yapmak onun için yeniydi. Bir akşam büyükannesinin sebze çorbasını yaptı. Tarifi okudu ama çorbanın tadı doğru değildi. Büyükannesini aradı. Büyükannesi, “Ne yaptığını bana anlat,” dedi. Ella her adımı anlattı. Sonra büyükannesi güldü. Ella sarımsağı unutmuş ve çok fazla su koymuştu. Ertesi akşam çorbayı yeniden yaptı. Bu kez tadı evdeki gibiydi.",
+    "text": "Ella had recently moved into her first flat and wanted to cook something that reminded her of home. She chose her grandmother’s vegetable soup, carefully following the recipe. But when she tasted it, the flavour was strangely weak. She called her grandmother and described each step, from chopping the vegetables to adding the water. Her grandmother listened without interrupting. Then she asked one question: “Did you put in the garlic?” Ella checked the counter and realised she had left it beside the chopping board. She had also added far too much water. The next evening, she tried again, this time measuring the ingredients more carefully. The soup tasted just as she remembered, and she finally understood why her grandmother never rushed the preparation.",
+    "tr": "Ella kısa süre önce ilk dairesine taşınmıştı ve ona evini hatırlatacak bir yemek yapmak istiyordu. Büyükannesinin sebze çorbasını seçti ve tarifi dikkatle takip etti. Ancak tadına baktığında lezzetinin tuhaf biçimde zayıf olduğunu fark etti. Sebzeleri doğramaktan suyu eklemeye kadar her aşamayı büyükannesine anlattı. Büyükannesi sözünü kesmeden dinledi. Sonra tek bir soru sordu: “Sarımsağı koydun mu?” Ella tezgâhı kontrol etti ve sarımsağı kesme tahtasının yanında bıraktığını fark etti. Ayrıca gereğinden çok fazla su eklemişti. Ertesi akşam yeniden denedi; bu kez malzemeleri daha dikkatli ölçtü. Çorbanın tadı hatırladığı gibiydi. Sonunda büyükannesinin hazırlık aşamasında neden hiç acele etmediğini anladı.",
     "words": [
+      [
+        "moved into",
+        "...e taşındı"
+      ],
+      [
+        "reminded her of home",
+        "ona evini hatırlattı"
+      ],
+      [
+        "vegetable soup",
+        "sebze çorbası"
+      ],
+      [
+        "carefully following",
+        "dikkatle takip ederek"
+      ],
       [
         "recipe",
         "yemek tarifi"
       ],
       [
-        "taste right",
-        "tadı doğru olmak"
+        "flavour",
+        "lezzet"
       ],
       [
-        "each step",
-        "her aşama"
+        "strangely weak",
+        "tuhaf biçimde zayıf"
       ],
       [
-        "step",
-        "adım; aşama"
+        "described each step",
+        "her aşamayı anlattı"
+      ],
+      [
+        "chopping the vegetables",
+        "sebzeleri doğramak"
+      ],
+      [
+        "realised",
+        "fark etti"
+      ],
+      [
+        "chopping board",
+        "kesme tahtası"
+      ],
+      [
+        "far too much water",
+        "gereğinden çok fazla su"
+      ],
+      [
+        "measuring the ingredients",
+        "malzemeleri ölçmek"
+      ],
+      [
+        "preparation",
+        "hazırlık"
       ]
     ],
     "focus": "Simple Past · food and instructions",
     "questions": [
       {
-        "q": "Why was Ella excited at first?",
+        "q": "Why did Ella choose her grandmother's vegetable soup?",
         "a": [
-          "She had bought a car.",
-          "She was moving into her first flat.",
-          "She was going on holiday."
-        ],
-        "c": 1,
-        "why": "Öykünün başında ilk dairesine taşındığı için heyecanlı olduğu söyleniyor."
-      },
-      {
-        "q": "Why did the soup taste different?",
-        "a": [
-          "She forgot the garlic and used too much water.",
-          "She cooked it outside.",
-          "Her grandmother changed the recipe."
+          "She wanted to make something that reminded her of home.",
+          "It was the quickest meal she knew.",
+          "Her new neighbours had requested it."
         ],
         "c": 0,
-        "why": "Büyükannesi iki hatayı açıkça söylüyor: sarımsağı unutmak ve fazla su koymak."
+        "why": "Çorba ona evini hatırlatıyordu."
       },
       {
-        "q": "How did the kitchen smell the next evening?",
+        "q": "What was wrong with the first soup?",
         "a": [
-          "Like a restaurant",
-          "Like the sea",
-          "Like home"
-        ],
-        "c": 2,
-        "why": "Son cümlede mutfağın ev gibi koktuğu anlatılıyor."
-      },
-      {
-        "q": "What did Ella discover after moving into her flat?",
-        "a": [
-          "Cooking was harder than she expected",
-          "Living alone was too expensive",
-          "The kitchen was too small"
+          "Its flavour was strangely weak.",
+          "It was too spicy.",
+          "The vegetables were still frozen."
         ],
         "c": 0,
-        "why": "Ella tek başına yaşamanın yanında yemek yapmanın da beklediğinden zor olduğunu gördü."
+        "why": "Çorbanın lezzeti beklediğinden daha zayıftı."
       },
       {
-        "q": "Which dish did Ella try to prepare?",
+        "q": "Why did her grandmother ask Ella to describe each step?",
         "a": [
-          "Her grandmother's vegetable soup",
-          "A chocolate cake",
-          "A pasta dish"
+          "She wanted to work out where the recipe had gone wrong.",
+          "She had forgotten how to make the soup.",
+          "She wanted Ella to write a shopping list."
         ],
         "c": 0,
-        "why": "Büyükannesinin yaptığı sebze çorbasını hazırlamaya çalıştı."
+        "why": "Hatanın hangi aşamada yapıldığını anlamak istiyordu."
       },
       {
-        "q": "How did Ella follow the recipe?",
+        "q": "Which ingredient had Ella left beside the chopping board?",
         "a": [
-          "Carefully",
-          "Without reading it",
-          "With help from a friend"
+          "Garlic.",
+          "Carrots.",
+          "Salt."
         ],
         "c": 0,
-        "why": "Tarifi dikkatlice takip etti."
+        "why": "Sarımsağı eklemeyi unutmuştu."
       },
       {
-        "q": "What did Ella do when the soup tasted different?",
+        "q": "What other mistake had Ella made?",
         "a": [
-          "She called her grandmother",
-          "She threw it away",
-          "She ordered dinner"
+          "She had added far too much water.",
+          "She had cooked the soup for too long.",
+          "She had used the wrong saucepan."
         ],
         "c": 0,
-        "why": "Hayal kırıklığı yaşayınca büyükannesini aradı."
+        "why": "Tarifte gerekenden çok daha fazla su kullanmıştı."
       },
       {
-        "q": "What did her grandmother ask her to do?",
+        "q": "What does 'flavour' refer to here?",
         "a": [
-          "Describe every step",
-          "Buy a new saucepan",
-          "Send a photograph"
+          "The taste of the soup.",
+          "The colour of the vegetables.",
+          "The smell of the kitchen."
         ],
         "c": 0,
-        "why": "Yeni tarif vermek yerine her adımı anlatmasını istedi."
+        "why": "Flavour bu bağlamda yemeğin tadı/lezzetidir."
       },
       {
-        "q": "Which ingredient had Ella forgotten?",
+        "q": "How did Ella change her approach the next evening?",
         "a": [
-          "Garlic",
-          "Carrots",
-          "Salt"
+          "She measured the ingredients more carefully.",
+          "She used a completely different recipe.",
+          "She asked a neighbour to cook for her."
         ],
         "c": 0,
-        "why": "Büyükannesi sarımsağı unuttuğunu söyledi."
+        "why": "Malzemeleri bu kez daha dikkatli ölçtü."
       },
       {
-        "q": "What had Ella added too much of?",
+        "q": "What does the story suggest about the grandmother's cooking?",
         "a": [
-          "Water",
-          "Oil",
-          "Pepper"
+          "She takes her time and pays attention to preparation.",
+          "She never measures ingredients.",
+          "She always changes traditional recipes."
         ],
         "c": 0,
-        "why": "Çorbaya fazla su eklemişti."
+        "why": "Büyükannesi hazırlık sürecini aceleye getirmiyor."
+      },
+      {
+        "q": "Which event happened immediately before Ella realised her mistake?",
+        "a": [
+          "She checked the counter.",
+          "She tasted the soup.",
+          "She called her grandmother."
+        ],
+        "c": 0,
+        "why": "Önce tezgâhı kontrol etti, ardından sarımsağı unuttuğunu fark etti."
+      },
+      {
+        "q": "What is the main idea of the story?",
+        "a": [
+          "Careful preparation and learning from mistakes improve a result.",
+          "Traditional recipes are always difficult to follow.",
+          "Cooking is easier when you avoid asking for advice."
+        ],
+        "c": 0,
+        "why": "Ella hatasını anlayıp daha dikkatli çalışarak istediği sonucu elde etti."
       }
     ],
     "prompt": "Ailenden öğrendiğin bir yemek, alışkanlık veya beceriyi anlat.",
@@ -2087,110 +2263,167 @@ window.A2_STORIES = [
     "unit": "Small decisions",
     "type": "Hikâye",
     "title": "The Umbrella on the Train",
-    "text": "Daniel was late, so he ran to catch the train. He sat in an empty seat. A woman sat near him and put a blue umbrella by the door. At the next station, she got off and left the umbrella. Daniel picked it up. He saw a name on the handle. It was the name of a school near his office. At lunch time, he took the umbrella to the school. A teacher knew the umbrella and thanked him. Daniel was glad. He had found the owner.",
-    "tr": "Daniel geç kalmıştı, bu yüzden trene yetişmek için koştu. Boş bir koltuğa oturdu. Bir kadın yanına oturdu ve mavi şemsiyesini kapının yanına koydu. Bir sonraki istasyonda indi ve şemsiyesini unuttu. Daniel şemsiyeyi aldı. Sapında bir isim gördü. Bu, ofisinin yakınındaki bir okulun adıydı. Öğle yemeği saatinde şemsiyeyi okula götürdü. Bir öğretmen şemsiyeyi tanıdı ve ona teşekkür etti. Daniel sevindi. Şemsiyenin sahibini bulmuştu.",
-    "words": [],
+    "text": "Daniel was running late for work when he caught the train. He found an empty seat near the door and noticed a woman placing a blue umbrella beside it. At the next station, she got off in a hurry and left the umbrella behind. Daniel picked it up, hoping to return it before she disappeared into the crowd, but the doors had already closed. A small label attached to the handle showed the name of a school near his office. At lunchtime, he took the umbrella to the school reception. A teacher recognised it immediately: one of the parents had reported it missing that morning. Daniel left his details in case the owner wanted to thank him. He was pleased that a small effort had prevented the umbrella from being lost for good.",
+    "tr": "Daniel trene yetiştiğinde işe geç kalıyordu. Kapının yakınında boş bir koltuk buldu ve bir kadının mavi şemsiyesini yanına bıraktığını fark etti. Bir sonraki istasyonda kadın aceleyle indi ve şemsiyeyi geride bıraktı. Daniel şemsiyeyi alıp kadın kalabalığın içinde kaybolmadan önce geri vermeyi umdu; ancak kapılar çoktan kapanmıştı. Sapına iliştirilmiş küçük bir etikette ofisinin yakınındaki bir okulun adı yazıyordu. Öğle arasında şemsiyeyi okulun danışmasına götürdü. Bir öğretmen onu hemen tanıdı: Velilerden biri o sabah şemsiyeyi kayıp olarak bildirmişti. Sahibi kendisine teşekkür etmek isterse diye iletişim bilgilerini bıraktı. Küçük bir çabanın şemsiyenin tamamen kaybolmasını önlemiş olmasından memnundu.",
+    "words": [
+      [
+        "running late",
+        "geç kalıyor olmak"
+      ],
+      [
+        "caught the train",
+        "trene yetişti"
+      ],
+      [
+        "empty seat",
+        "boş koltuk"
+      ],
+      [
+        "noticed",
+        "fark etti"
+      ],
+      [
+        "got off in a hurry",
+        "aceleyle indi"
+      ],
+      [
+        "left the umbrella behind",
+        "şemsiyeyi geride bıraktı"
+      ],
+      [
+        "picked it up",
+        "onu yerden aldı"
+      ],
+      [
+        "disappeared into the crowd",
+        "kalabalığın içinde kayboldu"
+      ],
+      [
+        "label attached to the handle",
+        "sapına iliştirilmiş etiket"
+      ],
+      [
+        "school reception",
+        "okul danışması"
+      ],
+      [
+        "recognised",
+        "tanıdı"
+      ],
+      [
+        "reported it missing",
+        "kayıp olarak bildirdi"
+      ],
+      [
+        "left his details",
+        "iletişim bilgilerini bıraktı"
+      ],
+      [
+        "prevented the umbrella from being lost",
+        "şemsiyenin kaybolmasını önledi"
+      ]
+    ],
     "focus": "Simple Past · lost property",
     "questions": [
       {
-        "q": "Why did Daniel choose the first empty seat?",
+        "q": "Why was Daniel in a hurry that morning?",
         "a": [
-          "He was already late.",
-          "He wanted to sleep.",
-          "The train was empty."
+          "He was running late for work.",
+          "He had forgotten his umbrella.",
+          "He was meeting the woman at the station."
         ],
         "c": 0,
-        "why": "Daniel trene geç kaldığı için ilk boş koltuğa oturuyor."
+        "why": "Daniel işe geç kalıyordu."
       },
       {
-        "q": "Where was the name written?",
+        "q": "Where did the woman leave the umbrella?",
         "a": [
-          "On the ticket",
-          "On the umbrella handle",
-          "On the train door"
+          "Beside her seat near the train door.",
+          "On the luggage rack.",
+          "On the station platform."
         ],
-        "c": 1,
-        "why": "İsim şemsiyenin sapında yazılıydı."
+        "c": 0,
+        "why": "Şemsiyesini kapının yanındaki koltuğun dibine bıraktı."
+      },
+      {
+        "q": "Why couldn't Daniel return the umbrella to the woman immediately?",
+        "a": [
+          "The train doors had already closed.",
+          "He did not notice the umbrella until the final station.",
+          "The woman had taken his bag by mistake."
+        ],
+        "c": 0,
+        "why": "Kadın indikten sonra kapılar kapanmıştı."
+      },
+      {
+        "q": "What information was written on the label?",
+        "a": [
+          "The name of a school near Daniel's office.",
+          "The woman's home address.",
+          "The train's destination."
+        ],
+        "c": 0,
+        "why": "Etikette Daniel'in ofisinin yakınındaki okulun adı vardı."
       },
       {
         "q": "Where did Daniel take the umbrella?",
         "a": [
-          "To a school",
-          "To a shop",
-          "To the police station"
+          "To the school reception.",
+          "To his office manager.",
+          "To the train station's lost-property office."
         ],
         "c": 0,
-        "why": "Sapta okulun adı yazdığı için şemsiyeyi o okula götürüyor."
-      },
-      {
-        "q": "Why was Daniel in a hurry?",
-        "a": [
-          "He was already late",
-          "He was meeting a friend",
-          "He was carrying heavy bags"
-        ],
-        "c": 0,
-        "why": "Trene koştuğuna göre zaten geç kalmıştı."
-      },
-      {
-        "q": "Where did the woman put her umbrella?",
-        "a": [
-          "Beside the door",
-          "Under her seat",
-          "On the luggage rack"
-        ],
-        "c": 0,
-        "why": "Kadın mavi şemsiyeyi kapının yanına bıraktı."
-      },
-      {
-        "q": "When did the woman leave the train?",
-        "a": [
-          "At the next station",
-          "At the final station",
-          "Before the train moved"
-        ],
-        "c": 0,
-        "why": "Bir sonraki istasyonda aceleyle indi."
-      },
-      {
-        "q": "Why couldn't Daniel return the umbrella immediately?",
-        "a": [
-          "The train had begun to move",
-          "He did not see it",
-          "The woman was still on the train"
-        ],
-        "c": 0,
-        "why": "Şemsiyeyi fark ettiğinde tren hareket etmeye başlamıştı."
-      },
-      {
-        "q": "What detail helped Daniel find the owner?",
-        "a": [
-          "A name on the handle",
-          "A phone number on the seat",
-          "A ticket inside the umbrella"
-        ],
-        "c": 0,
-        "why": "Şemsiyenin sapında bir isim yazıyordu."
-      },
-      {
-        "q": "Where was the school?",
-        "a": [
-          "Near Daniel's office",
-          "Near the train station",
-          "Beside his home"
-        ],
-        "c": 0,
-        "why": "Sapta yazan okul, Daniel'in ofisinin yakınındaydı."
+        "why": "Öğle arasında şemsiyeyi okulun danışmasına götürdü."
       },
       {
         "q": "Who recognised the umbrella?",
         "a": [
-          "A teacher",
-          "A train driver",
-          "A shop assistant"
+          "A teacher.",
+          "A train driver.",
+          "A shop assistant."
         ],
         "c": 0,
-        "why": "Şemsiyeyi okulda bir öğretmen hemen tanıdı."
+        "why": "Okuldaki bir öğretmen şemsiyeyi hemen tanıdı."
+      },
+      {
+        "q": "What does 'reported it missing' mean?",
+        "a": [
+          "Told someone officially that it had been lost.",
+          "Asked someone to repair it.",
+          "Said that it did not belong to the school."
+        ],
+        "c": 0,
+        "why": "Bir eşyanın kaybolduğunu ilgili kişiye bildirmek anlamına gelir."
+      },
+      {
+        "q": "Why did Daniel leave his details at the school?",
+        "a": [
+          "So the owner could contact him if they wanted to thank him.",
+          "So the school could send him a replacement umbrella.",
+          "So he could collect a reward."
+        ],
+        "c": 0,
+        "why": "Şemsiyenin sahibi teşekkür etmek isterse kendisine ulaşabilsin diye iletişim bilgilerini bıraktı."
+      },
+      {
+        "q": "Which event happened first?",
+        "a": [
+          "The woman got off the train.",
+          "Daniel took the umbrella to the school.",
+          "A teacher recognised the umbrella."
+        ],
+        "c": 0,
+        "why": "Önce kadın trenden indi; diğer olaylar daha sonra oldu."
+      },
+      {
+        "q": "What is the main idea of the story?",
+        "a": [
+          "A small, thoughtful action can prevent someone from losing something important.",
+          "People should leave their belongings on trains.",
+          "It is impossible to return lost property."
+        ],
+        "c": 0,
+        "why": "Daniel'in küçük çabası, bir eşyanın kaybolmasını önledi."
       }
     ],
     "prompt": "Bulduğun bir eşyayı sahibine ulaştırmak için neler yapacağını anlat.",
