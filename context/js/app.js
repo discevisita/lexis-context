@@ -1,0 +1,175 @@
+(function(){
+  function activatePage(id){
+    const target=document.getElementById(id);
+    if(!target||!target.classList.contains("page")) return;
+    document.querySelectorAll(".page").forEach(section=>section.classList.toggle("hidden",section!==target));
+    document.querySelectorAll("#tabs [data-page]").forEach(button=>button.classList.toggle("active",button.dataset.page===id));
+    if(id==="progress"&&typeof window.renderProgress==="function") window.renderProgress();
+  }
+  document.addEventListener("click",function(event){
+    const tab=event.target.closest("#tabs [data-page]");
+    if(tab){activatePage(tab.dataset.page);return;}
+    const shortcut=event.target.closest("[data-go]");
+    if(shortcut) activatePage(shortcut.dataset.go);
+  });
+})();
+
+/* ---- Next original inline script ---- */
+
+const lessons=window.A2_STORIES;
+window.getSharedStoryTerm=function(item){return typeof item==="string"?item:item[0]};
+window.getSharedStoryMeaning=function(item){
+ const term=window.getSharedStoryTerm(item);
+ const entry=window.LEXIS_SHARED_DB&&window.LEXIS_SHARED_DB.getVocabulary(term);
+ return entry?entry.meaning:(Array.isArray(item)?item[1]:"Anlam henüz eklenmedi");
+};
+if(Array.isArray(lessons)){
+ lessons.forEach(story=>{
+  if(!Array.isArray(story.questions)) return;
+  story.questions.forEach(question=>{
+   if(typeof question.c==="string"&&Array.isArray(question.a)){
+    const correctText=question.c;
+    const correctIndex=question.a.findIndex(option=>String(option).trim().toLowerCase()===correctText.trim().toLowerCase());
+    if(correctIndex>=0){
+     question.c=correctIndex;
+     if(typeof question.why==="number") question.why="Doğru cevap: "+correctText;
+    }
+   }
+  });
+ });
+}
+let state={read:0,correct:0,answered:0,readDone:[],days:[],doneToday:[]};try{state={...state,...((window.LEARNING_PLATFORM_DB&&window.LEARNING_PLATFORM_DB.getModule("context"))||JSON.parse(localStorage.getItem("coach-state")||"{}"))}}catch(e){}if(!Array.isArray(state.readDone))state.readDone=[];if(!Array.isArray(state.days))state.days=[];if(!Array.isArray(state.doneToday))state.doneToday=[];if(!state.levelTrack||typeof state.levelTrack!=="object")state.levelTrack={reads:[],answered:0,correct:0};if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];if(!Number.isFinite(state.levelTrack.answered))state.levelTrack.answered=0;if(!Number.isFinite(state.levelTrack.correct))state.levelTrack.correct=0;
+const $=id=>document.getElementById(id);function save(){if(window.LEARNING_PLATFORM_DB)window.LEARNING_PLATFORM_DB.setModule("context",state);else localStorage.setItem("coach-state",JSON.stringify(state))}
+function today(){return new Date().toISOString().slice(0,10)}function touch(){if(!state.days.includes(today()))state.days.push(today());save()}
+function level(){const t=state.levelTrack,reads=t.reads.length,answered=t.answered,accuracy=answered?t.correct/answered:0;if(reads>=20&&answered>=35&&accuracy>=.80)return "B1+";if(reads>=12&&answered>=20&&accuracy>=.75)return "B1";if(reads>=5&&answered>=8&&accuracy>=.65)return "A2+";return "A2 Başlangıç"}
+function levelProgress(){const t=state.levelTrack,reads=t.reads.length,answered=t.answered,accuracy=answered?t.correct/answered:0;const current=level();if(current==="B1+")return {pct:100,detail:"B1+ düzeyine ulaştın."};let r,a,p,next;if(current==="A2 Başlangıç"){r=5;a=8;p=.65;next="A2+"}else if(current==="A2+"){r=12;a=20;p=.75;next="B1"}else{r=20;a=35;p=.80;next="B1+"}const pct=Math.round(Math.min(reads/r,answered/a,accuracy/p)*100);return {pct:Math.max(0,Math.min(99,pct)),detail:next+" için "+reads+"/"+r+" yeni okuma, "+answered+"/"+a+" yeni test sorusu ve %"+Math.round(accuracy*100)+" başarı (hedef %"+Math.round(p*100)+")"} }
+function page(p){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("hidden",x.id!==p));document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("active",x.dataset.page===p));if(p==="progress")renderProgress()}
+function markTask(k){const key=today()+":"+k;if(!state.doneToday.includes(key))state.doneToday.push(key);save()}
+function speakVocabWord(word){if(!("speechSynthesis" in window))return;storySpeechRun++;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(word);u.lang="en-US";u.rate=0.89;u.pitch=1.0;const voice=chooseEnglishVoice();if(voice)u.voice=voice;window.speechSynthesis.speak(u)}
+function renderRead(){const l=lessons[state.read%lessons.length];$("readMeta").textContent="Öykü "+(state.read+1)+" / "+lessons.length+" · "+l.level+" · "+l.text.split(" ").length+" kelime";$("readTitle").textContent=l.title;
+ $("readText").textContent=l.text;
+ $("readMeta").textContent="Metin "+(state.read+1)+" · "+l.text.split(" ").length+" kelime";$("readText").textContent=l.text;$("readTranslation").textContent=l.tr;$("readTranslation").style.display="none";$("showTranslation").textContent="Türkçe çeviriyi göster";const vocab=$("vocab");vocab.innerHTML="";l.words.forEach(w=>{const word=window.getSharedStoryTerm(w);const button=document.createElement("button");button.type="button";button.className="word vocab-word";button.setAttribute("aria-label",word+" kelimesini İngilizce dinle");const term=document.createElement("b");term.textContent=word;const meaning=document.createElement("span");meaning.textContent=window.getSharedStoryMeaning(w);button.append(term,meaning);button.addEventListener("click",()=>speakVocabWord(word));vocab.appendChild(button)})}
+function renderProgress(){}
+function chooseEnglishVoice(){
+ const voices=window.speechSynthesis.getVoices();
+ const english=voices.filter(v=>/^en(-|$)/i.test(v.lang));
+ if(!english.length)return null;
+ const samantha=english.find(v=>/^samantha$/i.test(v.name)&&/^en-us$/i.test(v.lang));
+ if(samantha)return samantha;
+ const alternatives=english.filter(v=>!/^karen$/i.test(v.name));
+ return alternatives.find(v=>/^en-us$/i.test(v.lang))||alternatives[0]||english[0];
+}
+let storySpeechRun=0;
+function speakEnglishWithPauses(text,pauseMs=650){const run=++storySpeechRun;window.speechSynthesis.cancel();const parts=text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[text];const voice=chooseEnglishVoice();let i=0;function next(){if(run!==storySpeechRun||i>=parts.length)return;const part=parts[i++].trim();if(!part){next();return;}const u=new SpeechSynthesisUtterance(part);u.lang="en-US";u.rate=0.89;u.pitch=1.0;if(voice)u.voice=voice;u.onend=()=>{if(run===storySpeechRun){if(i<parts.length)setTimeout(next,pauseMs);}};window.speechSynthesis.speak(u)}next()}
+let storyAudio=null;
+$("listenStory").onclick=()=>{
+ const current=lessons[state.read%lessons.length];
+ if(current.audioFile){
+   if(storyAudio){storyAudio.pause();storyAudio.currentTime=0;}
+   storyAudio=new Audio(current.audioFile);
+   storyAudio.play().catch(()=>{$("readMeta").textContent="Ses dosyası açılamadı. Dosyanın uygulamaya yüklendiğini kontrol et.";});
+   return;
+ }
+ if(!("speechSynthesis" in window)){ $("readMeta").textContent="Bu tarayıcı seslendirmeyi desteklemiyor."; return;}
+ speakEnglishWithPauses(current.text,700)
+};
+$("stopStory").onclick=()=>{storySpeechRun++;if("speechSynthesis" in window)window.speechSynthesis.cancel()};
+$("showTranslation").onclick=()=>{const el=$("readTranslation");const show=el.style.display==="none";el.style.display=show?"block":"none";$("showTranslation").textContent=show?"Çeviriyi gizle":"Türkçe çeviriyi göster"};
+$("nextRead").onclick=()=>{if(!state.readDone.includes(state.read))state.readDone.push(state.read);if(!state.levelTrack.reads.includes(state.read))state.levelTrack.reads.push(state.read);state.read=(state.read+1)%lessons.length;markTask("read");touch();save();renderRead()};
+$("prevRead").onclick=()=>{state.read=(state.read-1+lessons.length)%lessons.length;renderRead()};
+$("prevReadTop").onclick=()=>{$("prevRead").click()};
+$("nextReadTop").onclick=()=>{$("nextRead").click()};
+
+
+
+// Öykü ekranının ilk çizimi aşağıdaki renderStory fonksiyonunda yapılır.
+
+/* ---- Next original inline script ---- */
+
+(function(){
+
+const $=id=>document.getElementById(id);
+function renderStory(){
+ const picker=$("storyPicker");
+ picker.replaceChildren();for(let i=0;i<lessons.length;i++){const story=lessons[i];const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+story.title+" · "+story.level;picker.append(option)}picker.onchange=()=>{state.read=Number(picker.value);save();renderRead()};
+ state.read=((Number(state.read)||0)%lessons.length+lessons.length)%lessons.length;
+ picker.value=String(state.read);
+ const l=lessons[state.read];
+ $("readMeta").textContent="Öykü "+(state.read+1)+" / "+lessons.length+" · "+l.text.trim().split(/\s+/).filter(Boolean).length+" kelime";
+ const levelCode=String(l.level||"A2").toUpperCase().replace(/\s+.*/,"");
+ $("storyLevelBadge").textContent=levelCode;
+ $("readTitle").textContent=l.title;
+ $("readText").textContent=l.text;
+ 
+ $("readTranslation").textContent=l.tr;
+ $("readTranslation").style.display="none";
+ $("showTranslation").textContent="Türkçe çeviriyi göster";
+ const vocab=$("vocab");vocab.replaceChildren();
+ try{
+  const words=Array.isArray(l.words)?l.words:[];
+  const storyText=String(l.text||"").toLocaleLowerCase("en");
+  const orderedWords=words.map((w,i)=>{const term=window.getSharedStoryTerm(w);return {w,term,i,pos:storyText.indexOf(String(term).toLocaleLowerCase("en"))}}).sort((a,b)=>{const ap=a.pos<0?Number.MAX_SAFE_INTEGER:a.pos;const bp=b.pos<0?Number.MAX_SAFE_INTEGER:b.pos;return ap-bp||a.i-b.i;});
+  orderedWords.forEach(({w,term})=>{const b=document.createElement("button");b.type="button";b.className="word vocab-word";b.setAttribute("aria-label",term+" kelimesini İngilizce dinle");const a=document.createElement("b");a.textContent=term;const m=document.createElement("span");m.textContent=window.getSharedStoryMeaning(w);b.append(a,m);b.onclick=()=>speakVocabWord(term);vocab.append(b)});
+  if(!words.length)vocab.textContent="Bu hikâyenin kelime listesi yüklenemedi.";
+ }catch(error){console.error("Kelime listesi çizilemedi:",error);vocab.textContent="Kelime listesi yüklenirken hata oluştu."}
+ try{renderQuestion()}catch(error){console.error("Sorular çizilemedi:",error);$("storyQuestions").textContent="Sorular yüklenirken hata oluştu."}
+ $("nextRead").textContent=state.read===lessons.length-1?"İlk öyküye dön":"Sonraki öykü →";
+}
+function renderQuestion(){
+ const rawQuestions=lessons[state.read].questions;
+ const questions=Array.isArray(rawQuestions)?rawQuestions.filter(q=>q&&typeof q.q==="string"&&Array.isArray(q.a)&&q.a.length>=2&&Number.isInteger(Number(q.c))):[];
+ $("storyQuestionCount").textContent=questions.length+" çoktan seçmeli soru. Tüm soruları yanıtladıktan sonra testi değerlendir.";
+ const root=$("storyQuestions");root.replaceChildren();
+ if(!questions.length){root.textContent="Bu hikâyenin soruları yüklenemedi.";return;}
+ questions.forEach((q,i)=>{
+  const box=document.createElement("article");box.className="q";box.dataset.q=String(i);
+  const title=document.createElement("p");title.textContent=(i+1)+". "+q.q;box.append(title);
+  q.a.forEach((option,j)=>{const b=document.createElement("button");b.type="button";b.className="option";b.dataset.answer=String(j);b.textContent=option;b.addEventListener("click",()=>{box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");});box.append(b)});
+  const feedback=document.createElement("div");feedback.className="feedback";feedback.id="storyFeedback"+i;box.append(feedback);root.append(box);
+ });
+ $("storyFeedback").textContent="";$("storyCheck").disabled=false;$("storyCheck").textContent="Testi değerlendir";
+}
+$("storyCheck").onclick=()=>{
+ const questions=lessons[state.read].questions||[];let correct=0,answeredCount=0;
+ questions.forEach((q,i)=>{const box=$("storyQuestions").querySelector('[data-q="'+i+'"]');const selected=box.querySelector(".option.selected");const feedback=$("storyFeedback"+i);
+ if(selected){answeredCount++;const ok=Number(selected.dataset.answer)===Number(q.c);if(ok)correct++;feedback.textContent=ok?"Doğru. "+q.why:"Doğru cevap: "+q.a[q.c]+". "+q.why;feedback.style.color=ok?"var(--good)":"var(--bad)";}
+ else{feedback.textContent="Bu soruyu henüz yanıtlamadın.";feedback.style.color="var(--gold)";}
+ });
+ if(answeredCount<questions.length){$("storyFeedback").textContent="Test tamamlanmadı: "+answeredCount+"/"+questions.length+" soru yanıtlandı. Eksik soruları cevapla.";return;}
+ const score=Math.round(correct/questions.length*100);
+ if(!state.storyResults)state.storyResults={};state.storyResults[state.read]={complete:true,score,total:questions.length};
+ if(!Array.isArray(state.readDone))state.readDone=[];if(!state.readDone.includes(state.read))state.readDone.push(state.read);
+ if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];if(!state.levelTrack.reads.includes(state.read))state.levelTrack.reads.push(state.read);
+ state.answered=(state.answered||0)+questions.length;state.correct=(state.correct||0)+correct;
+ markTask("read");touch();save();
+ $("storyFeedback").textContent="Sonuç: "+correct+"/"+questions.length+" doğru · Başarı: "+score+"/100. "+(score>=70?"Çok iyi!":"Yanlış cevaplarını ve açıklamaları tekrar incele.");
+ $("storyFeedback").style.color=score>=70?"var(--good)":"var(--gold)";
+ $("storyCheck").disabled=true;$("storyCheck").textContent="Test tamamlandı";
+ $("storyQuestions").querySelectorAll(".option").forEach(b=>b.disabled=true);
+};
+$("nextRead").onclick=()=>{state.read=(state.read+1)%lessons.length;save();renderRead()};
+
+
+renderRead=renderStory;
+function navigateStory(delta){
+ const total=lessons.length;
+ if(!total)return;
+ const current=((Number(state.read)||0)%total+total)%total;
+ if(delta>0){
+
+ }
+ state.read=(current+delta+total)%total;
+ if(storyAudio){storyAudio.pause();storyAudio.currentTime=0;storyAudio=null;}
+ storySpeechRun++;
+ if("speechSynthesis" in window)window.speechSynthesis.cancel();
+ save();
+ renderStory();
+ const picker=$("storyPicker");
+ if(picker)picker.value=String(state.read);
+}
+$("prevRead").onclick=()=>navigateStory(-1);
+$("nextRead").onclick=()=>navigateStory(1);
+$("prevReadTop").onclick=()=>navigateStory(-1);
+$("nextReadTop").onclick=()=>navigateStory(1);
+renderRead();renderProgress();
+})();
