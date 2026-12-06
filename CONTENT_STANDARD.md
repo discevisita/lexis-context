@@ -256,3 +256,8 @@ The first learning app now has four primary sections: 1,532 word/verb cards, 404
 - Multi-word verb and pattern cards are ordered by the frequency of their leading lexical verb because SUBTLEX-UK's word-form table does not provide phrase frequency. This is a proxy, not an exact phrase-frequency rank; use a dedicated multi-word corpus if exact phrase ranking is later required.
 - Every release must verify that the order array has the same number of entries as the unique word-deck fronts, contains no duplicates, and covers every card. The first unfiltered card must show 1 / total, never a position inherited from the length of an incomplete priority list.
 - Source used for the current full-deck ordering: van Heuven, W.J.B., Mandera, P., Keuleers, E., & Brysbaert, M. (2014), SUBTLEX-UK, British television subtitle frequency database. Do not present the resulting display order as an exact universal ranking of all spoken British English.
+
+
+## CEFR-wide alignment policy
+
+All modules must use CEFR as a shared proficiency framework, not as a grammar-only label. See [CEFR_ALIGNMENT.md](CEFR_ALIGNMENT.md) for module-specific rules, baseline findings, priorities and release gates.
