@@ -1022,10 +1022,6 @@ window.A2_STORIES = [
         "geç saate kadar kaldı"
       ],
       [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
-      ],
-      [
         "Almost empty",
         "neredeyse bitmiş"
       ],
@@ -1851,7 +1847,7 @@ window.A2_STORIES = [
       ],
       [
         "Prepared",
-        "hazırladılar"
+        "hazırlamışlardı"
       ],
       [
         "Suggested meeting",
@@ -3875,10 +3871,6 @@ window.A2_STORIES = [
         "...in sonuna gelindiğinde"
       ],
       [
-        "Both",
-        "Her ikisi de"
-      ],
-      [
         "Mistake",
         "hata"
       ]
@@ -4574,7 +4566,7 @@ window.A2_STORIES = [
       ],
       [
         "Searched",
-        "arad"
+        "e-postasında arama yaptı"
       ],
       [
         "Cloud folder",
@@ -6447,10 +6439,6 @@ window.A2_STORIES = [
         "kart okuyucu"
       ],
       [
-        "Leave",
-        "Ayrılmak"
-      ],
-      [
         "Journey",
         "yolculuk"
       ]
@@ -6611,10 +6599,6 @@ window.A2_STORIES = [
       [
         "Expected",
         "beklemek / ummak"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ],
       [
         "Airline",
@@ -6801,10 +6785,6 @@ window.A2_STORIES = [
       [
         "Small fee",
         "küçük ücret"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ],
       [
         "Luggage",
@@ -7453,10 +7433,6 @@ window.A2_STORIES = [
       [
         "Assistant",
         "Asistan; yardımcı"
-      ],
-      [
-        "Both",
-        "Her ikisi de"
       ],
       [
         "Indoors",
@@ -8483,10 +8459,6 @@ window.A2_STORIES = [
         "otuz dakika"
       ],
       [
-        "Leave",
-        "Ayrılmak"
-      ],
-      [
         "Store",
         "saklamak"
       ],
@@ -9319,10 +9291,6 @@ window.A2_STORIES = [
       [
         "Ground",
         "Zemin; yer; toprak."
-      ],
-      [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
       ],
       [
         "Vegetarian options",
@@ -11221,10 +11189,6 @@ window.A2_STORIES = [
       [
         "Laundry bag",
         "çamaşır torbası"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ]
     ],
     "questions": [
@@ -11553,10 +11517,6 @@ window.A2_STORIES = [
       [
         "I'm afraid",
         "üzülerek belirtmeliyim"
-      ],
-      [
-        "Leave",
-        "Ayrılmak"
       ],
       [
         "International flights",
@@ -12519,10 +12479,6 @@ window.A2_STORIES = [
         "oda servisi"
       ],
       [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
-      ],
-      [
         "At midnight",
         "gece yarısında"
       ],
@@ -13224,10 +13180,6 @@ window.A2_STORIES = [
       [
         "Could not finish",
         "bitiremedi"
-      ],
-      [
-        "Finish",
-        "Tür: Temel fiil. Bitirmek"
       ]
     ],
     "focus": "Countable nouns · ordering food",
@@ -13870,10 +13822,6 @@ window.A2_STORIES = [
         "kalkış"
       ],
       [
-        "Leave",
-        "Ayrılmak"
-      ],
-      [
         "Platform four",
         "dördüncü peron"
       ],
@@ -14442,10 +14390,6 @@ window.A2_STORIES = [
       [
         "Were exchanged",
         "değiştirildi"
-      ],
-      [
-        "Both",
-        "Her ikisi de"
       ]
     ],
     "focus": "Past Simple · possessives",
@@ -15658,10 +15602,6 @@ window.A2_STORIES = [
         "Adil; makul. Ayrıca fairground/fair anlamında panayır veya fuar olabilir; bu örnekte 'adil' anlamındadır."
       ],
       [
-        "Both",
-        "Her ikisi de"
-      ],
-      [
         "Positive and negative points",
         "olumlu ve olumsuz noktalar"
       ],
@@ -15829,7 +15769,7 @@ window.A2_STORIES = [
       ],
       [
         "Discovered",
-        "keşfetti"
+        "öğrendi; fark etti"
       ],
       [
         "Same street",
@@ -16387,7 +16327,7 @@ window.A2_STORIES = [
       ],
       [
         "Prepared",
-        "hazırladılar"
+        "hazırlamışlardı"
       ],
       [
         "Photo album",
@@ -16743,7 +16683,7 @@ window.A2_STORIES = [
       ],
       [
         "Discovered",
-        "keşfetti"
+        "fark etti"
       ],
       [
         "Missing from the computer",
@@ -16763,7 +16703,7 @@ window.A2_STORIES = [
       ],
       [
         "Searched",
-        "arad"
+        "rezervasyon sisteminde yeniden arama yaptı"
       ],
       [
         "System",
@@ -16787,7 +16727,7 @@ window.A2_STORIES = [
       ],
       [
         "Prepared",
-        "hazırladılar"
+        "hazırladı"
       ],
       [
         "Key",
@@ -18180,10 +18120,6 @@ window.A2_STORIES = [
       [
         "Photography course",
         "fotoğrafçılık kursu"
-      ],
-      [
-        "Both",
-        "Her ikisi de"
       ],
       [
         "Well-known photographer",
