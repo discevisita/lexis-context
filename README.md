@@ -4,6 +4,7 @@
 
 ## Uygulamalar
 
+- [Ana Sayfa — English Learning Platform](https://discevisita.github.io/lingua/)
 - [Lexis — Kelime ve dil kalıpları](https://discevisita.github.io/lingua/lexis/)
 - [Context — Okuma ve bağlam içinde öğrenme](https://discevisita.github.io/lingua/context/)
 - [Pathway — Seviyeli ders programı ve ilerleme](https://discevisita.github.io/lingua/pathway/)
