@@ -257,5 +257,5 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 
 - Added a dedicated **had** verb card. It explains that *had* is both the Simple Past and Past Participle form of *have*, and that it functions as the auxiliary in Past Perfect when followed by a main verb in V3.
 - Updated the Past Perfect lesson note to explain the form **had + V3** and the auxiliary role of *had*.
-- The source verb collection now contains 570 records. This is a content addition, not a claim that the entire collection has completed a fresh human linguistic proofread.
+- Current source collections contain 1,131 word records, 570 verb/pattern records and 1,356 sentence records. This is a structural count, not a claim that the entire collection has completed a fresh human linguistic proofread.
 - The general content standard now prioritises contemporary, broadly understood everyday English. Region-specific vocabulary and spelling variants should be labelled rather than taught as the only correct form.
