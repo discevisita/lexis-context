@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Build the learning content around **contemporary, widely understood everyday English** rather than a regional-only or American-only course. Prioritise the language an ordinary English speaker is likely to use in conversation, travel, work and daily life.
+Build the learning content around **contemporary, widely understood everyday English** rather than a British-only or American-only course. Prioritise the language an ordinary English speaker is likely to use in conversation, travel, work and daily life.
 
 Use a broadly shared international core first. Where common usage differs by region (for example, *flat/apartment*, *lift/elevator*, *holiday/vacation* or spelling variants), label the difference briefly instead of presenting one variety as the only correct English.
 
@@ -37,7 +37,7 @@ Keep region-specific vocabulary when it is genuinely useful, but label it as reg
 - Put multi-word expressions such as **instead of**, **according to** and **in case** in the daily-expression section, not among single-word entries.
 - Include important senses, common grammatical patterns and prepositions where they change meaning.
 - Distinguish meanings that Turkish learners often confuse.
-- Use regional spelling consistently where there is a UK/US difference (for example, *colour, favourite, organised*).
+- Use one consistent spelling system in the interface and label common regional variants where useful (for example, *colour/color*, *favourite/favorite*, *organised/organized*).
 - Keep examples complete, idiomatic and plausible in everyday speech.
 
 ### Verb and phrasal-verb cards
@@ -50,7 +50,7 @@ Keep region-specific vocabulary when it is genuinely useful, but label it as reg
 ### Sentence-building patterns inside Kalıp Pratiği
 
 - Teach reusable sentence-building patterns alongside standalone expressions, but keep them identifiable under the **Cümle Kurma Yapıları** category filter.
-- Each card includes the pattern, a precise Turkish explanation, one natural regional English example, a faithful Turkish translation, CEFR level and category.
+- Each card includes the pattern, a precise Turkish explanation, one natural everyday English example, a faithful Turkish translation, CEFR level and category.
 - Avoid exact duplicate fronts; where a pattern already exists as a standalone expression, keep one card only.
 
 ### Tense cards
@@ -69,7 +69,7 @@ Keep region-specific vocabulary when it is genuinely useful, but label it as reg
 - Keep standalone conjunctions, discourse markers, fixed expressions, polite chunks and reusable travel patterns in the separate expression deck.
 - Use eight filters: conversation and everyday communication; requests and politeness; understanding and communication; opinions and reactions; plans and time; travel and everyday needs; conjunctions and linking structures; fixed expressions and prepositional patterns.
 - Every expression card must include a Turkish meaning, a natural example sentence and a faithful Turkish translation.
-- Prioritise contemporary regional usage and label formal or less conversational connectors clearly in the meaning note.
+- Prioritise contemporary everyday usage and label formal or less conversational connectors clearly in the meaning note.
 - Do not duplicate expression fronts in the word/verb or full-sentence decks.
 
 ## Translation standard for Turkish
