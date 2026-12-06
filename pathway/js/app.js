@@ -1017,4 +1017,60 @@ $("lessonDetail").addEventListener("click",e=>{
  if(play){const player=play.parentElement.querySelector("[data-speaking-playback]");if(!player.src)return;if(speakingAudio===player&&!player.paused){player.pause();play.textContent="Dinle";return;}if(speakingAudio&&speakingAudio!==player){speakingAudio.pause();}speakingAudio=player;player.currentTime=0;play.textContent="Durdur";player.onended=()=>{play.textContent="Dinle";};player.play().catch(()=>{play.textContent="Dinle";});return;}
 });
 $("lessonDetail").addEventListener("click",e=>{const back=e.target.closest("[data-return-level]");if(back){e.preventDefault();closeLesson();return;}const speak=e.target.closest("[data-speak]");if(speak){const phrase=speak.dataset.speak;if(!phrase)return;toggleLessonSpeech(speak,phrase,0.88);return;}const play=e.target.closest("[data-listen-play]");if(play){const item=listeningPractice[activeLesson]?.[Number(play.dataset.listenPlay)];if(!item)return;toggleLessonSpeech(play,item.text,0.88);return;}const transcript=e.target.closest("[data-listen-transcript]");if(transcript){const panel=$("listenTranscript"+transcript.dataset.listenTranscript);if(panel){panel.hidden=!panel.hidden;transcript.textContent=panel.hidden?"Metni göster":"Metni gizle";}return;}const answer=e.target.closest("[data-listen-answer]");if(answer){const panel=$("listenAnswer"+answer.dataset.listenAnswer);if(panel){panel.hidden=!panel.hidden;answer.textContent=panel.hidden?"Cevabı göster":"Cevabı gizle";}return;}const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
+
+const advancedPlacementItems=[
+ {area:"B1 · Koşul cümleleri",q:"If it ___ tomorrow, we'll move the meeting indoors.",o:["will rain","rains","would rain"],a:1,why:"First Conditional yapısında if bölümünde Present Simple kullanılır."},
+ {area:"B1 · Relative clauses",q:"The colleague ___ helped me is starting a new job.",o:["which","who","where"],a:1,why:"İnsanları tanımlayan relative clause içinde who kullanılır."},
+ {area:"B1 · Passive voice",q:"The new bridge ___ last year.",o:["built","was built","has build"],a:1,why:"Geçmişte tamamlanmış edilgen eylem was/were + V3 ile kurulur."},
+ {area:"B2 · Past regret",q:"I wish I ___ the instructions more carefully before I started.",o:["read","had read","would read"],a:1,why:"Geçmişte yapılmayan bir şeyden duyulan pişmanlık wish + Past Perfect ile anlatılır."},
+ {area:"B2 · Future perfect",q:"By the end of this month, we ___ the project.",o:["will complete","will have completed","are completing"],a:1,why:"Gelecekte belirli bir zamana kadar tamamlanmış olacak eylem Future Perfect ile anlatılır."}
+];
+function buildFinalAssessment(){
+ const levels=["A1","A2","B1","B2"];
+ return levels.flatMap(level=>{
+  const pool=lessons.filter(l=>l.level===level).flatMap(l=>getLessonQuiz(l).map(q=>({area:level+" · "+l.title,q:q.q,text:q.text||"",o:q.opts||q.o,a:Number(q.a),why:q.why||""}))).filter(q=>q.q&&Array.isArray(q.o)&&q.o.length>=2&&Number.isInteger(q.a));
+  const unique=pool.filter((q,i)=>pool.findIndex(x=>x.q===q.q)===i);
+  return Array.from({length:5},(_,i)=>unique[Math.min(unique.length-1,Math.floor((i+0.5)*unique.length/5))]).filter(Boolean);
+ });
+}
+let activeAssessment=null;
+function renderAssessment(type){
+ const panel=$("assessmentPanel");if(!panel)return;
+ activeAssessment=type;
+ const isPlacement=type==="placement";
+ const questions=isPlacement?[...placementItems,...advancedPlacementItems]:buildFinalAssessment();
+ panel.hidden=false;
+ panel.innerHTML='<div class="assessment-heading"><div><h3>'+(isPlacement?"Seviye tespit sınavı":"Program sonu değerlendirmesi")+'</h3><p>'+questions.length+' soru · Tüm soruları yanıtladıktan sonra sonucu görebilirsin.</p></div><button type="button" class="assessment-close" id="assessmentClose">Kapat</button></div>'+
+ questions.map((q,i)=>'<article class="assessment-question" data-assessment-q="'+i+'"><p class="assessment-area">'+(q.area||"Genel")+'</p>'+(q.text?'<div class="assessment-reading">'+q.text+'</div>':"")+'<p><b>'+(i+1)+'. '+q.q+'</b></p>'+q.o.map((option,k)=>'<button type="button" class="assessment-option" data-assessment-answer="'+k+'">'+option+'</button>').join("")+'<p class="assessment-feedback" id="assessmentFeedback'+i+'"></p></article>').join("")+
+ '<button type="button" class="btn primary" id="assessmentSubmit">Sınavı değerlendir</button><div class="assessment-result" id="assessmentResult" role="status"></div>';
+}
+$("placementStart").addEventListener("click",()=>renderAssessment("placement"));
+$("finalAssessmentStart").addEventListener("click",()=>renderAssessment("final"));
+$("assessmentPanel").addEventListener("click",event=>{
+ const close=event.target.closest("#assessmentClose");if(close){$("assessmentPanel").hidden=true;activeAssessment=null;return;}
+ const option=event.target.closest("[data-assessment-answer]");if(!option)return;
+ const card=option.closest("[data-assessment-q]");card.querySelectorAll(".assessment-option").forEach(x=>x.classList.remove("selected"));option.classList.add("selected");
+});
+$("assessmentPanel").addEventListener("click",event=>{
+ if(!event.target.closest("#assessmentSubmit"))return;
+ const questions=activeAssessment==="placement"?[...placementItems,...advancedPlacementItems]:buildFinalAssessment();
+ let correct=0,answered=0;
+ questions.forEach((q,i)=>{
+  const card=$("assessmentPanel").querySelector('[data-assessment-q="'+i+'"]');
+  const selected=card?.querySelector(".assessment-option.selected");
+  const feedback=$("assessmentFeedback"+i);
+  if(selected){answered++;const ok=Number(selected.dataset.assessmentAnswer)===Number(q.a);if(ok)correct++;feedback.textContent=ok?"Doğru. "+(q.why||""):"Doğru cevap: "+q.o[q.a]+". "+(q.why||"");feedback.classList.toggle("correct",ok);feedback.classList.toggle("incorrect",!ok);}
+  else feedback.textContent="Yanıtlanmadı.";
+ });
+ if(answered<questions.length){$("assessmentResult").textContent="Sınav tamamlanmadı: "+answered+"/"+questions.length+" soru yanıtlandı.";return;}
+ const score=Math.round(correct/questions.length*100);
+ const result=activeAssessment==="placement"?{score,correct,total:questions.length,level:correct<=5?"A1":correct<=10?"A2":correct<=15?"B1":"B2"}:{score,correct,total:questions.length,passed:score>=70};
+ progress.assessments=progress.assessments||{};
+ progress.assessments[activeAssessment]={...result,completedAt:new Date().toISOString()};
+ save();
+ $("assessmentResult").innerHTML=activeAssessment==="placement"?
+  '<h3>Yaklaşık başlangıç düzeyin: '+result.level+'</h3><p>'+correct+'/'+questions.length+' doğru · '+score+'/100</p><p>Bu sonuç kısa bir ön değerlendirmedir; derslerdeki ilerlemenle birlikte yeniden yorumlanmalıdır.</p>':
+  '<h3>'+(result.passed?"Program değerlendirmesini geçtin.":"Tekrar çalışman önerilir.")+'</h3><p>'+correct+'/'+questions.length+' doğru · '+score+'/100</p><p>'+(result.passed?"Dört seviyeden dengeli sorular içeren genel değerlendirmeyi başarıyla tamamladın.":"Eksik kaldığın seviyelerdeki dersleri ve testleri yeniden gözden geçirebilirsin.")+'</p>';
+ $("assessmentSubmit").disabled=true;
+});
 renderCourses();
