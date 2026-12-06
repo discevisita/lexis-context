@@ -108,7 +108,7 @@ For every content release:
 - Duplicate fronts: zero within the word, verb, sentence and daily-expression source collections. Pronoun fronts may repeat intentionally when the grammatical function differs.
 - Missing required fields: zero in the checked source collections.
 - All 13 tense/aspect filters remain intact: 50 examples in 12 groups and 30 in Past Perfect Continuous.
-- All 1,356 sentence records now carry editorial CEFR levels: 348 A1, 701 A2, 176 B1 and 131 B2. The sentence and tense decks sort by level without exposing a level filter; level labels are pedagogical estimates, not official CEFR certification.
+- All 1,356 sentence records now carry editorial CEFR levels: 348 A1, 701 A2, 176 B1 and 131 B2. The sentence and tense decks sort by level with the level filter removed from the interface; level labels are pedagogical estimates, not official CEFR certification.
 - All 13 tense lessons and five pronoun lessons now display CEFR levels. Pronoun cards use canonical A1/A2 tags rather than the former mixed A1–A2 label.
 - Reworked the repetitive example sets in Present Perfect, Past Perfect, Present Perfect Continuous, Past Perfect Continuous, Future Perfect and Future Perfect Continuous. The source sentence-array positions and card counts were preserved so existing learned-card indices remain aligned.
 - Added common international alternatives alongside regional terms (for example, holiday/vacation, queue/line, lift/elevator, rubbish/trash, takeaway/takeout, petrol/gas and postcode/ZIP code).
