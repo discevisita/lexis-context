@@ -27,7 +27,20 @@ const placementItems=[
 {area:"Okuma",text:"Emma lives in a small town near Manchester. She works in a bookshop from Monday to Friday. Last Saturday, she took a train to the city because she wanted to visit her cousin. They had lunch in a café and watched a film. Emma returned home at nine in the evening.",q:"Why did she go to the city?",o:["To visit her cousin","To go to work","To buy a train"],a:0,why:"Metin, kuzenini ziyaret etmek istediği için şehre gittiğini söylüyor."},
 {area:"Okuma",text:"Emma lives in a small town near Manchester. She works in a bookshop from Monday to Friday. Last Saturday, she took a train to the city because she wanted to visit her cousin. They had lunch in a café and watched a film. Emma returned home at nine in the evening.",q:"What did Emma and her cousin do after lunch?",o:["They went shopping","They watched a film","They went to work"],a:1,why:"Öğle yemeğinden sonra film izlediler."},
 {area:"Dilbilgisi",q:"I'm going to ___ my hotel online.",o:["book","booking","booked"],a:0,why:"Be going to yapısından sonra fiilin yalın hâli gelir."}
-];
+]
+placementItems.forEach((item,index)=>{item.level=([0,1,2,3,5,6,8].includes(index)?"A1":"A2");});
+placementItems.push(
+{area:"Dilbilgisi",level:"B1",q:"I wish I ___ more time to travel.",o:["have","had","will have"],a:1,why:"Şimdiki zamana ilişkin gerçekleşmemiş bir dilekte wish + Past Simple kullanılır."},
+{area:"Dilbilgisi",level:"B1",q:"The new bridge ___ last year.",o:["built","was built","has built"],a:1,why:"Geçmişte yapılan işin öznesi olan bridge edilgen yapı gerektirir: was built."},
+{area:"Dilbilgisi",level:"B1",q:"He asked me where I ___.",o:["live","lived","do I live"],a:1,why:"Dolaylı soruda normal cümle söz dizimi kullanılır; geçmişteki aktarma fiilinden sonra zaman uyumuyla lived gelir."},
+{area:"Dilbilgisi",level:"B1",q:"I've been waiting ___ eight o'clock.",o:["for","since","during"],a:1,why:"Since başlangıç noktasını, for ise süreyi belirtir."},
+{area:"Dilbilgisi",level:"B1",q:"If I had more time, I ___ another language.",o:["learn","would learn","will learn"],a:1,why:"Şimdiki/gelecekteki varsayımsal durum için If + Past Simple, would + V1 kullanılır."},
+{area:"Dilbilgisi",level:"B2",q:"If she had left earlier, she ___ the train.",o:["would catch","would have caught","had caught"],a:1,why:"Geçmişte gerçekleşmemiş koşulun sonucu için would have + V3 kullanılır."},
+{area:"Dilbilgisi",level:"B2",q:"No sooner ___ home than it started to rain.",o:["we had arrived","had we arrived","we arrived"],a:1,why:"No sooner cümle başında kullanıldığında yardımcı fiil özneden önce gelir: No sooner had we arrived than..." },
+{area:"Dilbilgisi",level:"B2",q:"The report is believed ___ before the deadline.",o:["to complete","to have been completed","completing"],a:1,why:"İnanışın, raporun daha önce tamamlanmış olduğu yönünde olduğunu belirtmek için perfect passive infinitive (to have been completed) kullanılır."},
+{area:"Dilbilgisi",level:"B2",q:"I'd rather you ___ anyone about this.",o:["don't tell","didn't tell","won't tell"],a:1,why:"Would rather + başka özne yapısında tercih edilen durum için Past Simple kullanılır; anlam şimdiki/geleceğe yöneliktir."},
+{area:"Dilbilgisi",level:"B2",q:"Not only ___ the deadline, but he also forgot to attach the file.",o:["he missed","did he miss","he did miss"],a:1,why:"Not only cümle başında kullanıldığında devrik yapı gerekir: Not only did he miss..." }
+);;
 const labels={grammar:"Dilbilgisi",vocabulary:"Kelime",reading:"Okuma",listening:"Dinleme",speaking:"Konuşma",writing:"Yazma"};
 const key="pathway_progress_v1";let progress={};try{progress=(window.LEARNING_PLATFORM_DB&&window.LEARNING_PLATFORM_DB.getModule("pathway"))||JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
  // Önceki test sürümlerinden kalan hatalı tamamlandı işaretini bir kez temizle.
@@ -814,45 +827,43 @@ const modelDialogues={
  ]
 };
 
-let topicFilter="all",activeLesson=null;
+let topicFilter="all",activeLesson=null,activeAssessment=null,assessmentState=null;
 const $=id=>document.getElementById(id);
 function save(){if(window.LEARNING_PLATFORM_DB)window.LEARNING_PLATFORM_DB.setModule("pathway",progress);else localStorage.setItem(key,JSON.stringify(progress))}
 function renderBars(){const skills=["grammar","vocabulary","reading","listening","speaking","writing"];const vals=skills.map(s=>{const done=Object.values(progress).filter(p=>p.completed&&p.skills&&p.skills.includes(s)).length;return Math.min(100,done*25)});$("skillBars").innerHTML=skills.map((s,i)=>'<div class="barline"><span>'+labels[s]+'</span><div class="track"><i style="width:'+vals[i]+'%"></i></div><b>'+vals[i]+'%</b></div>').join("");const levels=["A1","A2","B1","B2"];$("levelBars").innerHTML=levels.map(l=>{const total=lessons.filter(x=>x.level===l).length,done=lessons.filter(x=>x.level===l&&progress[x.id]?.completed).length;return '<div class="barline"><span>'+l+'</span><div class="track"><i style="width:'+(total?done/total*100:0)+'%"></i></div><b>'+done+'/'+total+'</b></div>'}).join("");const completed=lessons.filter(x=>progress[x.id]?.completed).length,pct=Math.round(completed/lessons.length*100),scores=Object.values(progress).filter(p=>typeof p.score==="number").map(p=>p.score);$("doneCount").textContent=completed;$("totalCount").textContent=lessons.length;$("overallScore").textContent=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length)+"%":"—";$("statusText").textContent=completed===0?"Başlangıç":completed===lessons.length?"Tamamlandı":"Devam ediyor";$("progressPct").textContent=pct+"%";$("progressRing").style.background="conic-gradient(var(--green) "+pct*3.6+"deg,#33445d 0deg)";$("progressCaption").textContent=completed+" / "+lessons.length+" ders tamamlandı. Küçük ama düzenli adımlarla ilerle."}
 let selectedLevel=null;
 function syncGlobalBack(){
- const button=$("globalBackButton"),label=$("globalBackLabel");
- const badge=$("activeLessonBadge");
- if(badge) badge.textContent=activeLesson ? (lessons.find(x=>x.id===activeLesson)?.level+"-"+(lessons.filter(x=>x.level===lessons.find(y=>y.id===activeLesson)?.level).findIndex(x=>x.id===activeLesson)+1)) : (selectedLevel||"Seviyeler");
- if(badge) badge.hidden=!activeLesson;
+ const button=$("globalBackButton"),label=$("globalBackLabel"),badge=$("activeLessonBadge");
+ if(badge){
+  if(activeAssessment){badge.textContent=activeAssessment==="placement"?"SEVİYE TESTİ":"PROGRAM SONU";badge.hidden=false;}
+  else{const lesson=lessons.find(x=>x.id===activeLesson);badge.textContent=activeLesson&&lesson?(lesson.level+"-"+(lessons.filter(x=>x.level===lesson.level).findIndex(x=>x.id===activeLesson)+1)):(selectedLevel||"Seviyeler");badge.hidden=!activeLesson;}
+ }
  if(!button||!label)return;
- if(activeLesson){
-  const lesson=lessons.find(x=>x.id===activeLesson);
-  label.textContent=lesson?lesson.level+" derslerine dön":"Geri dön";
-  button.hidden=false;
- }else if(selectedLevel){
-  label.textContent="Seviyelere dön";
-  button.hidden=false;
- }else button.hidden=true;
- $("courseGrid").classList.toggle("level-view",!!selectedLevel&&!activeLesson);
+ if(activeAssessment){label.textContent="Değerlendirmelere dön";button.hidden=false;}
+ else if(activeLesson){const lesson=lessons.find(x=>x.id===activeLesson);label.textContent=lesson?lesson.level+" derslerine dön":"Geri dön";button.hidden=false;}
+ else if(selectedLevel){label.textContent="Seviyelere dön";button.hidden=false;}
+ else button.hidden=true;
+ $("courseGrid").classList.toggle("level-view",!!selectedLevel&&!activeLesson&&!activeAssessment);
 }
+
 $("homeNav").addEventListener("click",()=>{
- selectedLevel=null;
- activeLesson=null;
- const panel=$("lessonDetail");
- panel.classList.remove("open");
- panel.style.display="none";
- panel.innerHTML="";
+ selectedLevel=null;activeLesson=null;activeAssessment=null;assessmentState=null;
+ const panel=$("lessonDetail");panel.classList.remove("open");panel.style.display="none";panel.innerHTML="";
+ const assessment=$("assessmentDetail");if(assessment){assessment.classList.remove("open");assessment.style.display="none";assessment.innerHTML="";}
  $("courseGrid").style.display="";if($("assessmentHub"))$("assessmentHub").style.display="";
- renderCourses();
- $("courseGrid").scrollTop=0;
+ renderCourses();$("courseGrid").scrollTop=0;
 });
 $("globalBackButton").addEventListener("click",()=>{
+ if(activeAssessment){closeAssessment();return;}
  if(activeLesson){closeLesson();return;}
  if(selectedLevel){selectedLevel=null;renderCourses();}
 });
+const assessmentHub=$("assessmentHub");
+if(assessmentHub)assessmentHub.addEventListener("click",e=>{const b=e.target.closest("[data-assessment]");if(b)openAssessment(b.dataset.assessment);});
 function renderCourses(){
  const grid=$("courseGrid");
  grid.scrollTop=0;
+ const hub=$("assessmentHub");if(hub)hub.style.display=(!selectedLevel&&!activeLesson&&!activeAssessment)?"block":"none";
  syncGlobalBack();
  const levelOrder=["A1","A2","B1","B2"];
  const completed=lessons.filter(l=>progress[l.id]?.completed).length;
@@ -861,6 +872,7 @@ function renderCourses(){
    const group=lessons.filter(l=>l.level===level),done=group.filter(l=>progress[l.id]?.completed).length,pct=group.length?Math.round(done/group.length*100):0;
    return '<button type="button" class="lesson-card lesson-button level-card" data-level="'+level+'"><div class="lesson-top"><span class="lesson-number">'+level+'</span><span class="pill">'+group.length+' ders</span></div><h3>'+level+' Seviyesi</h3><p>'+(level==="A1"?"Temel ifadeler, tanışma ve günlük basit iletişim.":level==="A2"?"Günlük durumlar, seyahat ve temel deneyimleri anlatma.":level==="B1"?"Bağımsız iletişim, deneyimler ve daha uzun anlatımlar.":"Akıcı iletişim, karmaşık yapılar ve ayrıntılı ifade.")+'</p><div class="lesson-top"><span class="meta">'+done+' / '+group.length+' tamamlandı</span><span class="status">'+pct+'%</span></div><div class="lesson-progress"><span style="width:'+pct+'%"></span></div></button>';
   }).join("");
+  renderAssessmentHub();
   return;
  }
  const group=lessons.map((l,i)=>({l,i})).filter(x=>x.l.level===selectedLevel);
@@ -881,14 +893,125 @@ function closeLesson(){
  renderCourses();
 }
 function getLessonQuiz(lesson){
- const reviewQuestions=lesson?.level==="A2"&&Array.isArray(lesson.review)?lesson.review:[];
- return [...(Array.isArray(lesson?.quiz)?lesson.quiz:[]),...(Array.isArray(quizExtension[lesson?.id])?quizExtension[lesson.id]:[]),...reviewQuestions];
+ const all=[...(Array.isArray(lesson?.quiz)?lesson.quiz:[]),...(Array.isArray(quizExtension[lesson?.id])?quizExtension[lesson.id]:[])];
+ const seen=new Set();
+ return all.filter(q=>{const key=String(q?.q||"").trim().toLocaleLowerCase("tr");if(!key||seen.has(key))return false;seen.add(key);return true;});
 }
 function buildSupplementalQuiz(lesson,currentCount){
- // Otomatik formül/cümle eşleştirmeleri konu dışı veya birden fazla doğruya açık
- // seçenek üretebildiğinden kullanılmaz. Her dersin 10 sorusu editoryal soru bankasından gelir.
+ // Derslerin soru sayısı, ilgili ders için hazırlanmış özgün soru bankasına göre değişir.
+ // Otomatik soru üretimi kullanılmaz; belirsiz veya birden fazla doğru cevabı olan soru eklenmez.
  return [];
 }
+
+let assessmentResultsCache=null;
+function assessmentEscape(value){return String(value??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
+function buildFinalAssessmentItems(){
+ const result=[],levels=["A1","A2","B1","B2"];
+ for(const level of levels){
+  const group=lessons.filter(l=>l.level===level),indices=[0,Math.round((group.length-1)*.25),Math.round((group.length-1)*.5),Math.round((group.length-1)*.75),group.length-1];
+  const chosen=[...new Set(indices)].map(i=>group[i]).filter(Boolean);
+  for(const lesson of chosen){
+   const bank=getLessonQuiz(lesson).filter(q=>Array.isArray(q.opts||q.o)&&Number.isInteger(q.a)&&(q.a>=0&&q.a<(q.opts||q.o).length));
+   if(!bank.length)continue;
+   const ordered=[...bank.slice(Math.floor(bank.length/2)),...bank.slice(0,Math.floor(bank.length/2))];
+   const question=ordered.find(q=>!result.some(x=>String(x.q).trim().toLowerCase()===String(q.q).trim().toLowerCase()));
+   if(question)result.push({...question,o:question.opts||question.o,level,lesson:lesson.title});
+  }
+ }
+ if(result.length<20){
+  const used=new Set(result.map(x=>String(x.q).trim().toLowerCase()));
+  for(const lesson of lessons){
+   for(const q of getLessonQuiz(lesson)){
+    const key=String(q.q||"").trim().toLowerCase(),opts=q.opts||q.o;
+    if(key&&!used.has(key)&&Array.isArray(opts)&&Number.isInteger(q.a)&&q.a>=0&&q.a<opts.length){
+     result.push({...q,o:opts,level:lesson.level,lesson:lesson.title});used.add(key);
+     if(result.length===20)break;
+    }
+   }
+   if(result.length===20)break;
+  }
+ }
+ return result.slice(0,20);
+}
+function renderAssessmentHub(){
+ const box=$("assessmentSummary");if(!box)return;
+ const results=progress._assessmentResults||{},p=results.placement,f=results.final;
+ const lines=[];
+ if(p)lines.push("Son seviye tespiti: "+p.level+" · "+p.correct+"/"+p.total);
+ if(f)lines.push("Son program değerlendirmesi: "+f.correct+"/"+f.total+" (%"+f.percent+")");
+ box.textContent=lines.length?lines.join("  |  "):"Henüz değerlendirme sonucu yok.";
+}
+function openAssessment(type){
+ const items=type==="placement"?placementItems:buildFinalAssessmentItems();
+ if(!items.length)return;
+ activeLesson=null;activeAssessment=type;assessmentState={type,items,index:0,answers:Array(items.length).fill(null),finished:false};
+ const lessonPanel=$("lessonDetail");lessonPanel.classList.remove("open");lessonPanel.style.display="none";
+ $("courseGrid").style.display="none";if($("assessmentHub"))$("assessmentHub").style.display="none";
+ const panel=$("assessmentDetail");panel.style.display="block";panel.classList.add("open");
+ syncGlobalBack();renderAssessmentQuestion();
+}
+function closeAssessment(){
+ const panel=$("assessmentDetail");if(panel){panel.classList.remove("open");panel.style.display="none";panel.innerHTML="";}
+ activeAssessment=null;assessmentState=null;$("courseGrid").style.display="";
+ if($("assessmentHub"))$("assessmentHub").style.display=selectedLevel?"none":"block";
+ renderCourses();
+}
+function renderAssessmentQuestion(){
+ if(!assessmentState)return;
+ const state=assessmentState,panel=$("assessmentDetail"),item=state.items[state.index],options=item.o||item.opts||[];
+ const selected=state.answers[state.index],answered=state.answers.filter(x=>x!==null).length,total=state.items.length;
+ const title=state.type==="placement"?"Seviye tespit sınavı":"Program sonu değerlendirmesi";
+ panel.innerHTML='<div class="detail-head"><div><span class="pill">'+assessmentEscape(item.level||"")+'</span><h2>'+title+'</h2><p class="muted">Soru '+(state.index+1)+' / '+total+' · '+answered+' yanıtlandı</p></div></div>'+
+ '<div class="lesson-progress"><span style="width:'+((state.index+1)/total*100)+'%"></span></div>'+
+ (item.text?'<div class="assessment-passage">'+assessmentEscape(item.text)+'</div>':'')+
+ '<h3 class="assessment-question">'+assessmentEscape(item.q)+'</h3>'+
+ options.map((option,i)=>'<button type="button" class="option assessment-option '+(selected===i?"selected":"")+'" data-assessment-option="'+i+'" aria-pressed="'+(selected===i?'true':'false')+'">'+String.fromCharCode(65+i)+'. '+assessmentEscape(option)+'</button>').join("")+
+ '<div class="assessment-actions"><button type="button" class="btn secondary" data-assessment-prev '+(state.index===0?"disabled":"")+'>Önceki</button><button type="button" class="btn primary" data-assessment-next>'+(state.index===total-1?"Sınavı bitir":"Sonraki")+'</button></div>';
+}
+function finishAssessment(){
+ if(!assessmentState)return;
+ const state=assessmentState,items=state.items;
+ const rows=items.map((item,i)=>({item,selected:state.answers[i],correct:state.answers[i]===item.a}));
+ const correct=rows.filter(x=>x.correct).length,total=items.length,percent=Math.round(correct/total*100);
+ const breakdown={};
+ for(const level of ["A1","A2","B1","B2"]){const band=rows.filter(x=>(x.item.level||"A2")===level);breakdown[level]={correct:band.filter(x=>x.correct).length,total:band.length};}
+ let headline="",detail="";
+ if(state.type==="placement"){
+  let level="A1";
+  if(breakdown.A1.correct>=5&&breakdown.A2.correct>=6)level="A2";
+  if(level==="A2"&&breakdown.B1.correct>=4)level="B1";
+  if(level==="B1"&&breakdown.B2.correct>=4)level="B2";
+  headline="Önerilen başlangıç seviyesi: "+level;
+  detail="Bu sonuç yaklaşık bir çalışma seviyesi önerir; resmî CEFR belgesi veya tek başına kesin seviye kararı değildir.";
+  state.resultLevel=level;
+ }else{
+  headline=percent>=85?"Çok iyi performans":percent>=70?"Başarılı":percent>=50?"Geliştirilmeli":"Tekrar önerilir";
+  detail="Program sonu değerlendirmesi tamamlandı.";
+ }
+ progress._assessmentResults=progress._assessmentResults||{};
+ progress._assessmentResults[state.type]={correct,total,percent,level:state.resultLevel||null,grade:headline,breakdown,completedAt:new Date().toISOString()};
+ save();renderAssessmentHub();state.finished=true;
+ const breakdownHtml=Object.entries(breakdown).filter(([,v])=>v.total).map(([level,v])=>'<span class="pill">'+level+' '+v.correct+'/'+v.total+'</span>').join(" ");
+ const mistakes=rows.filter(x=>!x.correct).slice(0,8);
+ const mistakesHtml=mistakes.length?'<details class="assessment-mistakes"><summary>Yanlış ve boş yanıtları incele ('+rows.filter(x=>!x.correct).length+')</summary>'+mistakes.map(x=>{const opts=x.item.o||x.item.opts||[];return '<article><b>'+assessmentEscape(x.item.q)+'</b><p>Doğru cevap: '+assessmentEscape(opts[x.item.a]||"")+'</p><small>'+assessmentEscape(x.item.why||"")+'</small></article>';}).join("")+'</details>':'<p class="muted">Tüm soruları doğru yanıtladın.</p>';
+ $("assessmentDetail").innerHTML='<div class="assessment-result"><span class="pill">'+(state.type==="placement"?"SEVİYE TESPİTİ":"PROGRAM SONU")+'</span><h2>'+headline+'</h2><p class="assessment-score">'+correct+' / '+total+' <span>(%'+percent+')</span></p><div class="assessment-breakdown">'+breakdownHtml+'</div><p class="muted">'+detail+'</p>'+mistakesHtml+'<div class="assessment-actions"><button type="button" class="btn secondary" data-assessment-restart>Yeniden çöz</button><button type="button" class="btn primary" data-assessment-home>Ana ekrana dön</button></div></div>';
+}
+function renderAssessmentHub(){
+ const box=$("assessmentSummary");if(!box)return;
+ const results=progress._assessmentResults||{},p=results.placement,f=results.final,lines=[];
+ if(p)lines.push("Son seviye tespiti: "+p.level+" · "+p.correct+"/"+p.total);
+ if(f)lines.push("Son program değerlendirmesi: "+f.correct+"/"+f.total+" (%"+f.percent+")");
+ box.textContent=lines.length?lines.join("  |  "):"Henüz değerlendirme sonucu yok.";
+}
+const assessmentDetail=$("assessmentDetail");
+if(assessmentDetail)assessmentDetail.addEventListener("click",e=>{
+ const option=e.target.closest("[data-assessment-option]");
+ if(option&&assessmentState&&!assessmentState.finished){assessmentState.answers[assessmentState.index]=Number(option.dataset.assessmentOption);renderAssessmentQuestion();return;}
+ if(e.target.closest("[data-assessment-prev]")&&assessmentState){assessmentState.index=Math.max(0,assessmentState.index-1);renderAssessmentQuestion();return;}
+ if(e.target.closest("[data-assessment-next]")&&assessmentState){if(assessmentState.index===assessmentState.items.length-1)finishAssessment();else{assessmentState.index++;renderAssessmentQuestion();}return;}
+ if(e.target.closest("[data-assessment-restart]")&&assessmentState){openAssessment(assessmentState.type);return;}
+ if(e.target.closest("[data-assessment-home]"))closeAssessment();
+});
 let speakingRecorder=null,speakingStream=null,speakingChunks=[],speakingObjectUrl=null,speakingAudio=null;
 function releaseSpeakingStream(){if(speakingStream){speakingStream.getTracks().forEach(t=>t.stop());speakingStream=null;}}
 let activeSpeechButton=null,activeSpeechUtterance=null;
@@ -906,6 +1029,8 @@ function buildFourSkillPractice(l){
 }
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
+ activeAssessment=null;assessmentState=null;
+ const assessmentPanel=$("assessmentDetail");if(assessmentPanel){assessmentPanel.classList.remove("open");assessmentPanel.style.display="none";assessmentPanel.innerHTML="";}
  const levelLessons=lessons.filter(x=>x.level===l.level);
  const lessonCode=l.level+"-"+(levelLessons.findIndex(x=>x.id===l.id)+1);
  $("courseGrid").style.display="none";if($("assessmentHub"))$("assessmentHub").style.display="none";
