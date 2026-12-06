@@ -194,7 +194,7 @@
    const lesson=lessons.find(x=>x.name===selected);
    panel.replaceChildren();
    const heading=document.createElement('h2');
-   heading.textContent=lesson?lesson.name:'Zamirler ve Belirleyiciler';
+   heading.textContent=lesson?lesson.name+(lesson.level?' · '+lesson.level:''):'Zamirler ve Belirleyiciler';
    panel.appendChild(heading);
    const add=(title,value,cls='')=>{
     const h=document.createElement('h3');h.textContent=title;panel.appendChild(h);
@@ -225,7 +225,7 @@
     panel.innerHTML='<h2>13 Zaman ve Gelecek Yapıları</h2><p>Önce yukarıdaki listeden bir zaman seç. Her derste kullanım amacı, olumlu-olumsuz-soru formülü, zaman ifadeleri, örnekler ve sık karıştırılan yapılar yer alır.</p><p class="lesson-tip">Önerilen sıra: Simple Present → Present Continuous → Simple Past → Present Perfect → gelecek yapıları → perfect continuous yapılar.</p>';
     return;
    }
-   const heading=document.createElement('h2');heading.textContent=lesson.name+' · '+(tr[lesson.name]||'');panel.replaceChildren(heading);
+   const heading=document.createElement('h2');heading.textContent=lesson.name+' · '+(tr[lesson.name]||'')+(lesson.level?' · '+lesson.level:'');panel.replaceChildren(heading);
    const add=(title,value,cls='')=>{const h=document.createElement('h3');h.textContent=title;panel.appendChild(h);const p=document.createElement('p');p.textContent=value;p.className=cls;panel.appendChild(p)};
    add('Ne zaman kullanılır?',lesson.usage);
    add('Cümle formülleri',lesson.forms);
