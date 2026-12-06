@@ -269,3 +269,11 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 - Rechecked the Context reading vocabulary boundary: the current LEXIS runtime already excludes the raw `CONTEXT_VOCABULARY` index, whose records do not contain full example-and-translation fields. No additional change was needed there.
 - Updated the LEXIS data asset query version and service-worker cache version to refresh the published assets after deployment.
 - This validates deck coverage and ordering structure, not the full manual bilingual/naturalness review of every card. The source remains a subtitle-corpus-informed signal rather than a universal ranking of all English speakers.
+
+
+### Cross-deck example repetition correction — 6 December 2026
+
+- Audited exact English example reuse across the six LEXIS study decks: words/verbs, expressions, sentence-building structures, pronouns, tense examples and full sentences.
+- Found 119 repeated example groups spanning word, expression, structure and full-sentence cards. Rewrote the examples and faithful Turkish translations on 127 affected source records while preserving the target word/pattern and keeping the complete sentence cards intact.
+- Re-ran the cross-deck comparison: zero exact example duplicates remain between the study decks. The word, expression, structure, tense and full-sentence decks also have zero internal duplicate examples; pronoun-front repeats remain intentional where grammatical function differs.
+- All edited examples were checked for natural contemporary usage and matching Turkish meaning. This pass does not imply professional native-speaker certification of every other card.
