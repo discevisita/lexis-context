@@ -281,7 +281,8 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 
 ### LEXIS structural and ordering correction — 6 December 2026
 
-- Rebuilt the complete word-deck order against the actual runtime collection: **2,110 unique fronts, 2,110 order entries, zero missing entries and zero duplicate entries**.
+- Rebuilt the complete word-deck order against the actual runtime collection: **2,100 unique fronts, 2,100 order entries, zero missing entries and zero duplicate entries**.
+- Rechecked the priority list using the app's exact card-normalisation rule. It now contains only the **2,100 runtime word-deck cards**—including no expression-deck overlaps—with zero missing, extra or duplicate normalised entries.
 - Single-word entries are ordered by SUBTLEX-UK LogFreq(Zipf), then contextual diversity (CD). Multi-word verb/pattern entries use the first lexical verb found in the pattern as a frequency proxy; when no lexical verb is present, the first word is used as a fallback proxy. This is not a claim of exact phrase frequency.
 - Six forms are absent from the selected SUBTLEX-UK word list and therefore have no corpus score: **needn't, mustn't, chemist's, check-out, half-hidden, hand-drawn**. They are placed after corpus-ranked entries rather than assigned invented scores.
 - Corrected runtime verb-category assignment so it no longer depends on fixed source-array index ranges. Explicitly labelled phrasal verbs remain in the phrasal category; general verb-plus-preposition/particle patterns are not automatically labelled phrasal verbs. Grammar-only patterns are kept out of the part-of-speech filter categories.
@@ -291,7 +292,7 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 - Removed the British-English-specific pronunciation prompt **“How do you pronounce this word in British English?”** and replaced it with the general everyday question **“How do you pronounce this word?”**.
 - Current structural source checks: 1,141 word records, 574 verb/pattern records, 1,356 sentence records, 474 daily-expression records, 53 sentence-building structures and 35 pronoun cards. Required card fields are complete in the word, verb, sentence, expression, structure and pronoun collections; no duplicate fronts or duplicate examples were found in those collections, except four intentional pronoun-front repeats where grammatical function differs.
 - All 13 tense groups remain present (630 cards total); every tense card's front matches its example. The lesson data contains all 13 groups and their usage, forms, markers, examples, notes and contrasts.
-- LEXIS data asset reference updated to v11 and the service-worker cache identifier refreshed to v23. Source-level JavaScript syntax checks passed. Live deployment and device-level behaviour still need verification after the branch is merged and published.
+- LEXIS data asset reference updated to v12 and the service-worker cache identifier refreshed to v24. Source-level JavaScript syntax checks passed. Live deployment and device-level behaviour still need verification after the branch is merged and published.
 
 
 
