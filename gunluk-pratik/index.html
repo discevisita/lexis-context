@@ -46,7 +46,7 @@ main{max-width:620px;margin:0 auto;width:100%}
 
 <div class="foot">İngilizce Öğrenme Koçu · Kişisel çalışma alanın</div></main>
 <script src="../shared-language-data.js?v=1"></script>
-<script src="./stories.js?v=23"></script>
+<script src="./stories.js?v=24"></script>
 <script>
 const lessons=window.A2_STORIES;
 window.getSharedStoryTerm=function(item){return typeof item==="string"?item:item[0]};
@@ -122,7 +122,7 @@ $("nextReadTop").onclick=()=>{$("nextRead").click()};
 const $=id=>document.getElementById(id);
 function renderStory(){
  const picker=$("storyPicker");
- picker.replaceChildren();for(let i=lessons.length-1;i>=0;i--){const story=lessons[i];const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+story.title+" · "+story.level;picker.append(option)}picker.onchange=()=>{state.read=Number(picker.value);save();renderRead()};
+ picker.replaceChildren();for(let i=0;i<lessons.length;i++){const story=lessons[i];const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+story.title+" · "+story.level;picker.append(option)}picker.onchange=()=>{state.read=Number(picker.value);save();renderRead()};
  state.read=((Number(state.read)||0)%lessons.length+lessons.length)%lessons.length;
  picker.value=String(state.read);
  const l=lessons[state.read];
