@@ -49,7 +49,25 @@ function speakVocabWord(word){if(!("speechSynthesis" in window))return;storySpee
 function renderRead(){const l=lessons[state.read%lessons.length];$("readMeta").textContent="Öykü "+(state.read+1)+" / "+lessons.length+" · "+l.level+" · "+l.text.split(" ").length+" kelime";$("readTitle").textContent=l.title;
  $("readText").textContent=l.text;
  $("readMeta").textContent="Metin "+(state.read+1)+" · "+l.text.split(" ").length+" kelime";$("readText").textContent=l.text;$("readTranslation").textContent=l.tr;$("readTranslation").style.display="none";$("showTranslation").textContent="Türkçe çeviriyi göster";const vocab=$("vocab");vocab.innerHTML="";l.words.forEach(w=>{const word=window.getSharedStoryTerm(w);const button=document.createElement("button");button.type="button";button.className="word vocab-word";button.setAttribute("aria-label",word+" kelimesini İngilizce dinle");const term=document.createElement("b");term.textContent=word;const meaning=document.createElement("span");meaning.textContent=window.getSharedStoryMeaning(w);button.append(term,meaning);button.addEventListener("click",()=>speakVocabWord(word));vocab.appendChild(button)})}
-function renderProgress(){}
+function renderProgress(){
+ const panel=$("progressPanel");if(!panel)return;
+ const completed=Array.isArray(state.readDone)?state.readDone.length:0;
+ const total=lessons.length;
+ const results=Object.values(state.storyResults||{}).filter(x=>x&&x.complete);
+ const answered=results.reduce((n,x)=>n+(Number(x.total)||0),0);
+ const correct=results.reduce((n,x)=>n+(Number(x.correct)||0),0);
+ const accuracy=answered?Math.round(correct/answered*100):0;
+ const track=levelProgress();
+ const levelName=level();
+ panel.innerHTML='<h2>Öğrenme ilerlemen</h2>'+
+ '<div class="progress-summary">'+
+ '<div class="progress-stat"><strong>'+completed+'/'+total+'</strong><span>Tamamlanan hikâye</span></div>'+
+ '<div class="progress-stat"><strong>'+results.length+'</strong><span>Bitirilen test</span></div>'+
+ '<div class="progress-stat"><strong>'+accuracy+'%</strong><span>Test doğruluğu</span></div>'+
+ '</div><div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+track.pct+'"><span style="width:'+track.pct+'%"></span></div>'+
+ '<p><b>Mevcut okuma düzeyi:</b> '+levelName+'</p><p class="muted">'+track.detail+'</p>'+
+ '<p class="muted">İlerleme bu tarayıcı ve cihazda saklanır.</p>';
+}
 function chooseEnglishVoice(){
  const voices=window.speechSynthesis.getVoices();
  const english=voices.filter(v=>/^en(-|$)/i.test(v.lang));
@@ -139,14 +157,20 @@ $("storyCheck").onclick=()=>{
  });
  if(answeredCount<questions.length){$("storyFeedback").textContent="Test tamamlanmadı: "+answeredCount+"/"+questions.length+" soru yanıtlandı. Eksik soruları cevapla.";return;}
  const score=Math.round(correct/questions.length*100);
- if(!state.storyResults)state.storyResults={};state.storyResults[state.read]={complete:true,score,total:questions.length};
+ if(!state.storyResults)state.storyResults={};
  if(!Array.isArray(state.readDone))state.readDone=[];if(!state.readDone.includes(state.read))state.readDone.push(state.read);
  if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];if(!state.levelTrack.reads.includes(state.read))state.levelTrack.reads.push(state.read);
  state.answered=(state.answered||0)+questions.length;state.correct=(state.correct||0)+correct;
  markTask("read");touch();save();
+ const previous=state.storyResults[state.read]||null;
+ const previousTotal=previous&&previous.complete?Number(previous.total)||0:0;
+ const previousCorrect=previous&&previous.complete?Number(previous.correct)||Math.round((Number(previous.score)||0)*previousTotal/100):0;
+ state.levelTrack.answered=Math.max(0,state.levelTrack.answered+questions.length-previousTotal);
+ state.levelTrack.correct=Math.max(0,state.levelTrack.correct+correct-previousCorrect);
+ state.storyResults[state.read]={complete:true,score,total:questions.length,correct};
  $("storyFeedback").textContent="Sonuç: "+correct+"/"+questions.length+" doğru · Başarı: "+score+"/100. "+(score>=70?"Çok iyi!":"Yanlış cevaplarını ve açıklamaları tekrar incele.");
  $("storyFeedback").style.color=score>=70?"var(--good)":"var(--gold)";
- $("storyCheck").disabled=true;$("storyCheck").textContent="Test tamamlandı";
+ $("storyCheck").disabled=true;$("storyCheck").textContent="Test tamamlandı";renderProgress();
  $("storyQuestions").querySelectorAll(".option").forEach(b=>b.disabled=true);
 };
 $("nextRead").onclick=()=>{state.read=(state.read+1)%lessons.length;save();renderRead()};
@@ -158,7 +182,10 @@ function navigateStory(delta){
  if(!total)return;
  const current=((Number(state.read)||0)%total+total)%total;
  if(delta>0){
-
+  if(!state.readDone.includes(current))state.readDone.push(current);
+  if(!state.levelTrack.reads.includes(current))state.levelTrack.reads.push(current);
+  markTask("read");
+  touch();
  }
  state.read=(current+delta+total)%total;
  if(storyAudio){storyAudio.pause();storyAudio.currentTime=0;storyAudio=null;}
@@ -174,4 +201,10 @@ $("nextRead").onclick=()=>navigateStory(1);
 $("prevReadTop").onclick=()=>navigateStory(-1);
 $("nextReadTop").onclick=()=>navigateStory(1);
 renderRead();renderProgress();
+const progressToggle=$("progressToggle"),progressPanel=$("progressPanel");
+if(progressToggle&&progressPanel)progressToggle.addEventListener("click",()=>{
+ progressPanel.hidden=!progressPanel.hidden;
+ progressToggle.textContent=progressPanel.hidden?"İlerlemem":"İlerlemeyi gizle";
+ if(!progressPanel.hidden)renderProgress();
+});
 })();
