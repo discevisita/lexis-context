@@ -898,7 +898,7 @@ function buildFourSkillPractice(l){
  '<article class="skill-task"><h4>1. Reading</h4>'+sample.slice(0,3).map((x,i)=>'<p><b>'+(i+1)+'.</b> '+safe(x)+'</p>').join('')+'</article>'+
  '<article class="skill-task"><h4>2. Listening</h4><button type="button" class="btn secondary" data-skill-listen>Dinle</button><button type="button" class="btn secondary" data-skill-transcript>Metni göster</button><div class="skill-transcript" hidden>'+sample.map((x,i)=>'<p>'+(i+1)+'. '+safe(x)+'</p>').join('')+'<button type="button" class="btn secondary" data-transcript-speak>Speaking</button></div></article>'+
  '<article class="skill-task speaking-workshop"><h4>3. Speaking</h4><div class="speaking-recorder"><div class="speaking-recorder-actions"><button type="button" class="btn primary" data-speaking-start>Kaydı başlat</button><button type="button" class="btn secondary" data-speaking-stop disabled>Kaydı bitir</button></div><p class="speaking-status" data-speaking-status aria-live="polite"></p><audio data-speaking-playback controls hidden></audio></div></article>'+
- '<article class="skill-task writing-workshop"><h4>4. Writing</h4><textarea class="skill-writing" data-skill-writing rows="5" placeholder="İngilizce metnini yaz..."></textarea></article></section>';
+ '<article class="skill-task writing-workshop"><h4>4. Writing</h4><textarea class="skill-writing" data-skill-writing rows="5" placeholder="İngilizce metnini yaz...">'+safe(progress[l.id]?.writingDraft||'')+</textarea></article></section>';
 }
 function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
