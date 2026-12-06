@@ -4211,8 +4211,8 @@ window.A2_STORIES = [
         "başlıca turistik yerler"
       ],
       [
-        "carrying ... for someone else",
-        "başkası için ... taşımak"
+        "carrying anything for someone else",
+        "başkası için herhangi bir şey taşımak"
       ],
       [
         "luggage",
@@ -4693,12 +4693,12 @@ window.A2_STORIES = [
         "yanından geçip yürümek"
       ],
       [
-        "opposite",
-        "karşısında"
-      ],
-      [
         "recognise",
         "tanımak; ayırt etmek"
+      ],
+      [
+        "opposite",
+        "karşısında"
       ],
       [
         "near the entrance",
@@ -4859,8 +4859,8 @@ window.A2_STORIES = [
         "bir sınır"
       ],
       [
-        "as many ... as",
-        "... kadar"
+        "as many journeys as",
+        "... kadar yolculuk"
       ],
       [
         "becomes valid",
