@@ -48,10 +48,6 @@ window.A2_STORIES = [
         "memnun; sevinmiş"
       ],
       [
-        "instead of",
-        "-mek yerine"
-      ],
-      [
         "confused",
         "kafası karışmış"
       ],
@@ -2883,10 +2879,6 @@ window.A2_STORIES = [
         "iletişim bilgilerini bıraktı"
       ],
       [
-        "prevented the umbrella from being lost",
-        "şemsiyenin kaybolmasını önledi"
-      ],
-      [
         "Beside",
         "bitişiğinde"
       ],
@@ -2939,8 +2931,8 @@ window.A2_STORIES = [
         "sahip"
       ],
       [
-        "Pleased",
-        "memnun"
+        "return the umbrella",
+        "şemsiyeyi teslim etmek"
       ]
     ],
     "focus": "Simple Past · lost property",
