@@ -1,11 +1,11 @@
 window.A2_STORIES = [
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Daily life",
     "type": "Hikâye",
     "title": "The Wrong Bus",
-    "text": "Emma wanted to go to the city museum on Saturday. She looked at the bus map. Then she got on bus 16. It was the wrong bus. It went the wrong way. Emma asked the driver for help. He said, “Get off at the next stop and take bus 18.” Emma did this. She got to the museum twenty minutes later.",
-    "tr": "Emma cumartesi günü şehir müzesine gitmek istedi. Otobüs haritasına baktı. Sonra 16 numaralı otobüse bindi. Bu yanlış otobüstü. Yanlış yöne gidiyordu. Emma şoförden yardım istedi. Şoför, “Bir sonraki durakta in ve 18 numaralı otobüse bin,” dedi. Emma bunu yaptı. Yirmi dakika sonra müzeye vardı.",
+    "text": "Emma planned to visit the city museum on Saturday, so she checked the bus map before leaving home. At the station, she was in a hurry and got on the number 16 bus by mistake. After a few minutes, she noticed that the streets looked unfamiliar and that the bus was travelling in the opposite direction. She asked the driver for help. He explained that she needed to get off at the next stop and wait for bus 18. Emma followed his advice and arrived at the museum twenty minutes later than planned. Although she had lost some time, she was pleased that she had asked instead of getting more confused.",
+    "tr": "Emma cumartesi günü şehir müzesini ziyaret etmeyi planlıyordu; bu yüzden evden çıkmadan önce otobüs haritasını kontrol etti. Durakta acele ediyordu ve yanlışlıkla 16 numaralı otobüse bindi. Birkaç dakika sonra sokakların tanıdık görünmediğini ve otobüsün ters yönde ilerlediğini fark etti. Şoförden yardım istedi. Şoför, bir sonraki durakta inip 18 numaralı otobüsü beklemesi gerektiğini açıkladı. Emma onun tavsiyesine uydu ve müzeye planladığından yirmi dakika geç vardı. Biraz zaman kaybetmiş olsa da daha fazla kafası karışmadan yardım istemiş olmaktan memnundu.",
     "words": [
       "museum",
       "bus map",
@@ -18,7 +18,7 @@ window.A2_STORIES = [
       "take bus 18",
       "twenty minutes later"
     ],
-    "focus": "Simple Past · transport and asking for help",
+    "focus": "A2 · Simple Past · transport and asking for help",
     "questions": [
       {
         "q": "Why did Emma ask the driver for help?",
@@ -124,12 +124,12 @@ window.A2_STORIES = [
     "prompt": "Yanlış otobüse bindiğin bir durumu üç İngilizce cümleyle anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Friendship",
     "type": "Hikâye",
     "title": "The Sunday Promise",
-    "text": "Sam asked Alex to have lunch with him on Sunday. Alex was new in the city. He did not know many people, so he was happy to get the invitation. He came to Sam’s house with a box of cakes. Sam’s parents said hello and made him feel welcome. After lunch, Sam found a board game. The boys played and laughed together. When Alex went home, he said, “I will visit again.” Sam was happy. He had made a new friend.",
-    "tr": "Sam, Alex'e pazar günü birlikte öğle yemeği yemeyi teklif etti. Alex şehirde yeniydi. Çok fazla insan tanımıyordu, bu yüzden davete sevindi. Sam'in evine bir kutu kekle geldi. Sam'in anne babası ona merhaba dedi ve kendini hoş karşılanmış hissetmesini sağladı. Öğle yemeğinden sonra Sam bir kutu oyunu buldu. Çocuklar birlikte oynayıp güldüler. Alex eve giderken, “Yine geleceğim,” dedi. Sam mutluydu. Yeni bir arkadaş edinmişti.",
+    "text": "When Sam invited Alex to lunch, he did not realise how much the invitation would mean to him. Alex had moved to the city only a few weeks earlier and still did not know many people. On Sunday, he arrived at Sam’s house with a small box of cakes from a bakery near his flat. Sam’s parents welcomed him warmly, although Alex was quiet at first. After lunch, Sam found an old board game in a cupboard, and the two friends began to play. They laughed and disagreed about the rules until the rain stopped. By then, Alex seemed much more relaxed. Before leaving, he promised to visit again. Sam was glad that a simple lunch had helped a new friendship begin.",
+    "tr": "Sam, Alex'i öğle yemeğine davet ettiğinde bu davetin onun için ne kadar önemli olacağını fark etmemişti. Alex yalnızca birkaç hafta önce şehre taşınmıştı ve hâlâ çok fazla insan tanımıyordu. Pazar günü dairesinin yakınındaki bir fırından aldığı küçük bir kutu kekle Sam'in evine geldi. Alex başlangıçta sessiz olsa da Sam'in ailesi onu sıcak karşıladı. Öğle yemeğinden sonra Sam dolapta eski bir kutu oyunu buldu ve iki arkadaş oynamaya başladı. Yağmur durana kadar gülüp kurallar konusunda tartıştılar. O zamana gelindiğinde Alex çok daha rahat görünüyordu. Ayrılmadan önce yeniden geleceğine söz verdi. Sam, basit bir öğle yemeğinin yeni bir dostluğun başlamasına yardımcı olmasına sevindi.",
     "words": [
       "invite",
       "lunch",
@@ -142,7 +142,7 @@ window.A2_STORIES = [
       "laugh",
       "visit again"
     ],
-    "focus": "Simple Past · invitations and friendship",
+    "focus": "A2 · Simple Past · invitations and friendship",
     "questions": [
       {
         "q": "When did Alex visit Sam's family?",
@@ -248,12 +248,12 @@ window.A2_STORIES = [
     "prompt": "Yeni bir yerde kurduğun veya kurmak istediğin bir arkadaşlığı anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Travel",
     "type": "Hikâye",
     "title": "The Room at the End of the Hall",
-    "text": "Maya came to an old hotel in the evening. The man at the desk gave her a key. Her room was at the end of a long hall. There was a small window, and she could see the harbour. That night, Maya heard a piano downstairs. The music was nice. In the morning, she asked the man about it. He told her about an old guest. The guest played the same song every evening. It was his wife’s favourite song. Maya met the man and listened to his story. The hotel felt friendly now.",
-    "tr": "Maya akşam eski bir otele geldi. Resepsiyondaki adam ona bir anahtar verdi. Odası uzun bir koridorun sonundaydı. Küçük bir pencere vardı ve limanı görebiliyordu. O gece Maya aşağı katta bir piyano sesi duydu. Müzik güzeldi. Sabah adam müziği sordu. Adam ona yaşlı bir misafiri anlattı. Misafir her akşam aynı şarkıyı çalıyordu. Bu, eşinin en sevdiği şarkıydı. Maya adamla tanıştı ve hikâyesini dinledi. Otel artık ona samimi geliyordu.",
+    "text": "Maya arrived at the old hotel just before sunset. The receptionist gave her a key and showed her a narrow staircase. Her room was at the end of a long hallway, with a small window overlooking the harbour. Later that evening, she heard someone playing the piano downstairs. The melody sounded familiar, although she could not remember where she had heard it before. The next morning, she asked the receptionist about the music. He explained that an elderly guest played the same tune every evening because it had been his wife’s favourite. Maya found the man sitting alone in the dining room and listened to his story. After thanking him, she realised that the hotel no longer felt like a strange place.",
+    "tr": "Maya eski otele gün batımından hemen önce vardı. Resepsiyon görevlisi ona bir anahtar verdi ve dar bir merdiveni gösterdi. Odası uzun bir koridorun sonundaydı; küçük penceresinden liman görünüyordu. O akşam daha sonra aşağı katta birinin piyano çaldığını duydu. Melodi tanıdık geliyordu ama daha önce nerede duyduğunu hatırlayamıyordu. Ertesi sabah resepsiyon görevlisine müziği sordu. Görevli, yaşlı bir misafirin aynı ezgiyi her akşam çaldığını, çünkü bunun eşinin en sevdiği melodi olduğunu açıkladı. Maya adamı yemek salonunda yalnız otururken buldu ve hikâyesini dinledi. Ona teşekkür ettikten sonra otelin artık yabancı bir yer gibi gelmediğini fark etti.",
     "words": [
       "hotel",
       "desk",
@@ -266,7 +266,7 @@ window.A2_STORIES = [
       "music",
       "favourite song"
     ],
-    "focus": "Simple Past · hotel and memories",
+    "focus": "A2 · Simple Past · hotel and memories",
     "questions": [
       {
         "q": "What could Maya see from her room?",
@@ -372,12 +372,12 @@ window.A2_STORIES = [
     "prompt": "Bir yerin sana geçmişten birini veya olayı hatırlattığı anı anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Health",
     "type": "Hikâye",
     "title": "A Visit to the Pharmacy",
-    "text": "David woke up with a headache and a sore throat. He also had a cough. He had a meeting at work, but he felt ill. He called his manager and stayed home for a short time. Then he went to a pharmacy near his home. The pharmacist asked, “Do you have a temperature?” David said no. The pharmacist told him to drink water and rest. David bought some medicine and worked at home that day.",
-    "tr": "David baş ağrısı ve boğaz ağrısıyla uyandı. Öksürüğü de vardı. İş yerinde bir toplantısı vardı ama kendini hasta hissediyordu. Yöneticisini aradı ve bir süre evde kaldı. Sonra evinin yakınındaki bir eczaneye gitti. Eczacı, “Ateşin var mı?” diye sordu. David hayır dedi. Eczacı ona su içmesini ve dinlenmesini söyledi. David biraz ilaç aldı ve o gün evden çalıştı.",
+    "text": "David woke up with a headache, a sore throat and a persistent cough. He had an important meeting at the office, but he felt too unwell to travel. Before leaving home, he called his manager and explained why he could not come in. He then visited a pharmacy near his flat. The pharmacist asked whether he had a fever and how long he had felt ill. After listening carefully, the pharmacist advised him to drink plenty of water and get some rest. David bought the medicine and returned home. He worked on a few simple tasks later that day, but he cancelled his meetings and went to bed early.",
+    "tr": "David baş ağrısı, boğaz ağrısı ve geçmeyen bir öksürükle uyandı. Ofiste önemli bir toplantısı vardı ama yolculuk yapamayacak kadar kötü hissediyordu. Evden çıkmadan önce yöneticisini aradı ve neden işe gelemeyeceğini açıkladı. Ardından dairesinin yakınındaki bir eczaneye gitti. Eczacı ateşi olup olmadığını ve ne kadar süredir hasta hissettiğini sordu. Dikkatle dinledikten sonra bol su içmesini ve biraz dinlenmesini tavsiye etti. David ilacı alıp eve döndü. O gün daha sonra birkaç basit iş yaptı ama toplantılarını iptal edip erkenden yattı.",
     "words": [
       "headache",
       "sore throat",
@@ -390,7 +390,7 @@ window.A2_STORIES = [
       "medicine",
       "rest"
     ],
-    "focus": "Simple Past · common health problems",
+    "focus": "A2 · Simple Past · common health problems",
     "questions": [
       {
         "q": "What was wrong with David?",
@@ -496,12 +496,12 @@ window.A2_STORIES = [
     "prompt": "Kendini iyi hissetmediğinde ne yaptığını üç cümleyle anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Everyday life",
     "type": "Hikâye",
     "title": "The Coat with the Blue Button",
-    "text": "Lena bought a coat at a small shop. It was cheap and it fitted her well. At home, she saw a blue button inside a pocket. There was a small paper under it. The paper had a name and an old address. The next day, Lena went to the address. An old woman opened the door. She knew the coat. It was her husband’s coat. She gave it to a shop by mistake. Lena gave the coat back to her. The woman was very happy and asked Lena to come in for tea.",
-    "tr": "Lena küçük bir dükkândan palto aldı. Palto ucuzdu ve üzerine iyi oldu. Evde cebin içinde mavi bir düğme gördü. Düğmenin altında küçük bir kâğıt vardı. Kâğıtta bir isim ve eski bir adres yazıyordu. Ertesi gün Lena bu adrese gitti. Yaşlı bir kadın kapıyı açtı. Paltoyu tanıdı. Palto kocasınındı. Kadın onu yanlışlıkla bir dükkâna vermişti. Lena paltoyu ona geri verdi. Kadın çok mutlu oldu ve Lena'yı çay içmeye davet etti.",
+    "text": "Lena found a dark coat in a charity shop on a cold afternoon. It fitted her perfectly, and the price was reasonable, so she bought it without thinking twice. At home, she noticed a blue button sewn inside one of the pockets. Beneath it, she found a folded piece of paper with a name and an old address. She wondered who had owned the coat and why the note had been hidden. The next day, she decided to visit the address. An elderly woman opened the door and immediately recognised the coat. It had belonged to her husband, who had died many years earlier. Lena offered to return it, and the woman invited her in for tea.",
+    "tr": "Lena soğuk bir öğleden sonra yardım mağazasında koyu renkli bir palto buldu. Palto üzerine tam oldu ve fiyatı makuldü; bu yüzden fazla düşünmeden satın aldı. Evde ceplerden birinin içine dikilmiş mavi bir düğme fark etti. Düğmenin altında isim ve eski bir adres yazan katlanmış bir kâğıt buldu. Paltonun kime ait olduğunu ve notun neden saklandığını merak etti. Ertesi gün adresi ziyaret etmeye karar verdi. Yaşlı bir kadın kapıyı açtı ve paltoyu hemen tanıdı. Palto yıllar önce ölen kocasına aitti. Lena paltoyu geri vermeyi teklif etti ve kadın onu çay içmeye davet etti.",
     "words": [
       "coat",
       "shop",
@@ -514,7 +514,7 @@ window.A2_STORIES = [
       "by mistake",
       "give back"
     ],
-    "focus": "Simple Past · clothes and simple discoveries",
+    "focus": "A2 · Simple Past · clothes and simple discoveries",
     "questions": [
       {
         "q": "Where did Lena find the coat?",
@@ -620,12 +620,12 @@ window.A2_STORIES = [
     "prompt": "Sana geçmişten birini hatırlatan eski bir eşya hakkında yaz."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Work and travel",
     "type": "Hikâye",
     "title": "The Last Train Home",
-    "text": "Nina worked late at the office. She left at night. The streets were quiet. She had only five minutes to catch the last train. At the station, she saw that her phone was on her desk at work. Her bank card did not work at the ticket machine. Nina looked worried. A cleaner saw her and asked, “What is wrong?” He gave her some coins for the ticket. Nina thanked him. The next morning, she came back with his money and a coffee. The cleaner smiled.",
-    "tr": "Nina ofiste geç saate kadar çalıştı. Gece dışarı çıktı. Sokaklar sessizdi. Son trene yetişmek için yalnızca beş dakikası vardı. İstasyonda telefonunun iş yerindeki masasında kaldığını gördü. Banka kartı bilet makinesinde çalışmadı. Nina endişeli görünüyordu. Bir temizlik görevlisi onu gördü ve “Sorun ne?” diye sordu. Bilet için ona biraz bozuk para verdi. Nina teşekkür etti. Ertesi sabah parası ve bir kahveyle geri geldi. Temizlik görevlisi gülümsedi.",
+    "text": "Nina stayed late at the office to finish an important report. By the time she left, the streets were almost empty and the last train was due in five minutes. At the station, she realised that she had left her phone on her desk. She could not contact anyone, and the ticket machine would not accept her bank card. Just as she was beginning to panic, a cleaner noticed her worried expression and asked what was wrong. He lent her a few coins so she could buy a ticket. Nina thanked him and promised to return the money. The next morning, she came back with the coins and a coffee for him. His small act of kindness had made a difficult evening much easier.",
+    "tr": "Nina önemli bir raporu bitirmek için ofiste geç saate kadar kaldı. Dışarı çıktığında sokaklar neredeyse boştu ve son trenin gelmesine beş dakika vardı. İstasyonda telefonunu masasında unuttuğunu fark etti. Kimseyle iletişim kuramıyordu ve bilet makinesi banka kartını kabul etmiyordu. Tam paniğe kapılmaya başladığı sırada bir temizlik görevlisi endişeli ifadesini fark edip ne olduğunu sordu. Bilet alabilmesi için ona birkaç bozuk para ödünç verdi. Nina teşekkür etti ve parayı geri getireceğine söz verdi. Ertesi sabah bozuk paralarla ve ona bir kahveyle geri geldi. Adamın küçük iyiliği zor bir akşamı çok daha kolay hâle getirmişti.",
     "words": [
       "work late",
       "at night",
@@ -638,7 +638,7 @@ window.A2_STORIES = [
       "coins",
       "thank"
     ],
-    "focus": "Simple Past · transport and kindness",
+    "focus": "A2 · Simple Past · transport and kindness",
     "questions": [
       {
         "q": "Why did Nina stay late at the office?",
@@ -744,12 +744,12 @@ window.A2_STORIES = [
     "prompt": "Tanımadığın birinden yardım aldığın veya birine yardım ettiğin bir olayı anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Neighbours",
     "type": "Hikâye",
     "title": "The New Neighbour",
-    "text": "A new family moved into the flat next to mine last week. Yesterday, I met their daughter, Lily. She had two big bags. I helped her carry one bag upstairs. We talked outside her flat. Lily said, “We are from Spain.” She wanted to find an English class. I told her about a class near the library. She smiled and thanked me.",
-    "tr": "Geçen hafta yan daireme yeni bir aile taşındı. Dün kızları Lily ile tanıştım. İki büyük çantası vardı. Çantalardan birini yukarı taşımaya yardım ettim. Dairesinin önünde konuştuk. Lily, “İspanya'dan geliyoruz,” dedi. Bir İngilizce kursu bulmak istiyordu. Ona kütüphanenin yakınındaki bir kurstan bahsettim. Gülümsedi ve bana teşekkür etti.",
+    "text": "A new family moved into the flat next door last week. Yesterday, I met their daughter Lily in the entrance hall. She was carrying two heavy bags up the stairs, so I offered to carry one of them. We talked while walking to her flat. Lily explained that her family had moved from Spain because her father had started a new job. She was hoping to find an English course and meet people in the neighbourhood. I recommended the community centre near the library, where evening classes were available. She thanked me and said she would visit it at the weekend. I was pleased that a small offer of help had made her first week easier.",
+    "tr": "Geçen hafta yan daireye yeni bir aile taşındı. Dün girişte kızları Lily ile tanıştım. Merdivenlerden iki ağır çanta çıkarıyordu, ben de çantalardan birini taşımayı teklif ettim. Dairesine doğru yürürken sohbet ettik. Lily, babası yeni bir işe başladığı için ailesinin İspanya'dan taşındığını açıkladı. Bir İngilizce kursu bulmayı ve mahallede insanlarla tanışmayı umuyordu. Ona kütüphanenin yakınındaki toplum merkezini önerdim; orada akşam dersleri vardı. Bana teşekkür etti ve hafta sonunda orayı ziyaret edeceğini söyledi. Küçük bir yardım teklifinin ilk haftasını kolaylaştırmasına sevindim.",
     "words": [
       "new family",
       "next door",
@@ -762,7 +762,7 @@ window.A2_STORIES = [
       "library",
       "thank"
     ],
-    "focus": "Simple Past · neighbours and offering help",
+    "focus": "A2 · Simple Past · neighbours and offering help",
     "questions": [
       {
         "q": "Where did the narrator meet Lily?",
@@ -868,12 +868,12 @@ window.A2_STORIES = [
     "prompt": "Yeni tanıştığın bir komşuya nasıl yardım edebileceğini yaz."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Family",
     "type": "Hikâye",
     "title": "The Soup That Brought Them Together",
-    "text": "The family went to Grandma’s old home to clean the kitchen. They saw a big wooden spoon near the cooker. Grandma smiled. She used it to make soup every Sunday. Her grandson Oliver did not like carrots. So Grandma cut the carrots into very small pieces. Oliver smiled. He liked the soup, but he did not want to say it. The family made the soup together one more time. They ate it and talked about old days. Everyone was happy.",
-    "tr": "Aile, mutfağı temizlemek için büyükannenin eski evine gitti. Ocağın yanında büyük tahta bir kaşık gördüler. Büyükanne gülümsedi. Bu kaşığı her pazar çorba yapmak için kullanırdı. Torunu Oliver havuç sevmezdi. Bu yüzden büyükanne havuçları çok küçük parçalara bölerdi. Oliver gülümsedi. Çorbayı seviyordu ama bunu söylemek istemiyordu. Aile çorbayı bir kez daha birlikte yaptı. Çorbayı yediler ve eski günlerden konuştular. Herkes mutluydu.",
+    "text": "After their grandmother moved to a smaller flat, the family gathered to clear her old kitchen. Everyone wanted to take something home, but nobody knew what to do with the large wooden spoon beside the stove. Grandmother laughed and explained that she had used it every Sunday to make vegetable soup for the whole family. Her grandson Oliver had always refused to eat carrots, so she used to cut them into very small pieces. Oliver looked embarrassed because he had actually loved the soup. They decided to cook it together one more time. As the familiar smell filled the kitchen, everyone remembered Sunday lunches from their childhood. When they sat down to eat, nobody mentioned the carrots.",
+    "tr": "Büyükanneleri daha küçük bir daireye taşındıktan sonra aile eski mutfağı boşaltmak için toplandı. Herkes eve bir eşya götürmek istiyordu ama kimse ocağın yanındaki büyük tahta kaşığa ne yapacağını bilmiyordu. Büyükanneleri gülerek bu kaşığı bütün aile için her pazar sebze çorbası yapmakta kullandığını açıkladı. Torunu Oliver havuç yemeyi hep reddederdi; bu yüzden büyükannesi havuçları çok küçük parçalara bölerdi. Oliver aslında çorbayı çok sevdiği için mahcup göründü. Bir kez daha birlikte pişirmeye karar verdiler. Tanıdık koku mutfağı doldururken herkes çocukluğundaki pazar öğle yemeklerini hatırladı. Yemek için oturduklarında kimse havuçlardan söz etmedi.",
     "words": [
       "family",
       "grandma",
@@ -886,7 +886,7 @@ window.A2_STORIES = [
       "small pieces",
       "together"
     ],
-    "focus": "Simple Past · family and food",
+    "focus": "A2 · Simple Past · family and food",
     "questions": [
       {
         "q": "Why did the family gather in their grandmother's kitchen?",
@@ -992,12 +992,12 @@ window.A2_STORIES = [
     "prompt": "Ailende bir yemekle veya eşyayla bağlantılı bir anıyı anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Travel",
     "type": "Hikâye",
     "title": "The Street Musician's Map",
-    "text": "Clara was in Edinburgh for the first time. She wanted to go to the museum, but she took the wrong street. She saw a man playing the violin. When he stopped, Clara asked him for the way to the museum. He gave her a small map. The map showed some streets, a bookshop and a garden. Clara followed the map. She found the bookshop and looked at the books. Later, she went back to thank the man, but he was not there. She kept the map in her pocket.",
-    "tr": "Clara ilk kez Edinburgh'daydı. Müzeye gitmek istedi ama yanlış sokağa girdi. Keman çalan bir adam gördü. Adam çalmayı bırakınca Clara ona müzenin yolunu sordu. Adam ona küçük bir harita verdi. Haritada bazı sokaklar, bir kitapçı ve bir bahçe vardı. Clara haritayı takip etti. Kitapçıyı buldu ve kitaplara baktı. Daha sonra adama teşekkür etmek için geri döndü ama adam orada değildi. Haritayı cebinde sakladı.",
+    "text": "On her first morning in Edinburgh, Clara took a wrong turning and found herself in a quiet street behind the castle. A violinist was playing beside an old stone wall. When he finished, Clara asked him for directions to the museum. Instead of simply pointing the way, he unfolded a small hand-drawn map. It showed three narrow streets, a bookshop and a garden that did not appear in her guidebook. He suggested that she take the longer route. Clara followed the map and discovered a second-hand bookshop filled with old travel diaries. She spent an hour reading about journeys made by strangers many years earlier. When she returned to thank the violinist, the street was empty.",
+    "tr": "Edinburgh'daki ilk sabahında Clara yanlış bir sokağa saptı ve kendini kalenin arkasındaki sessiz bir sokakta buldu. Eski taş duvarın yanında bir kemancı çalıyordu. Adam bitirince Clara ona müzeye nasıl gideceğini sordu. Kemancı yalnızca yönü göstermek yerine el çizimi küçük bir harita açtı. Haritada üç dar sokak, bir kitapçı ve gezi rehberinde bulunmayan bir bahçe vardı. Daha uzun olan yolu seçmesini önerdi. Clara haritayı takip etti ve eski seyahat günlükleriyle dolu ikinci el bir kitapçı keşfetti. Yıllar önce yabancıların yaptığı yolculukları okuyarak bir saat geçirdi. Kemancıya teşekkür etmek için döndüğünde sokak boştu.",
     "words": [
       "first time",
       "museum",
@@ -1010,7 +1010,7 @@ window.A2_STORIES = [
       "garden",
       "pocket"
     ],
-    "focus": "Simple Past · asking for directions",
+    "focus": "A2 · Simple Past · asking for directions",
     "questions": [
       {
         "q": "Where did Clara meet the violinist?",
@@ -1116,12 +1116,12 @@ window.A2_STORIES = [
     "prompt": "Bir yolculukta plan dışı keşfettiğin bir yeri anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Weather",
     "type": "Hikâye",
     "title": "A Picnic in the Rain",
-    "text": "Mia and her friends planned a picnic for Sunday. They made sandwiches and packed fruit and drinks. On Sunday morning, it started to rain. They did not want to stay at home alone, so Mia said, “Come to my house.” Her friends came before lunch. They played games, listened to music and ate together. The picnic was inside, but they had a very good day.",
-    "tr": "Mia ve arkadaşları pazar günü için piknik planladı. Sandviç yaptılar; meyve ve içecekleri çantaya koydular. Pazar sabahı yağmur başladı. Evde tek başlarına kalmak istemediler, bu yüzden Mia, “Benim evime gelin,” dedi. Arkadaşları öğle yemeğinden önce geldi. Oyun oynadılar, müzik dinlediler ve birlikte yemek yediler. Piknik evin içindeydi ama çok güzel bir gün geçirdiler.",
+    "text": "Mia and her friends had planned a picnic for Sunday and spent Saturday preparing sandwiches, fruit and cold drinks. However, when they woke up on Sunday morning, the sky was dark and heavy rain had started. They considered cancelling the plan, but nobody wanted to waste all the food they had prepared. Mia suggested meeting at her house instead. Everyone arrived before noon, bringing games and music. They moved the furniture to make space in the living room, played board games and shared the picnic food. Although the weather had changed their plans, they enjoyed the afternoon together and decided to organise another picnic when the sun returned.",
+    "tr": "Mia ve arkadaşları pazar günü için piknik planlamış, cumartesi günü sandviç, meyve ve soğuk içecekler hazırlamakla vakit geçirmişti. Ancak pazar sabahı uyandıklarında gökyüzü kararmıştı ve şiddetli yağmur başlamıştı. Planı iptal etmeyi düşündüler ama kimse hazırladıkları yiyecekleri boşa harcamak istemedi. Mia bunun yerine kendi evinde buluşmayı önerdi. Herkes öğleden önce oyunlar ve müzik getirerek geldi. Oturma odasında yer açmak için mobilyaları taşıdılar, kutu oyunları oynadılar ve piknik yiyeceklerini paylaştılar. Hava planlarını değiştirmiş olsa da öğleden sonrayı birlikte geçirmekten keyif aldılar ve güneş açtığında başka bir piknik düzenlemeye karar verdiler.",
     "words": [
       "picnic",
       "Sunday",
@@ -1134,7 +1134,7 @@ window.A2_STORIES = [
       "play games",
       "good day"
     ],
-    "focus": "Simple Past · plans and weather",
+    "focus": "A2 · Simple Past · plans and weather",
     "questions": [
       {
         "q": "What happened on Sunday morning?",
@@ -1240,7 +1240,7 @@ window.A2_STORIES = [
     "prompt": "Hava planını değiştirdiğinde ne yaptığını üç cümleyle anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Community",
     "type": "Hikâye",
     "title": "The Light in Apartment Seven",
@@ -1364,7 +1364,7 @@ window.A2_STORIES = [
     "prompt": "Bir komşunla ilgili ilk izleniminin zamanla değiştiği bir olayı anlat."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "unit": "Honesty",
     "type": "Hikâye",
     "title": "The Wallet on the Bench",
@@ -1609,7 +1609,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bir yabancıya yardım ettiğin veya yardım teklif ettiğin bir anı İngilizce anlat.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Family",
@@ -1733,7 +1733,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Ailenden öğrendiğin bir yemek, alışkanlık veya beceriyi anlat.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Small decisions",
@@ -1857,7 +1857,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bulduğun bir eşyayı sahibine ulaştırmak için neler yapacağını anlat.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Travel",
@@ -1981,7 +1981,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bir otelde yaşadığın güzel veya sorunlu bir deneyimi anlat.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Courage",
@@ -2105,7 +2105,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "İngilizce konuşurken çekindiğin bir durumu ve bunu nasıl aşabileceğini yaz.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Community",
@@ -2229,7 +2229,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Mahallende insanların birlikte yapabileceği faydalı bir işi anlat.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Mistakes",
@@ -2353,7 +2353,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Yanlışlıkla yaptığın bir hatayı ve sonrasında neler olduğunu anlat.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Nature",
@@ -2477,7 +2477,7 @@ window.A2_STORIES = [
       }
     ],
     "prompt": "Bir gezi sırasında planını değiştirmek zorunda kaldığın bir durumu anlat.",
-    "level": "A1"
+    "level": "A2"
   },
   {
     "unit": "Kindness",
@@ -6138,7 +6138,7 @@ window.A2_STORIES = [
     "prompt": "Tren istasyonunda bilet ve peron hakkında soru sor."
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Communication · Difficult conversations",
     "type": "Hikâye",
     "title": "A Difficult Conversation",
@@ -6193,7 +6193,7 @@ window.A2_STORIES = [
     "prompt": "Bir arkadaşına destek verdiğin bir konuşmayı anlat."
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Travel · Weekend",
     "type": "Hikâye",
     "title": "A Weekend by the Sea",
@@ -6246,7 +6246,7 @@ window.A2_STORIES = [
     "prompt": "Yağmurlu bir tatilde yaptığın alternatif planı anlat."
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Travel · Luggage",
     "type": "Hikâye",
     "title": "The Wrong Suitcase",
@@ -6301,7 +6301,7 @@ window.A2_STORIES = [
     "prompt": "Bagajın kaybolursa havaalanında nasıl yardım istersin?"
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Friendship · Reunion",
     "type": "Hikâye",
     "title": "Meeting an Old Friend",
@@ -6354,7 +6354,7 @@ window.A2_STORIES = [
     "prompt": "Uzun zamandır görmediğin biriyle karşılaşsan neler konuşursun?"
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Daily life · Technology",
     "type": "Hikâye",
     "title": "A Day Without a Phone",
@@ -6408,7 +6408,7 @@ window.A2_STORIES = [
     "prompt": "Telefon kullanmadan geçirdiğin bir günü anlat."
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Kindness · Community",
     "type": "Hikâye",
     "title": "The Helpful Stranger",
@@ -6460,7 +6460,7 @@ window.A2_STORIES = [
     "prompt": "Yabancı birine yol tarif ederken kullanacağın ifadeleri anlat."
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Culture · Museum",
     "type": "Hikâye",
     "title": "A Visit to the Museum",
@@ -6517,7 +6517,7 @@ window.A2_STORIES = [
     "prompt": "Ailenden öğrendiğin tarihî bir bilgiyi İngilizce anlat."
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "City tour · Getting lost",
     "type": "Hikâye",
     "title": "Lost in the City",
@@ -6571,7 +6571,7 @@ window.A2_STORIES = [
     "prompt": "Şehirde kaybolduğunda yardım istemek için üç soru hazırla."
   },
   {
-    "level": "A2+",
+    "level": "B1",
     "unit": "Neighbours · New beginnings",
     "type": "Hikâye",
     "title": "A New Neighbour",
@@ -6625,7 +6625,7 @@ window.A2_STORIES = [
     "prompt": "Yeni bir komşuyla tanışırken kendini tanıt."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Restaurant · Review",
     "type": "Hikâye",
     "title": "The Restaurant Review",
@@ -6682,7 +6682,7 @@ window.A2_STORIES = [
     "prompt": "Bir restoran hakkında dengeli bir değerlendirme yaz."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Kindness · Community",
     "type": "Hikâye",
     "title": "A Small Act of Kindness",
@@ -6736,7 +6736,7 @@ window.A2_STORIES = [
     "prompt": "Küçük bir iyiliğin nasıl büyük etki yaratabileceğini anlat."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Travel · Scotland",
     "type": "Hikâye",
     "title": "A Journey to Scotland",
@@ -6789,7 +6789,7 @@ window.A2_STORIES = [
     "prompt": "Bir ülkede yapmak istediğin yolculuğu planla ve anlat."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Airport · Delays",
     "type": "Hikâye",
     "title": "The Delayed Flight",
@@ -6844,7 +6844,7 @@ window.A2_STORIES = [
     "prompt": "Uçuşun gecikirse havayolu görevlisine hangi soruları sorarsın?"
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Family · Celebration",
     "type": "Hikâye",
     "title": "A Memorable Birthday",
@@ -6897,7 +6897,7 @@ window.A2_STORIES = [
     "prompt": "Unutamadığın bir kutlamayı geçmiş zamanla anlat."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Learning · Personal growth",
     "type": "Hikâye",
     "title": "Learning Something New",
@@ -6953,7 +6953,7 @@ window.A2_STORIES = [
     "prompt": "Yeni öğrendiğin bir beceriyi ve nasıl geliştirdiğini anlat."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Hotel · Reception",
     "type": "Hikâye",
     "title": "The Hotel Receptionist",
@@ -7011,7 +7011,7 @@ window.A2_STORIES = [
     "prompt": "Otel rezervasyonun bulunamazsa resepsiyonda nasıl konuşursun?"
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Travel · Paris",
     "type": "Hikâye",
     "title": "A Surprise in Paris",
@@ -7063,7 +7063,7 @@ window.A2_STORIES = [
     "prompt": "Seyahatte seni geçmişe götüren beklenmedik bir anı anlat."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Personal growth · Patience",
     "type": "Hikâye",
     "title": "The Power of Patience",
@@ -7120,7 +7120,7 @@ window.A2_STORIES = [
     "prompt": "Bir konuda sabırla ilerlediğin bir deneyimi anlat."
   },
   {
-    "level": "B1-",
+    "level": "B1",
     "unit": "Nature · Countryside",
     "type": "Hikâye",
     "title": "A Day in the Countryside",
