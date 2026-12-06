@@ -20,14 +20,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "noticed",
-        "fark etti"
-      ],
-      [
-        "unfamiliar",
-        "tanıdık olmayan"
-      ],
-      [
         "unfamiliar",
         "tanıdık olmayan"
       ],
@@ -474,10 +466,6 @@ window.A2_STORIES = [
       [
         "Tune",
         "ezgi"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ]
     ],
     "focus": "A2 · Simple Past · hotel and memories",
@@ -796,10 +784,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "noticed",
-        "fark etti"
-      ],
-      [
         "sewn",
         "dikilmiş"
       ],
@@ -1010,10 +994,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "noticed",
-        "fark etti"
-      ],
-      [
         "kindness",
         "nezaket"
       ],
@@ -1032,10 +1012,6 @@ window.A2_STORIES = [
       [
         "Station",
         "istasyon"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "Desk",
@@ -1210,10 +1186,6 @@ window.A2_STORIES = [
       [
         "offer",
         "teklif etmek"
-      ],
-      [
-        "carrying",
-        "taşıyor"
       ],
       [
         "neighbourhood",
@@ -1596,10 +1568,6 @@ window.A2_STORIES = [
         "açtı; katlarını açtı"
       ],
       [
-        "unfolded",
-        "açtı; katlı haritayı açtı"
-      ],
-      [
         "hand-drawn",
         "elle çizilmiş"
       ],
@@ -1860,10 +1828,6 @@ window.A2_STORIES = [
       [
         "Space",
         "Alan; uzay; boşluk"
-      ],
-      [
-        "Board games",
-        "kutu oyunları"
       ]
     ],
     "focus": "A2 · Simple Past · plans and weather",
@@ -12948,10 +12912,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "noticed",
-        "fark etti"
-      ],
-      [
         "politely",
         "kibarca"
       ],
@@ -13968,10 +13928,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "noticed",
-        "fark etti"
-      ],
-      [
         "several",
         "birkaç"
       ],
@@ -14538,10 +14494,6 @@ window.A2_STORIES = [
         "yakın zamanda geri taşındı"
       ],
       [
-        "Exchanged phone numbers",
-        "telefon numaralarını paylaştılar"
-      ],
-      [
         "Arranged to meet",
         "buluşmayı ayarladılar"
       ],
@@ -14702,10 +14654,6 @@ window.A2_STORIES = [
       [
         "Cooked",
         "pişmiş"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "Peaceful day",
@@ -15216,10 +15164,6 @@ window.A2_STORIES = [
       [
         "Narrow street",
         "dar sokak"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "Phone battery",
@@ -15736,10 +15680,6 @@ window.A2_STORIES = [
         "fark etti"
       ],
       [
-        "noticed",
-        "fark etti"
-      ],
-      [
         "offered",
         "teklif etti"
       ],
@@ -15778,10 +15718,6 @@ window.A2_STORIES = [
       [
         "Thank-you card",
         "teşekkür kartı"
-      ],
-      [
-        "Realised",
-        "fark etti"
       ],
       [
         "A few minutes of help",
@@ -16096,10 +16032,6 @@ window.A2_STORIES = [
         "sabırsız"
       ],
       [
-        "impatient",
-        "sabırsız"
-      ],
-      [
         "announcements",
         "anonslar; duyurular"
       ],
@@ -16118,10 +16050,6 @@ window.A2_STORIES = [
       [
         "inconvenient",
         "elverişsiz"
-      ],
-      [
-        "inconvenient",
-        "elverişsiz; uygun olmayan"
       ],
       [
         "calm",
@@ -16326,10 +16254,6 @@ window.A2_STORIES = [
         "birkaç eski arkadaş"
       ],
       [
-        "Prepared",
-        "hazırlamışlardı"
-      ],
-      [
         "Photo album",
         "fotoğraf albümü"
       ],
@@ -16470,10 +16394,6 @@ window.A2_STORIES = [
       [
         "especially",
         "özellikle"
-      ],
-      [
-        "unfamiliar",
-        "tanıdık olmayan"
       ],
       [
         "unfamiliar",
@@ -16724,10 +16644,6 @@ window.A2_STORIES = [
       [
         "Surname",
         "soyadı"
-      ],
-      [
-        "Prepared",
-        "hazırladı"
       ],
       [
         "Key",
@@ -18472,10 +18388,6 @@ window.A2_STORIES = [
       [
         "Future self",
         "gelecekteki benliği"
-      ],
-      [
-        "Experiences",
-        "deneyimler"
       ],
       [
         "Hoped to have",
