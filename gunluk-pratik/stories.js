@@ -4974,9 +4974,7 @@ window.A2_STORIES = [
       "contain cheese",
       "Parmesan",
       "fish",
-      "nut",
-      "nut allergy",
-      "chef"
+      "nut"
     ],
     "questions": [
       {
@@ -5008,6 +5006,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Misafir sonunda mantarlı risotto sipariş ediyor."
+      },
+      {
+        "q": "What does the guest ask the waiter about?",
+        "a": [
+          "Vegetarian dishes",
+          "Children's meals",
+          "Desserts"
+        ],
+        "c": 0,
+        "why": "Misafir vejetaryen yemek seçenekleri olup olmadığını soruyor."
+      },
+      {
+        "q": "Which ingredient is in the pasta?",
+        "a": [
+          "Parmesan cheese",
+          "Chicken",
+          "Fish"
+        ],
+        "c": 0,
+        "why": "Garson makarnanın Parmesan peyniriyle servis edildiğini söylüyor."
+      },
+      {
+        "q": "What is the guest happy to eat?",
+        "a": [
+          "Cheese",
+          "Meat",
+          "Fish"
+        ],
+        "c": 0,
+        "why": "Misafir peynir yiyebildiğini ama et ve balık yemediğini belirtiyor."
+      },
+      {
+        "q": "Why does the guest ask about nuts?",
+        "a": [
+          "They have a nut allergy.",
+          "They dislike mushrooms.",
+          "They are buying food for a child."
+        ],
+        "c": 0,
+        "why": "Kuruyemiş alerjisi olduğu için yemeğin içeriğini soruyor."
+      },
+      {
+        "q": "Who will the waiter check with?",
+        "a": [
+          "The chef",
+          "The receptionist",
+          "The taxi driver"
+        ],
+        "c": 0,
+        "why": "Garson içeriği doğrulamak için şefe danışacağını söylüyor."
+      },
+      {
+        "q": "Which dish does the guest finally choose?",
+        "a": [
+          "Mushroom risotto",
+          "Vegetable pasta",
+          "Grilled fish"
+        ],
+        "c": 0,
+        "why": "Misafir sonunda mantarlı risotto sipariş ediyor."
+      },
+      {
+        "q": "What does the waiter say about the risotto?",
+        "a": [
+          "It is vegetarian and contains no nuts.",
+          "It contains fish.",
+          "It is served with chicken."
+        ],
+        "c": 0,
+        "why": "Garson risottonun vejetaryen olduğunu ve kuruyemiş içermediğini söylüyor."
       }
     ],
     "prompt": "Yemek tercihlerini ve alerjini garsona açıkça anlat."
@@ -5028,9 +5096,7 @@ window.A2_STORIES = [
       "thirty minutes",
       "while",
       "safely",
-      "somewhere",
-      "when",
-      "mobile number"
+      "somewhere"
     ],
     "questions": [
       {
@@ -5062,6 +5128,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Misafir beklerken salonda oturabilir."
+      },
+      {
+        "q": "Under which name is the reservation?",
+        "a": [
+          "Kaya",
+          "Demir",
+          "Yilmaz"
+        ],
+        "c": 0,
+        "why": "Misafir rezervasyonun Kaya adına olduğunu söylüyor."
+      },
+      {
+        "q": "What does the receptionist say about the room?",
+        "a": [
+          "It is not ready yet.",
+          "It has been cancelled.",
+          "It is ready immediately."
+        ],
+        "c": 0,
+        "why": "Oda henüz hazır değil."
+      },
+      {
+        "q": "How long will it take to prepare the room?",
+        "a": [
+          "About thirty minutes",
+          "About an hour",
+          "Two hours"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist yaklaşık otuz dakika beklenmesi gerektiğini söylüyor."
+      },
+      {
+        "q": "What does the guest ask to leave at reception?",
+        "a": [
+          "Their bags",
+          "A passport",
+          "A restaurant bill"
+        ],
+        "c": 0,
+        "why": "Misafir beklerken çantalarını bırakmak istiyor."
+      },
+      {
+        "q": "Where is the lounge?",
+        "a": [
+          "Just behind the guest",
+          "Next to the car park",
+          "On the top floor"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist salonun hemen arkalarında olduğunu söylüyor."
+      },
+      {
+        "q": "What does the receptionist ask for?",
+        "a": [
+          "The guest's mobile number",
+          "The guest's home address",
+          "A second payment"
+        ],
+        "c": 0,
+        "why": "Oda hazır olduğunda aramak için cep telefonu numarasını istiyor."
+      },
+      {
+        "q": "How will the guest know when the room is ready?",
+        "a": [
+          "The receptionist will call.",
+          "A message will appear on the television.",
+          "A bell will ring in the lounge."
+        ],
+        "c": 0,
+        "why": "Resepsiyonist oda hazır olduğunda misafiri arayacağını söylüyor."
       }
     ],
     "prompt": "Odan hazır değilse resepsiyondan çantalarını bırakmayı ve seni aramalarını iste."
@@ -5082,11 +5218,7 @@ window.A2_STORIES = [
       "free",
       "throughout",
       "lobby",
-      "printer",
-      "print",
-      "business centre",
-      "ground floor",
-      "boarding pass"
+      "printer"
     ],
     "questions": [
       {
@@ -5118,6 +5250,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Misafir biniş kartını yazdırmak istiyor."
+      },
+      {
+        "q": "Where can the guest find the Wi-Fi password first?",
+        "a": [
+          "On the room card",
+          "On the hotel website",
+          "On the lift door"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist şifrenin oda kartında yazdığını belirtiyor."
+      },
+      {
+        "q": "What does the guest ask the receptionist to do?",
+        "a": [
+          "Write the password down",
+          "Change the room",
+          "Print a hotel bill"
+        ],
+        "c": 0,
+        "why": "Misafir şifrenin kendisi için yazılmasını istiyor."
+      },
+      {
+        "q": "Is the hotel Wi-Fi free?",
+        "a": [
+          "Yes",
+          "No",
+          "Only in the lobby"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist Wi-Fi'nin ücretsiz olduğunu söylüyor."
+      },
+      {
+        "q": "Where can the guest use the Wi-Fi?",
+        "a": [
+          "In the room and lobby",
+          "Only in the business centre",
+          "Only near reception"
+        ],
+        "c": 0,
+        "why": "Wi-Fi odada ve lobide kullanılabiliyor."
+      },
+      {
+        "q": "Where is the printer?",
+        "a": [
+          "Near the business centre on the ground floor",
+          "In the restaurant",
+          "On the top floor"
+        ],
+        "c": 0,
+        "why": "Yazıcı zemin kattaki iş merkezinin yakınında."
+      },
+      {
+        "q": "Why does the guest need the printer?",
+        "a": [
+          "To print a boarding pass",
+          "To print a photograph",
+          "To print a hotel receipt"
+        ],
+        "c": 0,
+        "why": "Misafir biniş kartını yazdırmak istiyor."
+      },
+      {
+        "q": "What does the receptionist offer to do?",
+        "a": [
+          "Help with printing",
+          "Book a flight",
+          "Change the Wi-Fi password"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist yazdırma konusunda yardım edebileceklerini söylüyor."
       }
     ],
     "prompt": "Otelde Wi-Fi şifresini ve yazıcıyı nasıl kullanabileceğini sor."
@@ -5138,8 +5340,7 @@ window.A2_STORIES = [
       "angle",
       "to the left",
       "one more",
-      "That's very kind of you",
-      "take a photo"
+      "That's very kind of you"
     ],
     "questions": [
       {
@@ -5171,6 +5372,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Turist, karşılığında ziyaretçinin de fotoğrafını çekmeyi teklif ediyor."
+      },
+      {
+        "q": "What does the tourist ask the visitor to do?",
+        "a": [
+          "Take a photo",
+          "Give directions",
+          "Buy a ticket"
+        ],
+        "c": 0,
+        "why": "Turist kendilerinin fotoğrafının çekilmesini rica ediyor."
+      },
+      {
+        "q": "Which landmark should appear in the photo?",
+        "a": [
+          "The clock tower",
+          "The railway station",
+          "The museum entrance"
+        ],
+        "c": 0,
+        "why": "Fotoğrafta saat kulesinin de görünmesini istiyor."
+      },
+      {
+        "q": "How does the tourist want the camera angle changed?",
+        "a": [
+          "A little to the left",
+          "A little to the right",
+          "Higher up"
+        ],
+        "c": 0,
+        "why": "Turist biraz sola geçmesini istiyor."
+      },
+      {
+        "q": "How many photos does the tourist ask for at first and then again?",
+        "a": [
+          "Two",
+          "One",
+          "Three"
+        ],
+        "c": 0,
+        "why": "Önce bir fotoğraf, ardından bir tane daha rica ediyor."
+      },
+      {
+        "q": "What does 'Would you mind taking a photo?' mean here?",
+        "a": [
+          "A polite request",
+          "A complaint",
+          "An invitation to dinner"
+        ],
+        "c": 0,
+        "why": "Bu ifade nazikçe fotoğraf çekmesini rica etmek için kullanılıyor."
+      },
+      {
+        "q": "What does the tourist offer in return?",
+        "a": [
+          "To take a photo of the visitor",
+          "To pay for a meal",
+          "To show a map"
+        ],
+        "c": 0,
+        "why": "Turist karşılığında ziyaretçinin fotoğrafını çekmeyi teklif ediyor."
+      },
+      {
+        "q": "How does the visitor respond to the request?",
+        "a": [
+          "Willingly and politely",
+          "Angrily",
+          "Uncertainly and refuses"
+        ],
+        "c": 0,
+        "why": "Ziyaretçi isteği memnuniyetle kabul ediyor."
       }
     ],
     "prompt": "Birinden senin fotoğrafını çekmesini kibarca rica et."
@@ -5191,9 +5462,7 @@ window.A2_STORIES = [
       "included",
       "extra cover",
       "available",
-      "reduce",
-      "damaged",
-      "collect"
+      "reduce"
     ],
     "questions": [
       {
@@ -5225,6 +5494,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Araç dışarıdaki otoparktan teslim alınacak."
+      },
+      {
+        "q": "How long has the customer booked the car for?",
+        "a": [
+          "Four days",
+          "Two days",
+          "One week"
+        ],
+        "c": 0,
+        "why": "Müşteri küçük otomatik aracı dört günlüğüne ayırtmış."
+      },
+      {
+        "q": "Which documents does the agent request?",
+        "a": [
+          "Driving licence and passport",
+          "Bank card and hotel key",
+          "Train ticket and passport photo"
+        ],
+        "c": 0,
+        "why": "Görevli ehliyet ve pasaport istiyor."
+      },
+      {
+        "q": "What type of car has been reserved?",
+        "a": [
+          "A small automatic car",
+          "A large manual van",
+          "A sports car"
+        ],
+        "c": 0,
+        "why": "Rezervasyon küçük otomatik araç için yapılmış."
+      },
+      {
+        "q": "What insurance is included?",
+        "a": [
+          "Basic insurance",
+          "Full extra cover",
+          "No insurance"
+        ],
+        "c": 0,
+        "why": "Temel sigorta fiyata dâhil."
+      },
+      {
+        "q": "What is the purpose of extra cover?",
+        "a": [
+          "To reduce the amount paid if the car is damaged",
+          "To make the car faster",
+          "To extend the rental period"
+        ],
+        "c": 0,
+        "why": "Ek teminat hasar durumunda ödenecek tutarı azaltıyor."
+      },
+      {
+        "q": "Where will the customer collect the car?",
+        "a": [
+          "In the outside car park",
+          "At the hotel reception",
+          "Inside the airport terminal"
+        ],
+        "c": 0,
+        "why": "Araç dışarıdaki otoparktan teslim alınacak."
+      },
+      {
+        "q": "What does the agent offer to show?",
+        "a": [
+          "The car park location on a map",
+          "The nearest petrol station",
+          "A list of restaurants"
+        ],
+        "c": 0,
+        "why": "Görevli araç yerini harita üzerinde göstermeyi teklif ediyor."
       }
     ],
     "prompt": "Araç kiralama masasındaki görevliye rezervasyonunu ve sigorta kapsamını sor."
@@ -5245,10 +5584,7 @@ window.A2_STORIES = [
       "six stops",
       "single ticket",
       "contactless card",
-      "press",
-      "button",
-      "stop button",
-      "explain"
+      "press"
     ],
     "questions": [
       {
@@ -5280,6 +5616,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Durak yaklaşırken durdurma düğmesine basması gerekiyor."
+      },
+      {
+        "q": "Which bus goes to the city centre?",
+        "a": [
+          "Number 24",
+          "Number 42",
+          "Number 14"
+        ],
+        "c": 0,
+        "why": "Şoför 24 numaralı otobüsün şehir merkezine gittiğini söylüyor."
+      },
+      {
+        "q": "Where does the passenger want to get off?",
+        "a": [
+          "Near the central market",
+          "At the railway station",
+          "Outside the airport"
+        ],
+        "c": 0,
+        "why": "Yolcu merkezî pazarın yakınında inmek istiyor."
+      },
+      {
+        "q": "How many stops away is the central market?",
+        "a": [
+          "About six",
+          "About three",
+          "About twelve"
+        ],
+        "c": 0,
+        "why": "Pazarın yaklaşık altı durak uzakta olduğu belirtiliyor."
+      },
+      {
+        "q": "How much is a single ticket?",
+        "a": [
+          "Two pounds",
+          "Three pounds",
+          "Five pounds"
+        ],
+        "c": 0,
+        "why": "Tek bilet iki pound."
+      },
+      {
+        "q": "How can the passenger pay?",
+        "a": [
+          "By contactless card",
+          "Only with cash",
+          "By cheque"
+        ],
+        "c": 0,
+        "why": "Temassız kartla ödeme yapabilir."
+      },
+      {
+        "q": "What should the passenger press?",
+        "a": [
+          "The stop button",
+          "The door button",
+          "The emergency button"
+        ],
+        "c": 0,
+        "why": "İneceği durak yaklaşınca durdurma düğmesine basmalı."
+      },
+      {
+        "q": "Why should the passenger watch for their stop?",
+        "a": [
+          "So they can press the button at the right time.",
+          "To change to another bus.",
+          "To pay for a second ticket."
+        ],
+        "c": 0,
+        "why": "Düğmeye doğru zamanda basabilmek için durağını takip etmeli."
       }
     ],
     "prompt": "Otobüs şoförüne doğru otobüste olup olmadığını ve nerede ineceğini sor."
@@ -5300,9 +5706,7 @@ window.A2_STORIES = [
       "vegetarian",
       "option",
       "fruit",
-      "hot dish",
-      "white",
-      "brown"
+      "hot dish"
     ],
     "questions": [
       {
@@ -5334,6 +5738,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Misafir kahverengi tost istiyor."
+      },
+      {
+        "q": "Is breakfast included in the room price?",
+        "a": [
+          "Yes",
+          "No",
+          "Only at weekends"
+        ],
+        "c": 0,
+        "why": "Görevli kahvaltının oda ücretine dâhil olduğunu doğruluyor."
+      },
+      {
+        "q": "Where is the breakfast restaurant?",
+        "a": [
+          "On the ground floor",
+          "On the fifth floor",
+          "Outside the hotel"
+        ],
+        "c": 0,
+        "why": "Restoran zemin katta."
+      },
+      {
+        "q": "What time does breakfast finish at weekends?",
+        "a": [
+          "At eleven",
+          "At ten thirty",
+          "At noon"
+        ],
+        "c": 0,
+        "why": "Hafta sonları kahvaltı saat on birde bitiyor."
+      },
+      {
+        "q": "Which vegetarian options are mentioned?",
+        "a": [
+          "Fruit, cereal, eggs and hot dishes",
+          "Only fish and chicken",
+          "Only bread and cheese"
+        ],
+        "c": 0,
+        "why": "Görevli meyve, tahıl gevreği, yumurta ve sıcak yemekler olduğunu söylüyor."
+      },
+      {
+        "q": "What does the guest order to drink?",
+        "a": [
+          "Coffee",
+          "Tea",
+          "Orange juice"
+        ],
+        "c": 0,
+        "why": "Misafir kahve istiyor."
+      },
+      {
+        "q": "Which type of toast does the guest choose?",
+        "a": [
+          "Brown toast",
+          "White toast",
+          "No toast"
+        ],
+        "c": 0,
+        "why": "Misafir kahverengi tost tercih ediyor."
+      },
+      {
+        "q": "Why does the staff member mention the weather?",
+        "a": [
+          "It may be cold outside.",
+          "It is raining heavily.",
+          "The terrace is closed."
+        ],
+        "c": 0,
+        "why": "Dışarıdaki masada havanın biraz soğuk olabileceği konusunda uyarıyor."
       }
     ],
     "prompt": "Otelde kahvaltının saatlerini, içeriğini ve vejetaryen seçenekleri sor."
@@ -5354,11 +5828,7 @@ window.A2_STORIES = [
       "available",
       "don't mind",
       "extra",
-      "fifth floor",
-      "from tomorrow",
-      "make a note",
-      "reservation",
-      "luggage"
+      "fifth floor"
     ],
     "questions": [
       {
@@ -5390,6 +5860,76 @@ window.A2_STORIES = [
         ],
         "c": 1,
         "why": "Bagajını sabah taşıyabileceği söyleniyor."
+      },
+      {
+        "q": "What is the guest unhappy about?",
+        "a": [
+          "The room does not have a sea view.",
+          "The room is too small.",
+          "The room is not clean."
+        ],
+        "c": 0,
+        "why": "Oda rahat olsa da misafir deniz manzarası beklediğini söylüyor."
+      },
+      {
+        "q": "Which room is available?",
+        "a": [
+          "A sea-view room on the fifth floor",
+          "A room on the ground floor",
+          "A room beside the lift"
+        ],
+        "c": 0,
+        "why": "Beşinci katta deniz manzaralı bir oda müsait."
+      },
+      {
+        "q": "When can the guest move to the new room?",
+        "a": [
+          "Tomorrow",
+          "Immediately",
+          "Next week"
+        ],
+        "c": 0,
+        "why": "Yeni oda ertesi günden itibaren müsait."
+      },
+      {
+        "q": "Does the guest mind paying a little extra?",
+        "a": [
+          "No",
+          "Yes",
+          "The guest refuses to pay"
+        ],
+        "c": 0,
+        "why": "Misafir biraz fazla ödemeyi sorun etmiyor."
+      },
+      {
+        "q": "What will the receptionist do?",
+        "a": [
+          "Make a note on the reservation",
+          "Cancel the booking",
+          "Move the guest's luggage now"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist rezervasyona not ekleyeceğini söylüyor."
+      },
+      {
+        "q": "Does the guest need to pack everything tonight?",
+        "a": [
+          "No",
+          "Yes",
+          "Only the clothes"
+        ],
+        "c": 0,
+        "why": "Resepsiyonist bu gece eşyaları toplamasına gerek olmadığını söylüyor."
+      },
+      {
+        "q": "When can the luggage be moved?",
+        "a": [
+          "In the morning",
+          "Late tonight",
+          "At the end of the week"
+        ],
+        "c": 0,
+        "why": "Bagaj sabah taşınabilir."
       }
     ],
     "prompt": "Otel odanı deniz manzaralı bir odayla değiştirmek istediğini kibarca anlat."
@@ -5410,8 +5950,7 @@ window.A2_STORIES = [
       "audio guide",
       "extra",
       "hop on and off",
-      "as many times as you like",
-      "Tower of London"
+      "as many times as you like"
     ],
     "questions": [
       {
@@ -5443,6 +5982,76 @@ window.A2_STORIES = [
         ],
         "c": 0,
         "why": "Otobüs turu Londra Kulesi'nden başlıyor."
+      },
+      {
+        "q": "How long until the next sightseeing bus arrives?",
+        "a": [
+          "Ten minutes",
+          "Five minutes",
+          "Half an hour"
+        ],
+        "c": 0,
+        "why": "Bir sonraki otobüs on dakika içinde geliyor."
+      },
+      {
+        "q": "Which ticket does the tourist choose?",
+        "a": [
+          "A one-day ticket",
+          "A two-day ticket",
+          "A weekly ticket"
+        ],
+        "c": 0,
+        "why": "Turist bir günlük bilet istiyor."
+      },
+      {
+        "q": "What does the ticket include?",
+        "a": [
+          "An audio guide",
+          "A walking tour",
+          "A meal"
+        ],
+        "c": 0,
+        "why": "Bilet sesli rehber içeriyor."
+      },
+      {
+        "q": "Does the walking tour cost extra?",
+        "a": [
+          "Yes",
+          "No",
+          "Only for children"
+        ],
+        "c": 0,
+        "why": "Yürüyüş turu için ayrıca ücret ödenmesi gerekiyor."
+      },
+      {
+        "q": "What does 'hop on and off' allow passengers to do?",
+        "a": [
+          "Get off and board again during the day",
+          "Change the ticket to another person",
+          "Travel without a ticket"
+        ],
+        "c": 0,
+        "why": "Gün içinde otobüsten inip tekrar binmeye izin veriyor."
+      },
+      {
+        "q": "Where does the bus tour start?",
+        "a": [
+          "At the Tower of London",
+          "At the airport",
+          "At the central market"
+        ],
+        "c": 0,
+        "why": "Tur Londra Kulesi'nden başlıyor."
+      },
+      {
+        "q": "How many tickets does the tourist buy?",
+        "a": [
+          "Two",
+          "One",
+          "Three"
+        ],
+        "c": 0,
+        "why": "Turist iki bilet istiyor."
       }
     ],
     "prompt": "Gezi otobüsü için bilet al ve biletin neleri kapsadığını öğren."
@@ -5463,11 +6072,7 @@ window.A2_STORIES = [
       "included",
       "full cover",
       "extra",
-      "built-in",
-      "navigation system",
-      "key",
-      "space",
-      "by six o'clock"
+      "built-in"
     ],
     "questions": [
       {
@@ -5496,6 +6101,76 @@ window.A2_STORIES = [
           "Friday by six",
           "Saturday morning",
           "Friday at noon"
+        ],
+        "c": 0,
+        "why": "Aracın cuma günü saat altıya kadar iade edilmesi gerekiyor."
+      },
+      {
+        "q": "What documents does the customer show?",
+        "a": [
+          "Driving licence and passport",
+          "A bank statement and hotel key",
+          "A train ticket and ID photo"
+        ],
+        "c": 0,
+        "why": "Görevli ehliyet ve pasaport istiyor."
+      },
+      {
+        "q": "Is basic insurance included?",
+        "a": [
+          "Yes",
+          "No",
+          "Only for one day"
+        ],
+        "c": 0,
+        "why": "Temel sigorta fiyata dâhil."
+      },
+      {
+        "q": "What costs extra?",
+        "a": [
+          "Full cover",
+          "The navigation system",
+          "The car keys"
+        ],
+        "c": 0,
+        "why": "Tam kapsamlı sigorta için ek ücret gerekiyor."
+      },
+      {
+        "q": "How much is the extra cover per day?",
+        "a": [
+          "Twelve pounds",
+          "Ten pounds",
+          "Twenty pounds"
+        ],
+        "c": 0,
+        "why": "Ek teminat günlük on iki pound."
+      },
+      {
+        "q": "Does the car have a navigation system?",
+        "a": [
+          "Yes, a built-in one",
+          "No",
+          "Only if the customer pays extra"
+        ],
+        "c": 0,
+        "why": "Araçta yerleşik navigasyon sistemi bulunuyor."
+      },
+      {
+        "q": "Where is the car parked?",
+        "a": [
+          "In space 24",
+          "In space 12",
+          "Outside the hotel"
+        ],
+        "c": 0,
+        "why": "Araç 24 numaralı park yerinde."
+      },
+      {
+        "q": "When must the car be returned?",
+        "a": [
+          "By six o'clock on Friday",
+          "By six o'clock on Saturday",
+          "At noon on Friday"
         ],
         "c": 0,
         "why": "Aracın cuma günü saat altıya kadar iade edilmesi gerekiyor."
