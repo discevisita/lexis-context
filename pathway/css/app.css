@@ -596,3 +596,21 @@ button.module-name-button{cursor:pointer}
 @media(max-width:700px){
  .active-lesson-badge{min-width:52px;min-height:38px;padding:6px 8px;font-size:13px}
 }
+
+/* PATHWAY yazılı seviye ön değerlendirme */
+.placement-hub{margin:28px auto 36px;max-width:980px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+.placement-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.placement-head h2{margin:5px 0 8px}.placement-head p{max-width:680px;color:var(--muted);line-height:1.6}
+.eyebrow{font-size:11px;letter-spacing:.12em;font-weight:800;color:var(--accent)}
+.placement-count,.placement-area{font-size:12px;font-weight:800;color:var(--muted)}
+.placement-note{margin:14px 0 20px;padding:12px 14px;border-radius:10px;background:rgba(143,169,211,.10);color:var(--muted);line-height:1.55;font-size:13px}
+.placement-level{margin-top:20px}.placement-level h3{padding-bottom:8px;border-bottom:1px solid var(--line)}
+.placement-question{padding:14px 0;border-bottom:1px solid var(--line)}
+.placement-question p{font-weight:650;line-height:1.5}.placement-area{display:inline-block;margin-right:6px;padding:3px 7px;border-radius:7px;background:rgba(143,169,211,.12)}
+.placement-question blockquote{margin:8px 0;padding:12px 14px;border-left:3px solid var(--accent);background:rgba(143,169,211,.07);line-height:1.6}
+.placement-options{display:flex;flex-wrap:wrap;gap:8px}
+.placement-option{padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;text-align:left;cursor:pointer}
+.placement-option.selected{border-color:var(--accent);background:rgba(143,169,211,.18);font-weight:800}
+.placement-submit{margin-top:22px}.placement-result{margin-top:16px;padding:14px;border-radius:12px;background:rgba(143,169,211,.12);line-height:1.6}
+.placement-result:empty{display:none}
+@media(max-width:650px){.placement-hub{margin:18px 0;padding:15px}.placement-head{display:block}.placement-count{display:inline-block;margin-top:8px}.placement-option{flex:1 1 100%}}
