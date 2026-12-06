@@ -46,6 +46,7 @@ main{max-width:620px;margin:0 auto;width:100%}
 
 <div class="foot">İngilizce Öğrenme Koçu · Kişisel çalışma alanın</div></main>
 <script src="../shared-language-data.js?v=6"></script>
+<script src="../shared-learning-store.js?v=1"></script>
 <script src="./stories.js?v=37"></script>
 <script>
 const lessons=window.A2_STORIES;
@@ -70,8 +71,8 @@ if(Array.isArray(lessons)){
   });
  });
 }
-let state={read:0,correct:0,answered:0,readDone:[],days:[],doneToday:[]};try{state={...state,...JSON.parse(localStorage.getItem("coach-state")||"{}")}}catch(e){}if(!Array.isArray(state.readDone))state.readDone=[];if(!Array.isArray(state.days))state.days=[];if(!Array.isArray(state.doneToday))state.doneToday=[];if(!state.levelTrack||typeof state.levelTrack!=="object")state.levelTrack={reads:[],answered:0,correct:0};if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];if(!Number.isFinite(state.levelTrack.answered))state.levelTrack.answered=0;if(!Number.isFinite(state.levelTrack.correct))state.levelTrack.correct=0;
-const $=id=>document.getElementById(id);function save(){localStorage.setItem("coach-state",JSON.stringify(state))}
+let state={read:0,correct:0,answered:0,readDone:[],days:[],doneToday:[]};try{state={...state,...((window.LEARNING_PLATFORM_DB&&window.LEARNING_PLATFORM_DB.getModule("context"))||JSON.parse(localStorage.getItem("coach-state")||"{}"))}}catch(e){}if(!Array.isArray(state.readDone))state.readDone=[];if(!Array.isArray(state.days))state.days=[];if(!Array.isArray(state.doneToday))state.doneToday=[];if(!state.levelTrack||typeof state.levelTrack!=="object")state.levelTrack={reads:[],answered:0,correct:0};if(!Array.isArray(state.levelTrack.reads))state.levelTrack.reads=[];if(!Number.isFinite(state.levelTrack.answered))state.levelTrack.answered=0;if(!Number.isFinite(state.levelTrack.correct))state.levelTrack.correct=0;
+const $=id=>document.getElementById(id);function save(){if(window.LEARNING_PLATFORM_DB)window.LEARNING_PLATFORM_DB.setModule("context",state);else localStorage.setItem("coach-state",JSON.stringify(state))}
 function today(){return new Date().toISOString().slice(0,10)}function touch(){if(!state.days.includes(today()))state.days.push(today());save()}
 function level(){const t=state.levelTrack,reads=t.reads.length,answered=t.answered,accuracy=answered?t.correct/answered:0;if(reads>=20&&answered>=35&&accuracy>=.80)return "B1+";if(reads>=12&&answered>=20&&accuracy>=.75)return "B1";if(reads>=5&&answered>=8&&accuracy>=.65)return "A2+";return "A2 Başlangıç"}
 function levelProgress(){const t=state.levelTrack,reads=t.reads.length,answered=t.answered,accuracy=answered?t.correct/answered:0;const current=level();if(current==="B1+")return {pct:100,detail:"B1+ düzeyine ulaştın."};let r,a,p,next;if(current==="A2 Başlangıç"){r=5;a=8;p=.65;next="A2+"}else if(current==="A2+"){r=12;a=20;p=.75;next="B1"}else{r=20;a=35;p=.80;next="B1+"}const pct=Math.round(Math.min(reads/r,answered/a,accuracy/p)*100);return {pct:Math.max(0,Math.min(99,pct)),detail:next+" için "+reads+"/"+r+" yeni okuma, "+answered+"/"+a+" yeni test sorusu ve %"+Math.round(accuracy*100)+" başarı (hedef %"+Math.round(p*100)+")"} }
