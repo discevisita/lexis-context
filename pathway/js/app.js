@@ -982,8 +982,6 @@ $("lessonDetail").addEventListener("input",e=>{const field=e.target.closest("[da
 $("lessonDetail").addEventListener("click",e=>{
  const transcript=e.target.closest("[data-skill-transcript]");
  if(transcript){const panel=transcript.parentElement.querySelector(".skill-transcript");panel.hidden=!panel.hidden;transcript.textContent=panel.hidden?"Metni göster":"Metni gizle";return;}
- const read=e.target.closest("[data-transcript-speak]");
- if(read){const phrase=[...read.parentElement.querySelectorAll("p")].map(p=>p.textContent.replace(/^\\d+\\.\\s*/,"")).join(". ");toggleLessonSpeech(read,phrase,0.82);return;}
  const listen=e.target.closest("[data-skill-listen]");
  if(listen){const text=(lessons.find(x=>x.id===activeLesson)?.examples||[]).slice(0,4).map(x=>x[0]).join(". ");toggleLessonSpeech(listen,text,0.86);return;}
  const record=e.target.closest("[data-speaking-record]");
