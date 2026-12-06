@@ -258,3 +258,13 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 - Updated the Past Perfect lesson note to explain the form **had + V3** and the auxiliary role of *had*.
 - Current source collections contain 1,131 word records, 570 verb/pattern records and 1,356 sentence records. This is a structural count, not a claim that the entire collection has completed a fresh human linguistic proofread.
 - The general content standard now prioritises contemporary, broadly understood everyday English. Region-specific vocabulary and spelling variants should be labelled rather than taught as the only correct form.
+
+
+### Full word-order coverage correction — 6 December 2026
+
+- Rebuilt the runtime word/verb display-order list against the exact cards the LEXIS app assembles after duplicate and expression exclusions.
+- The runtime word/verb deck contains 1,911 unique fronts. The previous order list had 1,769 entries, including 185 entries no longer present in that deck, and omitted 327 current cards.
+- Preserved the existing corpus-derived order for all retained entries. Added 324 missing single-word entries using SUBTLEX-UK LogFreq(Zipf), then contextual diversity (CD), then source rank as tie-breakers. The 3 hyphenated compounds absent from the selected word-form file were placed using the first component's frequency signal.
+- The resulting order list contains exactly 1,911 unique entries and covers every runtime word/verb card once. No card is left to fall to an arbitrary source-order position.
+- This remains a subtitle-corpus-informed order, not a universal ranking of all English speakers; regional and genre bias is explicitly acknowledged. Multiword expressions remain in their separate expression deck.
+- Updated the LEXIS data asset query version and service-worker cache version to prevent stale data from being served after deployment.
