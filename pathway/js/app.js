@@ -888,9 +888,8 @@ function buildSupplementalQuiz(lesson,currentCount){
  // seçenek üretebildiğinden kullanılmaz. Her dersin 10 sorusu editoryal soru bankasından gelir.
  return [];
 }
-let speakingRecorder=null,speakingStream=null,speakingChunks=[],speakingObjectUrl=null;
-function releaseSpeakingStream(){if(speakingStream){speakingStream.getTracks().forEach(t=>t.stop());speakingStream=null;}}
 let speakingRecorder=null,speakingStream=null,speakingChunks=[],speakingObjectUrl=null,speakingAudio=null;
+function releaseSpeakingStream(){if(speakingStream){speakingStream.getTracks().forEach(t=>t.stop());speakingStream=null;}}
 let activeSpeechButton=null,activeSpeechUtterance=null;
 function stopLessonSpeech(){if("speechSynthesis" in window)window.speechSynthesis.cancel();if(activeSpeechButton){activeSpeechButton.textContent=activeSpeechButton.dataset.idleLabel||"Dinle";activeSpeechButton=null;}activeSpeechUtterance=null;}
 function toggleLessonSpeech(button,text,rate=0.86){if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window))return;if(activeSpeechButton===button){stopLessonSpeech();return;}stopLessonSpeech();const utterance=new SpeechSynthesisUtterance(text);utterance.lang="en-US";utterance.rate=rate;activeSpeechButton=button;activeSpeechUtterance=utterance;button.dataset.idleLabel=button.dataset.idleLabel||button.textContent;button.textContent="Durdur";utterance.onend=()=>{if(activeSpeechUtterance===utterance){button.textContent=button.dataset.idleLabel;activeSpeechButton=null;activeSpeechUtterance=null;}};utterance.onerror=()=>{if(activeSpeechUtterance===utterance){button.textContent=button.dataset.idleLabel;activeSpeechButton=null;activeSpeechUtterance=null;}};window.speechSynthesis.speak(utterance);}
