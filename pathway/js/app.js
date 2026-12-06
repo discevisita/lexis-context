@@ -912,7 +912,8 @@ function openLesson(id){
  activeLesson=id;syncGlobalBack();progress[id]=progress[id]||{};progress[id].started=true;save();
  const baseQuiz=getLessonQuiz(l);
   const lessonQuiz=[...baseQuiz,...buildSupplementalQuiz(l,baseQuiz.length)];
- const phraseBank=phraseBanks[id]||[];\n const fourSkillHtml=buildFourSkillPractice(l);
+ const phraseBank=phraseBanks[id]||[];
+ const fourSkillHtml=buildFourSkillPractice(l);
  const dialogues=modelDialogues[id]||[];
  const listeningItems=listeningPractice[id]||[];
  const listeningHtml=listeningItems.length?'<section class="listening-practice"><h3>Dinleme çalışması</h3><p>Önce metni göstermeden dinle. Soruyu cevaplamaya çalış; sonra metni açıp kaçırdığın ayrıntıları kontrol et. Ses, cihazının İngilizce metin okuma özelliğiyle oluşturulur.</p>'+listeningItems.map((item,i)=>'<article class="listening-item"><b>Dinleme '+(i+1)+': '+item.title+'</b><div class="listening-controls"><button type="button" data-listen-play="'+i+'">Dinle</button><button type="button" data-listen-transcript="'+i+'">Metni göster</button><button type="button" data-listen-answer="'+i+'">Cevabı göster</button></div><p class="listening-question">'+item.question+'</p><p class="listening-answer" id="listenAnswer'+i+'" hidden>Kontrol: '+item.answer+'</p><div class="listening-transcript" id="listenTranscript'+i+'" hidden>'+item.text+'</div></article>').join("")+'</section>':"";
