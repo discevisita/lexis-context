@@ -70,7 +70,14 @@
    const key=normalize(card.front),parts=key.split(/\s+/);
    // Bağlaç ve ünlem için ayrı filtre tutulmaz; bu kartlar Diğer kelimeler altında gösterilir.
    if(['conjunction','interjection'].includes(card.category))return 'other';
-   if(['noun','verb','adjective','adverb','preposition','phrasal','grammar','other'].includes(card.category))return card.category;
+   if(['noun','verb','adjective','adverb','preposition','phrasal','grammar','other'].includes(card.category))return card.category==='grammar'?'other':card.category;
+   if(source==='verbs'){
+    const typeNote=String(card.meaning||'');
+    if(/^Tür:\\s*Phrasal verb\\./i.test(typeNote))return 'phrasal';
+    if(/^Tür:\\s*(?:Bağlaç|Sabit konuşma ifadesi|Konuşma kalıbı|Seyahat ve günlük yaşam ifadesi|Yardımcı fiil ve dilbilgisi yapısı)/i.test(typeNote))return 'other';
+    if(/^Tür:\\s*(?:Temel fiil|Fiil|Happen to|Konuşma dilinde fiil kalıbı)/i.test(typeNote))return 'verb';
+    return 'verb';
+   }
    const speech=new Set(["would you mind...?","do you mind if...?","could you possibly...?","would you like to...?","shall we...?","why don't we...?","let me...","how about...?","what if...?","as far as i know","to be honest","it depends on","by the way","would it be possible to...?","could you tell me...?","i would appreciate it if..."]);
    const prep=new Set(["to","of","in","for","on","with","at","by","from","about","above","across","after","against","along","among","around","before","behind","below","beneath","beside","between","beyond","despite","down","during","except","inside","into","near","off","onto","opposite","outside","over","past","since","through","throughout","till","toward","towards","under","underneath","until","up","upon","via","within","without","as"]);
    if(parts.length===1&&prep.has(key))return 'preposition';
@@ -82,7 +89,7 @@
    if(source==='verbs'&&index>=462&&index<=473)return 'other';
    if(source==='verbs'&&index>0&&index<=250)return 'verb';
    const verbIndex=originalVerbs.findIndex(v=>normalize(v.front)===key);
-   if(verbIndex>0&&verbIndex<=250)return 'verb';
+   if(verbIndex>=0)return categoryOf(originalVerbs[verbIndex],'verbs',verbIndex);
    const suffixes=["able","ible","ful","less","ous","ive","ic","ish","ary"];
    const adjectives=new Set(["able","afraid","available","bad","beautiful","big","best","better","blue","careful","certain","clean","clear","common","correct","dark","dangerous","different","difficult","early","easy","enough","expensive","fast","favourite","foreign","free","fresh","full","good","great","heavy","high","honest","huge","important","large","late","little","local","long","main","medical","modern","necessary","new","old","open","other","patient","poor","possible","private","public","real","recent","rich","safe","short","simple","single","small","special","strong","sure","true","whole","white","wonderful","young","accurate","active","additional","alive","ancient","annual","appropriate","average","basic","bright","central","financial","individual","international","likely","messy","neat","nervous","organized","unpleasant","friendly","lovely","lonely","silly","ugly","daily"]);
    if(parts.length===1&&(adjectives.has(key)||suffixes.some(x=>key.endsWith(x))))return 'adjective';
