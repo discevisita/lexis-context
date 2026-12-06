@@ -26,7 +26,8 @@ const placementItems=[
 {level:"A2",area:"Okuma",text:"Emma lives in a small town near Manchester. She works in a bookshop from Monday to Friday. Last Saturday, she took a train to the city because she wanted to visit her cousin. They had lunch in a café and watched a film. Emma returned home at nine in the evening.",q:"How did Emma travel to the city?",o:["By car","By bus","By train"],a:2,why:"She took a train = trenle gitti."},
 {level:"A2",area:"Okuma",text:"Emma lives in a small town near Manchester. She works in a bookshop from Monday to Friday. Last Saturday, she took a train to the city because she wanted to visit her cousin. They had lunch in a café and watched a film. Emma returned home at nine in the evening.",q:"Why did she go to the city?",o:["To visit her cousin","To go to work","To buy a train"],a:0,why:"Metin, kuzenini ziyaret etmek istediği için şehre gittiğini söylüyor."},
 {level:"A2",area:"Okuma",text:"Emma lives in a small town near Manchester. She works in a bookshop from Monday to Friday. Last Saturday, she took a train to the city because she wanted to visit her cousin. They had lunch in a café and watched a film. Emma returned home at nine in the evening.",q:"What did Emma and her cousin do after lunch?",o:["They went shopping","They watched a film","They went to work"],a:1,why:"Öğle yemeğinden sonra film izlediler."},
-{level:"A2",area:"Dilbilgisi",q:"I'm going to ___ my hotel online.",o:["book","booking","booked"],a:0,why:"Be going to yapısından sonra fiilin yalın hâli gelir."},{level:"B1",area:"Dilbilgisi",q:"If I had known about the delay, I ___ an earlier train.",o:["would take","would have taken","will take"],a:1,why:"Geçmişte gerçekleşmemiş koşul ve sonucu için third conditional: If + past perfect, would have + V3."},
+{level:"A2",area:"Dilbilgisi",q:"I'm going to ___ my hotel online.",o:["book","booking","booked"],a:0,why:"Be going to yapısından sonra fiilin yalın hâli gelir."},{level:"B2",area:"Dilbilgisi",q:"If I had known about the delay, I ___ an earlier train.",o:["would take","would have taken","will take"],a:1,why:"Geçmişte gerçekleşmemiş koşul ve sonucu için third conditional: If + past perfect, would have + V3."},
+{level:"B1",area:"Dilbilgisi",q:"I have worked here ___ 2021.",o:["for","since","during"],a:1,why:"Since belirli bir başlangıç noktasını belirtir; 2021 bir başlangıç tarihidir."},
 {level:"B1",area:"Dilbilgisi",q:"The woman ___ lives next door is a doctor.",o:["which","whose","who"],a:2,why:"İnsanlar için özne konumunda who kullanılır."},
 {level:"B1",area:"Kelime",q:"We need to ___ a decision before Friday.",o:["do","make","take"],a:1,why:"Make a decision doğal kelime birlikteliğidir."},
 {level:"B1",area:"Okuma",text:"The company introduced flexible hours last year. Although some managers were initially concerned, staff reported better work-life balance. The company is now reviewing the results before making the policy permanent.",q:"Why is the company reviewing the results?",o:["To decide whether to keep the policy","To reduce staff holidays","To close the office"],a:0,why:"Politikayı kalıcı hâle getirip getirmemeye karar vermek için sonuçları inceliyor."},
@@ -52,7 +53,9 @@ function evaluatePlacementTest(){
  const scores={A1:{correct:0,total:0},A2:{correct:0,total:0},B1:{correct:0,total:0},B2:{correct:0,total:0}};
  placementItems.forEach((q,i)=>{scores[q.level].total++;if(Number(selected[i].dataset.placementA)===q.a)scores[q.level].correct++;});
  let recommendation="A1";
- for(const level of ["A1","A2","B1","B2"]){const x=scores[level];if(x.total&&x.correct/x.total>=0.7)recommendation=level;else break;}
+ if(scores.A1.correct/scores.A1.total>=0.7)recommendation="A2";
+ if(scores.A2.correct/scores.A2.total>=0.7)recommendation="B1";
+ if(scores.B1.correct/scores.B1.total>=0.7)recommendation="B2";
  const detail=Object.entries(scores).map(([level,x])=>level+": "+x.correct+"/"+x.total).join(" · ");
  result.innerHTML='<h3>Önerilen başlangıç: '+recommendation+'</h3><p>'+detail+'</p><p>Bu sonuç yalnızca yazılı ön değerlendirmedir. Kesin seviye kararı için konuşma, dinleme ve yazma görevleri de yapılmalıdır.</p>';
 }
