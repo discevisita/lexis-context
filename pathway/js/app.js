@@ -841,7 +841,7 @@ $("homeNav").addEventListener("click",()=>{
  panel.classList.remove("open");
  panel.style.display="none";
  panel.innerHTML="";
- $("courseGrid").style.display="";
+ $("courseGrid").style.display="";if($("assessmentHub"))$("assessmentHub").style.display="";
  renderCourses();
  $("courseGrid").scrollTop=0;
 });
@@ -872,7 +872,7 @@ function renderCourses(){
 }
 function closeLesson(){
  const panel=$("lessonDetail");
- $("courseGrid").style.display="";
+ $("courseGrid").style.display="";if($("assessmentHub"))$("assessmentHub").style.display="";
  panel.classList.remove("open");
  panel.style.display="none";
  panel.innerHTML="";
@@ -907,7 +907,7 @@ function openLesson(id){
  const l=lessons.find(x=>x.id===id);if(!l)return;
  const levelLessons=lessons.filter(x=>x.level===l.level);
  const lessonCode=l.level+"-"+(levelLessons.findIndex(x=>x.id===l.id)+1);
- $("courseGrid").style.display="none";
+ $("courseGrid").style.display="none";if($("assessmentHub"))$("assessmentHub").style.display="none";
  const lessonPanel=$("lessonDetail");
  lessonPanel.style.display="block";
  activeLesson=id;syncGlobalBack();progress[id]=progress[id]||{};progress[id].started=true;save();
