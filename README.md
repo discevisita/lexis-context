@@ -6,7 +6,9 @@
 - [Context — Okuma ve bağlam içinde öğrenme](https://discevisita.github.io/lexis-context/gunluk-pratik/)
 - [Pathway — Seviyeli ders programı ve ilerleme](https://discevisita.github.io/lexis-context/pathway/)
 
-Her iki uygulama ortak `shared-language-data.js` veri kaynağını kullanır. Kelime ve ifade bilgileri tek merkezden yönetilir; yeni seviye etiketli cümle ve yapılar A1 → A2 → B1 → B2 sırasına göre gösterilir.
+Üç modül de ortak `shared-language-data.js` veri kaynağını kullanır. Kelime, fiil, ifade, temel yapı ve Context kelime havuzu tek merkezden yönetilir; Pathway ve Context bu sözlükteki kayıtları yeniden kullanır. Yeni seviye etiketli cümle ve yapılar A1 → A2 → B1 → B2 sırasına göre gösterilir.
+
+Öğrenme ilerlemesi de `shared-learning-store.js` üzerinden tek bir `lexis-context-learning-db-v1` deposunda tutulur. Lexis, Context ve Pathway ilerlemeleri aynı veritabanı kapsayıcısında ayrı modül alanları olarak saklanır. Önceki sürümlerdeki yerel ilerleme kayıtları ilk açılışta otomatik taşınır. Bu statik GitHub Pages sürümünde kayıtlar tarayıcı/cihaz yerelindedir; hesap tabanlı bulut senkronizasyonu değildir.
 
 İçerik standardı; gerçek kullanım sıklığı, doğal İngilizce, doğru kalıp kullanımı ve Türkçe açıklamaların tutarlılığı üzerine kuruludur.
 
