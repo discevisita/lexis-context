@@ -242,7 +242,7 @@
    const tokens=new Set(tr.match(/[a-zçğıöşü]+/g)||[]);
    const hasTr=(...terms)=>terms.some(term=>term.includes(' ')?tr.includes(term):tokens.has(term));
    // Specific settings take priority over generic words such as "book", "clean" or "today".
-   if(/\b(hotel|room|reception|accommodation|check-out|check-in|key card|housekeeping|room service|hotel room|room rate|room number|room key|towel)\b/i.test(s)||hasTr('otel','konaklama','resepsiyon','oda','havlu'))return 'Konaklama ve Otel';
+   if(/\b(hotel|reception|accommodation|check-out|check-in|key card|housekeeping|room service|hotel room|room rate|room number|room key|towel)\b/i.test(s)||(/\broom\b/i.test(s)&&!/\b(living room|dining room|bedroom|classroom|bathroom)\b/i.test(s))||hasTr('otel','konaklama','resepsiyon','oda','havlu'))return 'Konaklama ve Otel';
    if(/\b(flight|airport|boarding|baggage|passport|passport control|security check|gate|terminal|airline|plane|customs|check-in desk|departure lounge)\b/i.test(s)||hasTr('uçuş','havaalanı','havalimanı','pasaport','bagaj','uçak','gümrük'))return 'Havaalanı ve Uçuş';
    if(/\b(restaurant|menu|bill|dish|meal|breakfast|lunch|dinner|coffee|tea|food|drink|waiter|dessert|allergic|nuts|tip|pay separately|split the bill)\b/i.test(s)||hasTr('restoran','menü','hesap','yemek','kahvaltı','öğle','kahve','çay','garson','sipariş','tatlı','alerji','bahşiş'))return 'Restoran ve Yiyecek';
    if(/\b(doctor|hospital|medicine|pain|ill|sick|emergency|pharmacy|allergy|allergic|injury|ambulance|fever|cough|headache|prescription)\b/i.test(s)||hasTr('doktor','hastane','ilaç','ağrı','hasta','acil','alerji','yaralanma','ambulans','ateş','öksürük','baş ağrısı','reçete'))return 'Sağlık ve Acil Durum';
