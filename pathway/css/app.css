@@ -231,3 +231,15 @@ main{height:100%;min-height:0;width:100%;display:flex;flex-direction:column;over
 .speak-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;margin:4px 0 4px 7px;padding:6px 10px;border:1px solid #9bbaff;border-radius:9px;background:#263e63;color:#fff;font-size:12px;font-weight:800;line-height:1.2;vertical-align:middle;cursor:pointer;touch-action:manipulation}.speak-button:focus-visible{outline:2px solid #fff;outline-offset:2px}.sentence-en{color:#fff!important}.sentence-tr,.phrase-tr,.dialogue-turn{color:#e0e8f5!important}.q>p,.quiz h3,.application-task>b,.application-score span{color:#fff!important}.q>p{font-size:15px!important;font-weight:750!important;line-height:1.5!important}.q{padding:12px 0;border-bottom:1px solid #52627e}.lesson-number{background:#40577c!important;color:#fff!important;border:1px solid #9bbaff!important;font-size:13px!important;font-weight:900!important;text-shadow:0 1px 2px #000}.topic-button,.filters button{color:#fff!important}.application-score button{color:#fff!important;background:#263b5a!important;border-color:#7186a8!important;font-weight:900!important}.application-score button.selected{background:#435f9b!important;border-color:#b6ceff!important}
 
 .speaking-workshop{border-top:1px solid var(--line);padding-top:14px}.speaking-steps{padding-left:22px;line-height:1.55}.speaking-steps li{margin:8px 0}.speaking-prompt,.speaking-recorder,.speaking-rubric{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:rgba(24,39,63,.22)}.speaking-recorder-actions{display:flex;gap:8px;flex-wrap:wrap}.speaking-recorder button:disabled{opacity:.45;cursor:not-allowed}.speaking-status{font-size:.9rem;color:var(--muted);line-height:1.5}.speaking-recorder audio{display:block;width:100%;margin:10px 0}.speaking-rubric label{display:block;margin:10px 0;line-height:1.4}.speaking-rubric input{margin-right:7px}.speaking-prompt p{line-height:1.5}
+
+/* Compact speaking and writing practice */
+.skill-transcript{margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:10px;background:rgba(24,39,63,.22)}
+.skill-transcript[hidden]{display:none}
+.skill-transcript p{line-height:1.5}
+.skill-transcript button{margin-top:8px}
+.speaking-workshop,.writing-workshop{padding-top:10px}
+.speaking-recorder{margin:0}
+.speaking-recorder-actions{display:flex;gap:8px;flex-wrap:wrap}
+.speaking-status{font-size:.85rem;color:var(--muted);margin:4px 0}
+.speaking-recorder audio{display:block;width:100%;margin-top:8px}
+.skill-writing{display:block;width:100%;box-sizing:border-box;min-height:110px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit;resize:vertical}
