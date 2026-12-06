@@ -965,3 +965,11 @@ $("courseGrid").addEventListener("click",e=>{const level=e.target.closest("[data
 
 $("lessonDetail").addEventListener("click",e=>{const back=e.target.closest("[data-return-level]");if(back){e.preventDefault();closeLesson();return;}const speak=e.target.closest("[data-speak]");if(speak){const phrase=speak.dataset.speak;if(!phrase)return;if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window)){speak.textContent="Ses desteği yok";return;}window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(phrase);utterance.lang="en-GB";utterance.rate=0.88;const voices=window.speechSynthesis.getVoices();const voice=voices.find(v=>/^en-GB$/i.test(v.lang))||voices.find(v=>/^en/i.test(v.lang));if(voice)utterance.voice=voice;window.speechSynthesis.speak(utterance);return;}const play=e.target.closest("[data-listen-play]");if(play){const item=listeningPractice[activeLesson]?.[Number(play.dataset.listenPlay)];if(!item)return;if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window)){const section=play.closest(".listening-item");section.querySelector(".listening-question").textContent="Bu tarayıcıda metin okuma desteği bulunamadı. Metni göstererek çalışabilirsin.";return;}window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(item.text);utterance.lang="en-GB";utterance.rate=0.88;window.speechSynthesis.speak(utterance);return;}const transcript=e.target.closest("[data-listen-transcript]");if(transcript){const panel=$("listenTranscript"+transcript.dataset.listenTranscript);if(panel){panel.hidden=!panel.hidden;transcript.textContent=panel.hidden?"Metni göster":"Metni gizle";}return;}const answer=e.target.closest("[data-listen-answer]");if(answer){const panel=$("listenAnswer"+answer.dataset.listenAnswer);if(panel){panel.hidden=!panel.hidden;answer.textContent=panel.hidden?"Cevabı göster":"Cevabı gizle";}return;}const b=e.target.closest("[data-answer]");if(!b)return;const box=b.closest(".q");box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")});
 renderCourses();
+
+
+// Register the platform-wide service worker when this module is opened directly.
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('../sw.js').catch(() => {});
+  }, { once: true });
+}
