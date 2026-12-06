@@ -1272,10 +1272,6 @@ window.A2_STORIES = [
         "...den taşındı"
       ],
       [
-        "Community centre",
-        "toplum merkezi"
-      ],
-      [
         "Library",
         "Kütüphane"
       ]
@@ -2969,10 +2965,6 @@ window.A2_STORIES = [
       [
         "Reception",
         "resepsiyon"
-      ],
-      [
-        "Recognised it",
-        "onu tanıdı"
       ],
       [
         "Immediately",
@@ -6427,10 +6419,6 @@ window.A2_STORIES = [
         "kesinlikle"
       ],
       [
-        "City centre",
-        "şehir merkezi"
-      ],
-      [
         "The underground",
         "metro"
       ],
@@ -7999,10 +7987,6 @@ window.A2_STORIES = [
       [
         "Feel worse",
         "daha kötü hissetmek"
-      ],
-      [
-        "Medical centre",
-        "sağlık merkezi"
       ]
     ],
     "questions": [
@@ -8997,10 +8981,6 @@ window.A2_STORIES = [
         "Müşteri"
       ],
       [
-        "Driving licence",
-        "ehliyet"
-      ],
-      [
         "Automatic",
         "otomatik"
       ],
@@ -9169,10 +9149,6 @@ window.A2_STORIES = [
       [
         "stop button",
         "durak düğmesi"
-      ],
-      [
-        "City centre",
-        "şehir merkezi"
       ],
       [
         "Number 24",
@@ -9829,10 +9805,6 @@ window.A2_STORIES = [
       [
         "Customer",
         "Müşteri"
-      ],
-      [
-        "Driving licence",
-        "ehliyet"
       ],
       [
         "Insurance",
@@ -10703,10 +10675,6 @@ window.A2_STORIES = [
       [
         "Nearby",
         "yakınlarda"
-      ],
-      [
-        "Shopping centre",
-        "alışveriş merkezi"
       ],
       [
         "Free to use",
@@ -11727,10 +11695,6 @@ window.A2_STORIES = [
       [
         "contactless",
         "temassız"
-      ],
-      [
-        "City centre",
-        "şehir merkezi"
       ],
       [
         "Ticket",
@@ -16600,10 +16564,6 @@ window.A2_STORIES = [
         "yemek kursu"
       ],
       [
-        "Community centre",
-        "toplum merkezi"
-      ],
-      [
         "At first",
         "başlangıçta"
       ],
@@ -16618,10 +16578,6 @@ window.A2_STORIES = [
       [
         "Writing each step",
         "her adımı yazmak"
-      ],
-      [
-        "Practising at home",
-        "evde pratik yapmak"
       ],
       [
         "Steady practice",
@@ -17006,10 +16962,6 @@ window.A2_STORIES = [
       [
         "Unexpected moment",
         "beklenmedik an"
-      ],
-      [
-        "Favourite memory",
-        "en sevdiği anı"
       ]
     ],
     "focus": "Past Continuous · unexpected events",
@@ -17350,10 +17302,6 @@ window.A2_STORIES = [
       [
         "Fresh",
         "Taze"
-      ],
-      [
-        "Beginning to change colour",
-        "renk değiştirmeye başlamak"
       ],
       [
         "Change",
