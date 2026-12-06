@@ -4,7 +4,6 @@
     if(!target||!target.classList.contains("page")) return;
     document.querySelectorAll(".page").forEach(section=>section.classList.toggle("hidden",section!==target));
     document.querySelectorAll("#tabs [data-page]").forEach(button=>button.classList.toggle("active",button.dataset.page===id));
-    if(id==="progress"&&typeof window.renderProgress==="function") window.renderProgress();
   }
   document.addEventListener("click",function(event){
     const tab=event.target.closest("#tabs [data-page]");
@@ -43,31 +42,12 @@ const $=id=>document.getElementById(id);function save(){if(window.LEARNING_PLATF
 function today(){return new Date().toISOString().slice(0,10)}function touch(){if(!state.days.includes(today()))state.days.push(today());save()}
 function level(){const t=state.levelTrack,reads=t.reads.length,answered=t.answered,accuracy=answered?t.correct/answered:0;if(reads>=20&&answered>=35&&accuracy>=.80)return "B1+";if(reads>=12&&answered>=20&&accuracy>=.75)return "B1";if(reads>=5&&answered>=8&&accuracy>=.65)return "A2+";return "A2 Başlangıç"}
 function levelProgress(){const t=state.levelTrack,reads=t.reads.length,answered=t.answered,accuracy=answered?t.correct/answered:0;const current=level();if(current==="B1+")return {pct:100,detail:"B1+ düzeyine ulaştın."};let r,a,p,next;if(current==="A2 Başlangıç"){r=5;a=8;p=.65;next="A2+"}else if(current==="A2+"){r=12;a=20;p=.75;next="B1"}else{r=20;a=35;p=.80;next="B1+"}const pct=Math.round(Math.min(reads/r,answered/a,accuracy/p)*100);return {pct:Math.max(0,Math.min(99,pct)),detail:next+" için "+reads+"/"+r+" yeni okuma, "+answered+"/"+a+" yeni test sorusu ve %"+Math.round(accuracy*100)+" başarı (hedef %"+Math.round(p*100)+")"} }
-function page(p){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("hidden",x.id!==p));document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("active",x.dataset.page===p));if(p==="progress")renderProgress()}
+function page(p){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("hidden",x.id!==p));document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("active",x.dataset.page===p));}
 function markTask(k){const key=today()+":"+k;if(!state.doneToday.includes(key))state.doneToday.push(key);save()}
 function speakVocabWord(word){if(!("speechSynthesis" in window))return;storySpeechRun++;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(word);u.lang="en-US";u.rate=0.89;u.pitch=1.0;const voice=chooseEnglishVoice();if(voice)u.voice=voice;window.speechSynthesis.speak(u)}
 function renderRead(){const l=lessons[state.read%lessons.length];$("readMeta").textContent="Öykü "+(state.read+1)+" / "+lessons.length+" · "+l.level+" · "+l.text.split(" ").length+" kelime";$("readTitle").textContent=l.title;
  $("readText").textContent=l.text;
  $("readMeta").textContent="Metin "+(state.read+1)+" · "+l.text.split(" ").length+" kelime";$("readText").textContent=l.text;$("readTranslation").textContent=l.tr;$("readTranslation").style.display="none";$("showTranslation").textContent="Türkçe çeviriyi göster";const vocab=$("vocab");vocab.innerHTML="";l.words.forEach(w=>{const word=window.getSharedStoryTerm(w);const button=document.createElement("button");button.type="button";button.className="word vocab-word";button.setAttribute("aria-label",word+" kelimesini İngilizce dinle");const term=document.createElement("b");term.textContent=word;const meaning=document.createElement("span");meaning.textContent=window.getSharedStoryMeaning(w);button.append(term,meaning);button.addEventListener("click",()=>speakVocabWord(word));vocab.appendChild(button)})}
-function renderProgress(){
- const panel=$("progressPanel");if(!panel)return;
- const completed=Array.isArray(state.readDone)?state.readDone.length:0;
- const total=lessons.length;
- const results=Object.values(state.storyResults||{}).filter(x=>x&&x.complete);
- const answered=results.reduce((n,x)=>n+(Number(x.total)||0),0);
- const correct=results.reduce((n,x)=>n+(Number(x.correct)||0),0);
- const accuracy=answered?Math.round(correct/answered*100):0;
- const track=levelProgress();
- const levelName=level();
- panel.innerHTML='<h2>Öğrenme ilerlemen</h2>'+
- '<div class="progress-summary">'+
- '<div class="progress-stat"><strong>'+completed+'/'+total+'</strong><span>Tamamlanan hikâye</span></div>'+
- '<div class="progress-stat"><strong>'+results.length+'</strong><span>Bitirilen test</span></div>'+
- '<div class="progress-stat"><strong>'+accuracy+'%</strong><span>Test doğruluğu</span></div>'+
- '</div><div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+track.pct+'"><span style="width:'+track.pct+'%"></span></div>'+
- '<p><b>Mevcut okuma düzeyi:</b> '+levelName+'</p><p class="muted">'+track.detail+'</p>'+
- '<p class="muted">İlerleme bu tarayıcı ve cihazda saklanır.</p>';
-}
 function chooseEnglishVoice(){
  const voices=window.speechSynthesis.getVoices();
  const english=voices.filter(v=>/^en(-|$)/i.test(v.lang));
@@ -168,7 +148,7 @@ $("storyCheck").onclick=()=>{
  markTask("read");touch();save();
  $("storyFeedback").textContent="Sonuç: "+correct+"/"+questions.length+" doğru · Başarı: "+score+"/100. "+(score>=70?"Çok iyi!":"Yanlış cevaplarını ve açıklamaları tekrar incele.");
  $("storyFeedback").style.color=score>=70?"var(--good)":"var(--gold)";
- $("storyCheck").disabled=true;$("storyCheck").textContent="Test tamamlandı";renderProgress();
+ $("storyCheck").disabled=true;$("storyCheck").textContent="Test tamamlandı";
  $("storyQuestions").querySelectorAll(".option").forEach(b=>b.disabled=true);
 };
 $("nextRead").onclick=()=>{state.read=(state.read+1)%lessons.length;save();renderRead()};
@@ -198,11 +178,6 @@ $("prevRead").onclick=()=>navigateStory(-1);
 $("nextRead").onclick=()=>navigateStory(1);
 $("prevReadTop").onclick=()=>navigateStory(-1);
 $("nextReadTop").onclick=()=>navigateStory(1);
-renderRead();renderProgress();
-const progressToggle=$("progressToggle"),progressPanel=$("progressPanel");
-if(progressToggle&&progressPanel)progressToggle.addEventListener("click",()=>{
- progressPanel.hidden=!progressPanel.hidden;
- progressToggle.textContent=progressPanel.hidden?"İlerlemem":"İlerlemeyi gizle";
- if(!progressPanel.hidden)renderProgress();
-});
+renderRead();
+
 })();
