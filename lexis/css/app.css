@@ -373,3 +373,20 @@ button.module-name-button{cursor:pointer}
  .module-name-button{font-size:12px!important;padding:6px 8px!important}
  .module-center-home{padding:6px 8px!important;gap:7px!important}
 }
+
+
+/* Kart arka yüzü: anlam ve çeviri çerçevesiz, örnek cümle tek çerçeveli. */
+.meaning{
+ background:transparent!important;border:0!important;box-shadow:none!important;
+ color:#f0e8ff;font-size:21px;font-weight:750;line-height:1.35;
+ padding:5px 8px;margin:0 0 8px;
+}
+.example{
+ background:#222f46;border:1px solid #465574;border-radius:13px;
+ padding:13px;margin:8px 0 4px;font-size:18px;font-weight:650;line-height:1.45;
+}
+.translation{
+ background:transparent!important;border:0!important;box-shadow:none!important;
+ color:#aebbd0;font-size:15px;font-weight:500;line-height:1.4;
+ padding:5px 8px;margin:2px 0 0;
+}
