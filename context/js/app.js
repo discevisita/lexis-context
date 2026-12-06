@@ -19,8 +19,10 @@ const lessons=window.A2_STORIES;
 window.getSharedStoryTerm=function(item){return typeof item==="string"?item:item[0]};
 window.getSharedStoryMeaning=function(item){
  const term=window.getSharedStoryTerm(item);
+ const localMeaning=Array.isArray(item)?item[1]:"";
+ if(localMeaning)return localMeaning;
  const entry=window.LEXIS_SHARED_DB&&window.LEXIS_SHARED_DB.getVocabulary(term);
- return entry?entry.meaning:(Array.isArray(item)?item[1]:"Anlam henüz eklenmedi");
+ return entry?entry.meaning:"Anlam henüz eklenmedi";
 };
 if(Array.isArray(lessons)){
  lessons.forEach(story=>{
