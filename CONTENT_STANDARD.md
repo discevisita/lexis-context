@@ -277,3 +277,16 @@ All modules must use CEFR as a shared proficiency framework, not as a grammar-on
 - Found 119 repeated example groups spanning word, expression, structure and full-sentence cards. Rewrote the examples and faithful Turkish translations on 127 affected source records while preserving the target word/pattern and keeping the complete sentence cards intact.
 - Re-ran the cross-deck comparison: zero exact example duplicates remain between the study decks. The word, expression, structure, tense and full-sentence decks also have zero internal duplicate examples; pronoun-front repeats remain intentional where grammatical function differs.
 - All edited examples were checked for natural contemporary usage and matching Turkish meaning. This pass does not imply professional native-speaker certification of every other card.
+
+
+### LEXIS structural and ordering correction — 6 December 2026
+
+- Rebuilt the complete word-deck order against the actual runtime collection: **2,106 unique fronts, 2,106 order entries, zero missing entries and zero duplicate entries**.
+- Single-word entries are ordered by SUBTLEX-UK LogFreq(Zipf), then contextual diversity (CD). Multi-word verb/pattern entries use the first lexical verb found in the pattern as a frequency proxy; when no lexical verb is present, the first word is used as a fallback proxy. This is not a claim of exact phrase frequency.
+- Six forms are absent from the selected SUBTLEX-UK word list and therefore have no corpus score: **needn't, mustn't, chemist's, check-out, half-hidden, hand-drawn**. They are placed after corpus-ranked entries rather than assigned invented scores.
+- Corrected runtime verb-category assignment so it no longer depends on fixed source-array index ranges. Explicitly labelled phrasal verbs remain in the phrasal category; general verb-plus-preposition/particle patterns are not automatically labelled phrasal verbs. Grammar-only patterns are kept out of the part-of-speech filter categories.
+- Removed the British-English-specific pronunciation prompt **“How do you pronounce this word in British English?”** and replaced it with the general everyday question **“How do you pronounce this word?”**.
+- Current structural source checks: 1,141 word records, 570 verb/pattern records, 1,356 sentence records, 474 daily-expression records, 52 sentence-building structures and 35 pronoun cards. Required card fields are complete in the word, verb, sentence, expression, structure and pronoun collections; no duplicate fronts or duplicate examples were found in those collections, except four intentional pronoun-front repeats where grammatical function differs.
+- All 13 tense groups remain present (630 cards total); every tense card's front matches its example. The lesson data contains all 13 groups and their usage, forms, markers, examples, notes and contrasts.
+- LEXIS data asset reference updated to v6 and the service-worker cache identifier refreshed to v19. Source-level JavaScript syntax checks passed. Live deployment and device-level behaviour still need verification after the branch is merged and published.
+
